@@ -397,7 +397,6 @@
   <rect x="553.0" y="105.5" width="8.4" height="8.4" rx="2" fill="#161F2A" />
   <rect x="553.0" y="115.3" width="8.4" height="8.4" rx="2" fill="#161F2A" />
   <rect x="553.0" y="125.0" width="8.4" height="8.4" rx="2" fill="#161F2A" />
-  <rect x="553.0" y="134.8" width="8.4" height="8.4" rx="2" fill="#161F2A" />
   <text x="462" y="175.75" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">Less</text><rect x="470" y="168.25" width="8.5" height="8.5" rx="2" fill="#161F2A" /><rect x="481" y="168.25" width="8.5" height="8.5" rx="2" fill="#123A2A" /><rect x="492" y="168.25" width="8.5" height="8.5" rx="2" fill="#1A653F" /><rect x="503" y="168.25" width="8.5" height="8.5" rx="2" fill="#2B9D5A" /><rect x="514" y="168.25" width="8.5" height="8.5" rx="2" fill="#6DB33F" /><text x="528" y="175.75" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">More</text>
   <line x1="46" y1="190" x2="554" y2="190" stroke="#202A36" stroke-width="1" />
   
