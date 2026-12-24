@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="208" viewBox="0 0 920 208" role="img" aria-labelledby="svp-t svp-d">
-  <title id="svp-t">FEATURED REPOSITORIES — Spider-Verse Edition</title>
-  <desc id="svp-d">Auto-synced repository cards cycling through Classic, Iron Spider, Future Foundation, 2099, and Amazing suit palettes.</desc>
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="104" viewBox="0 0 920 104" role="img" aria-labelledby="np-t np-d">
+      <title id="np-t">Additional Projects — Auto-Sync Ready</title>
+      <desc id="np-d">Any newly created or pinned public repository automatically appears here without manual edits.</desc>
+      <defs>
     <linearGradient id="glass-light" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
       <stop offset="45%" stop-color="#D4DCE8" stop-opacity="0.72" />
@@ -31,6 +31,12 @@
       <stop offset="50%" stop-color="#2563EB" />
       <stop offset="100%" stop-color="#EF4444" />
     </linearGradient>
+    <linearGradient id="silkRail-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="35%" stop-color="#D97706" />
+      <stop offset="70%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
     <radialGradient id="meshRed-light" cx="12%" cy="18%" r="65%">
       <stop offset="0%" stop-color="#DC2626" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#DC2626" stop-opacity="0" />
@@ -50,57 +56,20 @@
     <pattern id="ffHex-light" width="28" height="24.2" patternUnits="userSpaceOnUse">
       <path d="M14 0 L28 7 L28 17 L14 24 L0 17 L0 7 Z" fill="none" stroke="#0F172A" stroke-width="0.6" stroke-opacity="0.12" />
     </pattern></defs>
-  <rect x="0.5" y="0.5" width="919" height="207" rx="20" fill="#F3F5FA" stroke="#D4DCE8" />
-  <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.4" font-weight="700" letter-spacing="0.11em" fill="#D97706">FEATURED REPOSITORIES  ·  AUTO-SYNCED</text>
-  <text x="900" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">Pin any repo on GitHub to weave it here</text>
-  
-  <clipPath id="sc-16-44-436-light"><rect x="16" y="44" width="436" height="148" rx="16" /></clipPath>
-  <g clip-path="url(#sc-16-44-436-light)">
-    <rect x="16" y="44" width="436" height="148" fill="url(#sheen-light)" />
+      <rect x="0.5" y="0.5" width="919" height="103" rx="20" fill="#F3F5FA" stroke="#D4DCE8" />
+      
+  <clipPath id="sc-16-14-888-76-light"><rect x="16" y="14" width="888" height="76" rx="14" /></clipPath>
+  <g clip-path="url(#sc-16-14-888-76-light)">
+    <rect x="16" y="14" width="888" height="76" fill="url(#sheen-light)" />
     
-        <rect x="16" y="44" width="436" height="148" fill="url(#meshRed-light)" opacity="0.52" />
-        <line x1="452" y1="44" x2="445.0" y2="123.7" stroke="#EF4444" stroke-width="0.9" stroke-opacity="0.12" /><line x1="452" y1="44" x2="419.5" y2="117.1" stroke="#EF4444" stroke-width="0.9" stroke-opacity="0.12" /><line x1="452" y1="44" x2="397.4" y2="102.5" stroke="#EF4444" stroke-width="0.9" stroke-opacity="0.12" /><line x1="452" y1="44" x2="381.4" y2="81.6" stroke="#EF4444" stroke-width="0.9" stroke-opacity="0.12" /><line x1="452" y1="44" x2="373.0" y2="56.5" stroke="#EF4444" stroke-width="0.9" stroke-opacity="0.12" /><path d="M 450.2 64.7 Q 447.5 61.5 443.5 63.0 Q 442.0 59.1 437.8 59.2 Q 437.6 55.0 433.6 53.8 Q 434.8 49.7 431.5 47.3" fill="none" stroke="#EF4444" stroke-width="0.8" stroke-opacity="0.12" /><path d="M 448.7 82.3 Q 443.6 76.3 436.4 79.1 Q 433.6 71.9 425.8 72.1 Q 425.5 64.3 418.1 62.0 Q 420.3 54.6 414.1 50.0" fill="none" stroke="#EF4444" stroke-width="0.8" stroke-opacity="0.12" /><path d="M 447.1 99.8 Q 439.8 91.2 429.2 95.2 Q 425.1 84.6 413.8 85.0 Q 413.3 73.7 402.6 70.3 Q 405.8 59.5 396.7 52.8" fill="none" stroke="#EF4444" stroke-width="0.8" stroke-opacity="0.12" /><path d="M 445.6 117.3 Q 436.0 106.0 422.1 111.2 Q 416.7 97.4 401.8 97.8 Q 401.2 83.0 387.0 78.6 Q 391.3 64.3 379.3 55.5" fill="none" stroke="#EF4444" stroke-width="0.8" stroke-opacity="0.12" />
-        <rect x="16" y="44" width="436" height="2.5" fill="#EF4444" opacity="0.92" />
+        <rect x="16" y="14" width="888" height="76" fill="url(#ffHex-light)" opacity="0.5" />
+        <rect x="16" y="14" width="888" height="2" fill="url(#classicGrad-light)" opacity="0.7" />
       
   </g>
-  <rect x="16.5" y="44.5" width="435" height="147" rx="16" fill="none" stroke="url(#glass-light)" stroke-width="1" />
-      <text x="38" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">AgileTrack</text>
-      <rect x="386.8" y="62" width="47.2" height="21" rx="10.5" fill="#DC2626" fill-opacity="0.11" stroke="#EF4444" stroke-opacity="0.40" />
-      <text x="410.4" y="75.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.06em" fill="#991B1B">LIVE</text>
-      <text x="38" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">Workspaces, BFS dependency-cycle detection, dynamic</text>
-<text x="38" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">release-readiness rules, JPA optimistic locking (HTTP</text>
-<text x="38" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">409), and Flyway migrations.</text>
-      <line x1="38" y1="157" x2="430" y2="157" stroke="#D4DCE8" opacity="0.75" />
-      <circle cx="43" cy="173" r="4.2" fill="#b07219" />
-      <text x="53" y="177" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#0F172A">Java</text>
-      <g transform="translate(134 167) scale(0.5000)" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6L12 16.8 6.6 19.6l1-6L3.3 9.4l6-.9L12 3Z" /></g>
-      <text x="149" y="177" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475569">1</text>
-      <g transform="translate(174 167) scale(0.5000)" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.3" /><circle cx="18" cy="6" r="2.3" /><circle cx="12" cy="18" r="2.3" /><path d="M6 8.3v1.2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V8.3M12 12.5v3.2" /></g>
-      <text x="189" y="177" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475569">1</text>
-      <text x="430" y="177" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">Updated Oct 2026</text>
-
-  <clipPath id="sc-468-44-436-light"><rect x="468" y="44" width="436" height="148" rx="16" /></clipPath>
-  <g clip-path="url(#sc-468-44-436-light)">
-    <rect x="468" y="44" width="436" height="148" fill="url(#sheen-light)" />
-    
-        <rect x="468" y="44" width="436" height="148" fill="url(#meshGold-light)" opacity="0.52" />
-        <line x1="904" y1="44" x2="897.0" y2="123.7" stroke="#D97706" stroke-width="0.9" stroke-opacity="0.12" /><line x1="904" y1="44" x2="871.5" y2="117.1" stroke="#D97706" stroke-width="0.9" stroke-opacity="0.12" /><line x1="904" y1="44" x2="849.4" y2="102.5" stroke="#D97706" stroke-width="0.9" stroke-opacity="0.12" /><line x1="904" y1="44" x2="833.4" y2="81.6" stroke="#D97706" stroke-width="0.9" stroke-opacity="0.12" /><line x1="904" y1="44" x2="825.0" y2="56.5" stroke="#D97706" stroke-width="0.9" stroke-opacity="0.12" /><path d="M 902.2 64.7 Q 899.5 61.5 895.5 63.0 Q 894.0 59.1 889.8 59.2 Q 889.6 55.0 885.6 53.8 Q 886.8 49.7 883.5 47.3" fill="none" stroke="#D97706" stroke-width="0.8" stroke-opacity="0.12" /><path d="M 900.7 82.3 Q 895.6 76.3 888.4 79.1 Q 885.6 71.9 877.8 72.1 Q 877.5 64.3 870.1 62.0 Q 872.3 54.6 866.1 50.0" fill="none" stroke="#D97706" stroke-width="0.8" stroke-opacity="0.12" /><path d="M 899.1 99.8 Q 891.8 91.2 881.2 95.2 Q 877.1 84.6 865.8 85.0 Q 865.3 73.7 854.6 70.3 Q 857.8 59.5 848.7 52.8" fill="none" stroke="#D97706" stroke-width="0.8" stroke-opacity="0.12" /><path d="M 897.6 117.3 Q 888.0 106.0 874.1 111.2 Q 868.7 97.4 853.8 97.8 Q 853.2 83.0 839.0 78.6 Q 843.3 64.3 831.3 55.5" fill="none" stroke="#D97706" stroke-width="0.8" stroke-opacity="0.12" />
-        <rect x="468" y="44" width="436" height="2.5" fill="#D97706" opacity="0.92" />
-      
-  </g>
-  <rect x="468.5" y="44.5" width="435" height="147" rx="16" fill="none" stroke="url(#glass-light)" stroke-width="1" />
-      <text x="490" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">MedVault</text>
-      <rect x="838.8" y="62" width="47.2" height="21" rx="10.5" fill="#B45309" fill-opacity="0.11" stroke="#D97706" stroke-opacity="0.40" />
-      <text x="862.4" y="75.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.06em" fill="#92400E">LIVE</text>
-      <text x="490" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">Java 21 &amp; Spring Boot 3.2.5 with per-request JWT</text>
-<text x="490" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">active-user checks, IDOR guards, atomic @Transactional</text>
-<text x="490" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">audit snapshots, and React 18 + TS.</text>
-      <line x1="490" y1="157" x2="882" y2="157" stroke="#D4DCE8" opacity="0.75" />
-      <circle cx="495" cy="173" r="4.2" fill="#b07219" />
-      <text x="505" y="177" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#0F172A">Java</text>
-      <g transform="translate(586 167) scale(0.5000)" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6L12 16.8 6.6 19.6l1-6L3.3 9.4l6-.9L12 3Z" /></g>
-      <text x="601" y="177" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475569">1</text>
-      <g transform="translate(626 167) scale(0.5000)" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.3" /><circle cx="18" cy="6" r="2.3" /><circle cx="12" cy="18" r="2.3" /><path d="M6 8.3v1.2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V8.3M12 12.5v3.2" /></g>
-      <text x="641" y="177" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475569">0</text>
-      <text x="882" y="177" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">Updated Oct 2026</text>
-</svg>
+  <rect x="16.5" y="14.5" width="887" height="75" rx="14" fill="none" stroke="url(#glass-light)" stroke-width="1" />
+      <g transform="translate(40 39) scale(1.0000)" fill="none" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></g>
+      <text x="76" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">More Projects — Auto-Sync Armed</text>
+      <text x="76" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">AgileTrack &amp; MedVault are showcased above. Any new public or pinned repo you push appears here automatically.</text>
+      <rect x="770" y="40" width="110" height="24" rx="12" fill="#0369A1" fill-opacity="0.11" stroke="#0284C7" stroke-opacity="0.40" />
+      <text x="825" y="55.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="700" fill="#075985">NEXT SLOT OPEN</text>
+    </svg>

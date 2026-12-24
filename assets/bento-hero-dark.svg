@@ -1,19 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="462" viewBox="0 0 920 462" role="img" aria-labelledby="svh-t svh-d">
-  <title id="svh-t">Yuvraj Singh — Spider-Verse Suit Edition</title>
-  <desc id="svh-d">With great power comes great responsibility. Original Spider-Verse suit-inspired developer dashboard spanning Classic Red/Blue, Iron Spider, Future Foundation, Amazing, and 2099 themes.</desc>
+  <title id="svh-t">Yuvraj Singh — Developer Dashboard</title>
+  <desc id="svh-d">With great power comes great responsibility. 391 contributions, 655+ problems solved, GATE 2026 Qualified.</desc>
   <style>
-    @keyframes spinFast { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes sensePing { 0% { opacity: 0.9; transform: scale(0.75); } 100% { opacity: 0; transform: scale(1.9); } }
+    @keyframes sensePing { 0% { opacity: 0.9; transform: scale(0.75); } 100% { opacity: 0; transform: scale(1.95); } }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.42; } }
     @keyframes lineDraw { from { stroke-dashoffset: 620; } to { stroke-dashoffset: 0; } }
-    .spin-hud { transform-box: fill-box; transform-origin: center; animation: spinFast 14s linear infinite; }
-    .sense-ring { transform-box: fill-box; transform-origin: center; animation: sensePing 1.9s cubic-bezier(0.2, 0.8, 0.4, 1) infinite; }
-    .pulse { animation: pulse 1.9s ease-in-out infinite; }
-    .spark-anim { stroke-dasharray: 620; animation: lineDraw 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .sense-ring { transform-box: fill-box; transform-origin: center; animation: sensePing 1.8s cubic-bezier(0.2, 0.8, 0.4, 1) infinite; }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+    .spark-anim { stroke-dasharray: 620; animation: lineDraw 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
     @media (prefers-reduced-motion: reduce) {
-      .spin-hud, .sense-ring, .pulse, .spark-anim { animation: none !important; }
+      .sense-ring, .pulse, .spark-anim { animation: none !important; }
       .spark-anim { stroke-dashoffset: 0 !important; }
       .sense-ring { opacity: 0.35 !important; }
+      .smil-rot { display: none; }
     }</style>
   <defs>
     
@@ -45,6 +44,12 @@
       <stop offset="0%" stop-color="#22D3EE" />
       <stop offset="50%" stop-color="#60A5FA" />
       <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="silkRail-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FB7185" />
+      <stop offset="35%" stop-color="#FCD34D" />
+      <stop offset="70%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#60A5FA" />
     </linearGradient>
     <radialGradient id="meshRed-dark" cx="12%" cy="18%" r="65%">
       <stop offset="0%" stop-color="#EF4444" stop-opacity="0.28" />
@@ -86,10 +91,10 @@
   </g>
   <rect x="0.5" y="0.5" width="919" height="461" rx="20" fill="none" stroke="#1E2538" />
 
-  <!-- CARD A: CLASSIC SPIDER-MAN IDENTITY + MOTTO -->
+  <!-- CARD A: IDENTITY HERO -->
   
-  <clipPath id="sc-16-16-560-dark"><rect x="16" y="16" width="560" height="196" rx="16" /></clipPath>
-  <g clip-path="url(#sc-16-16-560-dark)">
+  <clipPath id="sc-16-16-560-196-dark"><rect x="16" y="16" width="560" height="196" rx="16" /></clipPath>
+  <g clip-path="url(#sc-16-16-560-196-dark)">
     <rect x="16" y="16" width="560" height="196" fill="url(#sheen-dark)" />
     <rect x="16" y="16" width="560" height="196" fill="url(#meshRed-dark)" />
      <rect x="16" y="16" width="560" height="196" fill="url(#meshBlue-dark)" />
@@ -98,8 +103,7 @@
      <rect x="16" y="16" width="560" height="3.5" fill="url(#classicGrad-dark)" />
   </g>
   <rect x="16.5" y="16.5" width="559" height="195" rx="16" fill="none" stroke="url(#glass-dark)" stroke-width="1" />
-  <!-- Spider-sense arcs beside handle -->
-  <text x="44" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="0.11em" fill="#FB7185">CLASSIC SUIT  <tspan fill="#60A5FA">·</tspan>  0-YUVRAJSINGH</text>
+  <text x="44" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="0.11em" fill="#FB7185">PROFILE  <tspan fill="#60A5FA">·</tspan>  @0-YUVRAJSINGH</text>
   <g transform="translate(410, 34)">
     <rect width="142" height="23" rx="11.5" fill="#EF4444" fill-opacity="0.17" stroke="#FB7185" stroke-opacity="0.50" />
     <circle cx="15" cy="11.5" r="3.5" fill="#FB7185" class="sense-ring" />
@@ -109,70 +113,85 @@
 
   <text x="42" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="47" font-weight="800" letter-spacing="-0.03em" fill="url(#svName-dark)">Yuvraj Singh</text>
   <text x="44" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="600" fill="#CBD5E1">Backend Developer  <tspan fill="#FB7185">·</tspan>  Java · Spring Boot · PostgreSQL · React</text>
-
-  <!-- Spider-Man Motto (editorial italic accent) -->
   <line x1="44" y1="143" x2="47" y2="159" stroke="#FB7185" stroke-width="2.5" stroke-linecap="round" />
   <text x="55" y="155.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#CBD5E1">“With great power comes great responsibility.”</text>
 
-  <!-- Pills row (strictly non-overlapping) -->
   <rect x="44" y="173" width="108" height="22" rx="11" fill="#080A12" stroke="#1E2538" />
   <g transform="translate(52 178) scale(0.5000)" fill="none" stroke="#FB7185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z" /><circle cx="12" cy="11" r="2.2" /></g>
   <text x="67" y="187.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#CBD5E1">Ghaziabad, IN</text>
-
   <rect x="159" y="173" width="94" height="22" rx="11" fill="#080A12" stroke="#1E2538" />
   <g transform="translate(167 178) scale(0.5000)" fill="none" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z" /><path d="M6 12v5c3 2 9 2 12 0v-5" /></g>
   <text x="182" y="187.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#CBD5E1">AKGEC · CS</text>
-
   <rect x="260" y="173" width="140" height="22" rx="11" fill="#2563EB" fill-opacity="0.17" stroke="#60A5FA" stroke-opacity="0.50" />
   <g transform="translate(268 178) scale(0.5000)" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5" /><path d="m9.5 13.5-1.5 7 4-2 4 2-1.5-7" /></g>
   <text x="283" y="187.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#93C5FD">GATE 2026 Qualified</text>
+  <text x="556" y="187.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.6" letter-spacing="0.04em" fill="#64748B">SPIDER-VERSE THEME</text>
 
-  <text x="556" y="187.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.4" letter-spacing="0.03em" fill="#64748B">SPIDER-VERSE EDITION</text>
-
-  <!-- CARD B: IRON SPIDER (RED & GOLD) CORE -->
+  <!-- CARD B: ACTIVITY CORE (3 counter-rotating concentric rings!) -->
   
-  <clipPath id="sc-592-16-312-dark"><rect x="592" y="16" width="312" height="196" rx="16" /></clipPath>
-  <g clip-path="url(#sc-592-16-312-dark)">
+  <clipPath id="sc-592-16-312-196-dark"><rect x="592" y="16" width="312" height="196" rx="16" /></clipPath>
+  <g clip-path="url(#sc-592-16-312-196-dark)">
     <rect x="592" y="16" width="312" height="196" fill="url(#sheen-dark)" />
     <rect x="592" y="16" width="312" height="196" fill="url(#meshGold-dark)" />
      <rect x="592" y="16" width="312" height="196" fill="url(#meshRed-dark)" opacity="0.55" />
      
-    <path d="M 608 78 Q 628 58 638 84" fill="none" stroke="#FCD34D" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round" />
-    <path d="M 608 174 Q 628 190 638 168" fill="none" stroke="#FCD34D" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round" />
+    <path d="M 606 78 Q 626 58 635 82" fill="none" stroke="#FCD34D" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round" />
+    <path d="M 606 176 Q 626 194 635 172" fill="none" stroke="#FCD34D" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round" />
      <rect x="592" y="16" width="312" height="3.5" fill="url(#ironGrad-dark)" />
   </g>
   <rect x="592.5" y="16.5" width="311" height="195" rx="16" fill="none" stroke="url(#glass-dark)" stroke-width="1" />
-  <text x="612" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" font-weight="700" letter-spacing="0.1em" fill="#FCD34D">IRON SPIDER CORE</text>
-  <text x="884" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8" fill="#FB7185">RED &amp; GOLD</text>
+  <text x="612" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="0.1em" fill="#FCD34D">ACTIVITY CORE</text>
+  <text x="884" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8" fill="#FB7185">LAST 12 MO</text>
 
-  <circle cx="680" cy="126" r="66" fill="none" stroke="#FCD34D" stroke-opacity="0.30" stroke-width="1" stroke-dasharray="5 5" class="spin-hud" />
-  <circle cx="680" cy="126" r="54" fill="none" stroke="#080A12" stroke-width="8" />
-  <path d="M 685.64 72.30 A 54 54 0 0 1 713.98 84.03" fill="none" stroke="#FCD34D" stroke-width="8" /><path d="M 721.97 92.02 A 54 54 0 0 1 733.70 120.36" fill="none" stroke="#FB7185" stroke-width="8" /><path d="M 733.70 131.64 A 54 54 0 0 1 721.97 159.98" fill="none" stroke="#FCD34D" stroke-width="8" /><path d="M 713.98 167.97 A 54 54 0 0 1 685.64 179.70" fill="none" stroke="#FB7185" stroke-width="8" /><path d="M 674.36 179.70 A 54 54 0 0 1 646.02 167.97" fill="none" stroke="#FCD34D" stroke-width="8" /><path d="M 638.03 159.98 A 54 54 0 0 1 626.30 131.64" fill="none" stroke="#FB7185" stroke-width="8" /><path d="M 626.30 120.36 A 54 54 0 0 1 638.03 92.02" fill="none" stroke="#FCD34D" stroke-width="8" /><path d="M 646.02 84.03 A 54 54 0 0 1 674.36 72.30" fill="none" stroke="#080A12" stroke-width="8" />
-  <circle cx="680" cy="126" r="41" fill="none" stroke="#080A12" stroke-width="5.5" />
-  <path d="M 680.00 85.00 A 41 41 0 1 1 639.22 130.29" fill="none" stroke="#22D3EE" stroke-width="5.5" stroke-linecap="round" />
-  <circle cx="680" cy="126" r="33" fill="#EF4444" fill-opacity="0.12" stroke="#FCD34D" stroke-opacity="0.40" stroke-width="1" />
-  <text x="680" y="131" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">387</text>
-  <text x="680" y="145" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5" font-weight="700" letter-spacing="0.06em" fill="#FCD34D">CONTRIBUTIONS</text>
+  <!-- Concentric 3-ring counter-rotating reactor (exact origin (0,0) = zero wobble!) -->
+  <g transform="translate(680, 127)">
+    <!-- Subtle outer dashed HUD reticle (clockwise 22s) -->
+    <g>
+      <circle cx="0" cy="0" r="66" fill="none" stroke="#FCD34D" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 6" />
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="22s" repeatCount="indefinite" class="smil-rot" />
+    </g>
+    <!-- OUTER segmented ring: CLOCKWISE (16s) -->
+    <g>
+      <circle cx="0" cy="0" r="56" fill="none" stroke="#080A12" stroke-width="7.5" />
+      <path d="M 5.85 -55.69 A 56 56 0 0 1 35.24 -43.52" fill="none" stroke="#FCD34D" stroke-width="7.5" stroke-linecap="round" /><path d="M 43.52 -35.24 A 56 56 0 0 1 55.69 -5.85" fill="none" stroke="#FB7185" stroke-width="7.5" stroke-linecap="round" /><path d="M 55.69 5.85 A 56 56 0 0 1 43.52 35.24" fill="none" stroke="#FCD34D" stroke-width="7.5" stroke-linecap="round" /><path d="M 35.24 43.52 A 56 56 0 0 1 5.85 55.69" fill="none" stroke="#FB7185" stroke-width="7.5" stroke-linecap="round" /><path d="M -5.85 55.69 A 56 56 0 0 1 -35.24 43.52" fill="none" stroke="#FCD34D" stroke-width="7.5" stroke-linecap="round" /><path d="M -43.52 35.24 A 56 56 0 0 1 -55.69 5.85" fill="none" stroke="#FB7185" stroke-width="7.5" stroke-linecap="round" /><path d="M -55.69 -5.85 A 56 56 0 0 1 -43.52 -35.24" fill="none" stroke="#FCD34D" stroke-width="7.5" stroke-linecap="round" /><path d="M -35.24 -43.52 A 56 56 0 0 1 -5.85 -55.69" fill="none" stroke="#080A12" stroke-width="7.5" stroke-linecap="round" />
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="16s" repeatCount="indefinite" class="smil-rot" />
+    </g>
+    <!-- MIDDLE cyan streak ring: COUNTER-CLOCKWISE (11s) -->
+    <g>
+      <circle cx="0" cy="0" r="44.5" fill="none" stroke="#080A12" stroke-width="5.5" />
+      <path d="M 0.00 -44.50 A 44.5 44.5 0 1 1 -44.26 4.65" fill="none" stroke="#22D3EE" stroke-width="5.5" stroke-linecap="round" />
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="11s" repeatCount="indefinite" class="smil-rot" />
+    </g>
+    <!-- INNER core ring: CLOCKWISE (7.5s) -->
+    <g>
+      <circle cx="0" cy="0" r="35" fill="#EF4444" fill-opacity="0.11" stroke="#FCD34D" stroke-opacity="0.22" stroke-width="1" />
+      <path d="M 6.08 -34.47 A 35 35 0 0 1 34.87 3.05" fill="none" stroke="#FCD34D" stroke-width="2.4" stroke-linecap="round" opacity="0.88" /><path d="M 26.81 22.50 A 35 35 0 0 1 -20.08 28.67" fill="none" stroke="#FCD34D" stroke-width="2.4" stroke-linecap="round" opacity="0.88" /><path d="M -32.89 11.97 A 35 35 0 0 1 -14.79 -31.72" fill="none" stroke="#FCD34D" stroke-width="2.4" stroke-linecap="round" opacity="0.88" />
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="7.5s" repeatCount="indefinite" class="smil-rot" />
+    </g>
+    <!-- Upright center readout -->
+    <text x="0" y="5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">391</text>
+    <text x="0" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="6.8" font-weight="700" letter-spacing="0.06em" fill="#FCD34D">CONTRIBUTIONS</text>
+  </g>
 
   <text x="766" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8" letter-spacing="0.07em" fill="#64748B">LONGEST STREAK</text>
   <text x="766" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#FCD34D">22 days</text>
   <text x="766" y="131" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8" letter-spacing="0.07em" fill="#64748B">ACTIVE DAYS</text>
-  <text x="766" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">44</text>
+  <text x="766" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">45</text>
   <text x="766" y="173" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#64748B">REPOS · STARS · FORKS</text>
   <text x="766" y="190" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#22D3EE">5 · 2 · 1</text>
 
-  <!-- CARD C: FUTURE FOUNDATION STEALTH STACK DONUT -->
+  <!-- CARD C: STACK (Clean, accurate naming — Future Foundation white/obsidian hex aesthetic) -->
   
-  <clipPath id="sc-16-228-268-dark"><rect x="16" y="228" width="268" height="218" rx="16" /></clipPath>
-  <g clip-path="url(#sc-16-228-268-dark)">
+  <clipPath id="sc-16-228-268-218-dark"><rect x="16" y="228" width="268" height="218" rx="16" /></clipPath>
+  <g clip-path="url(#sc-16-228-268-218-dark)">
     <rect x="16" y="228" width="268" height="218" fill="url(#sheen-dark)" />
     <rect x="16" y="228" width="268" height="218" fill="url(#ffHex-dark)" opacity="0.9" />
      <rect x="16" y="228" width="268" height="3" fill="url(#ffGrad-dark)" />
   </g>
   <rect x="16.5" y="228.5" width="267" height="217" rx="16" fill="none" stroke="url(#glass-dark)" stroke-width="1" />
-  <g transform="translate(34 246) scale(0.6250)" fill="none" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 21 7 21 17 12 22 3 17 3 7" /></g>
-  <text x="55" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="700" fill="#F8FAFC">Future Stack</text>
-  <text x="266" y="258" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.4" fill="#94A3B8">FOUNDATION</text>
+  <g transform="translate(34 246) scale(0.6250)" fill="none" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12" /></g>
+  <text x="55" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Stack</text>
+  <text x="266" y="258" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" fill="#94A3B8">LANGUAGES</text>
 
   <polygon points="123.0,299.3 154.0,353.0 123.0,406.7 61.0,406.7 30.0,353.0 61.0,299.3" fill="none" stroke="#E2E8F0" stroke-opacity="0.28" stroke-width="1" />
   <circle cx="92" cy="353" r="47" fill="none" stroke="#080A12" stroke-width="10.5" />
@@ -197,10 +216,10 @@
       <rect x="164" y="411" width="102" height="4" rx="2" fill="#080A12" />
       <rect x="164" y="411" width="5.0" height="4" rx="2" fill="#663399" />
 
-  <!-- CARD D: AMAZING SPIDER-MAN WEB-SWING VELOCITY -->
+  <!-- CARD D: COMMIT VELOCITY -->
   
-  <clipPath id="sc-300-228-320-dark"><rect x="300" y="228" width="320" height="218" rx="16" /></clipPath>
-  <g clip-path="url(#sc-300-228-320-dark)">
+  <clipPath id="sc-300-228-320-218-dark"><rect x="300" y="228" width="320" height="218" rx="16" /></clipPath>
+  <g clip-path="url(#sc-300-228-320-218-dark)">
     <rect x="300" y="228" width="320" height="218" fill="url(#sheen-dark)" />
     <rect x="300" y="228" width="320" height="218" fill="url(#meshBlue-dark)" opacity="0.55" />
      <line x1="620" y1="228" x2="611.6" y2="323.6" stroke="#FB7185" stroke-width="0.9" stroke-opacity="0.18" /><line x1="620" y1="228" x2="581.0" y2="315.7" stroke="#FB7185" stroke-width="0.9" stroke-opacity="0.18" /><line x1="620" y1="228" x2="554.5" y2="298.2" stroke="#FB7185" stroke-width="0.9" stroke-opacity="0.18" /><line x1="620" y1="228" x2="535.2" y2="273.1" stroke="#FB7185" stroke-width="0.9" stroke-opacity="0.18" /><line x1="620" y1="228" x2="525.2" y2="243.0" stroke="#FB7185" stroke-width="0.9" stroke-opacity="0.18" /><path d="M 617.8 252.9 Q 614.6 249.0 609.8 250.8 Q 608.0 246.1 603.0 246.3 Q 602.8 241.2 598.0 239.7 Q 599.4 234.9 595.3 231.9" fill="none" stroke="#FB7185" stroke-width="0.8" stroke-opacity="0.18" /><path d="M 616.0 273.9 Q 610.0 266.8 601.3 270.1 Q 597.9 261.4 588.6 261.7 Q 588.2 252.4 579.3 249.6 Q 582.0 240.7 574.5 235.2" fill="none" stroke="#FB7185" stroke-width="0.8" stroke-opacity="0.18" /><path d="M 614.1 294.9 Q 605.4 284.6 592.7 289.4 Q 587.7 276.8 574.2 277.1 Q 573.6 263.6 560.7 259.5 Q 564.6 246.6 553.6 238.5" fill="none" stroke="#FB7185" stroke-width="0.8" stroke-opacity="0.18" /><path d="M 612.3 316.0 Q 600.8 302.4 584.1 308.7 Q 577.6 292.1 559.8 292.6 Q 559.0 274.8 542.0 269.5 Q 547.1 252.4 532.8 241.8" fill="none" stroke="#FB7185" stroke-width="0.8" stroke-opacity="0.18" />
@@ -208,20 +227,20 @@
   </g>
   <rect x="300.5" y="228.5" width="319" height="217" rx="16" fill="none" stroke="url(#glass-dark)" stroke-width="1" />
   <g transform="translate(318 246) scale(0.6250)" fill="none" stroke="#FB7185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></g>
-  <text x="339" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="700" fill="#F8FAFC">Web Velocity</text>
+  <text x="339" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#F8FAFC">Commit Velocity</text>
   <rect x="518" y="244" width="82" height="20" rx="10" fill="#EF4444" fill-opacity="0.17" stroke="#FB7185" stroke-opacity="0.50" />
   <text x="559" y="257.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="700" fill="#FCA5A5">Peak 58/wk</text>
 
   <line x1="318" y1="302" x2="602" y2="302" stroke="#1E2538" stroke-dasharray="3 4" />
   <line x1="318" y1="343" x2="602" y2="343" stroke="#1E2538" stroke-dasharray="3 4" />
   <line x1="318" y1="384" x2="602" y2="384" stroke="#1E2538" />
-  <path d="M 318.0 355.4 C 323.7 355.4, 323.7 384.0, 329.4 384.0 C 335.0 384.0, 335.0 384.0, 340.7 384.0 C 346.4 384.0, 346.4 312.0, 352.1 312.0 C 357.8 312.0, 357.8 384.0, 363.4 384.0 C 369.1 384.0, 369.1 384.0, 374.8 384.0 C 380.5 384.0, 380.5 384.0, 386.2 384.0 C 391.8 384.0, 391.8 384.0, 397.5 384.0 C 403.2 384.0, 403.2 384.0, 408.9 384.0 C 414.6 384.0, 414.6 384.0, 420.2 384.0 C 425.9 384.0, 425.9 384.0, 431.6 384.0 C 437.3 384.0, 437.3 384.0, 443.0 384.0 C 448.6 384.0, 448.6 384.0, 454.3 384.0 C 460.0 384.0, 460.0 384.0, 465.7 384.0 C 471.4 384.0, 471.4 384.0, 477.0 384.0 C 482.7 384.0, 482.7 382.8, 488.4 382.8 C 494.1 382.8, 494.1 384.0, 499.8 384.0 C 505.4 384.0, 505.4 384.0, 511.1 384.0 C 516.8 384.0, 516.8 384.0, 522.5 384.0 C 528.2 384.0, 528.2 384.0, 533.8 384.0 C 539.5 384.0, 539.5 384.0, 545.2 384.0 C 550.9 384.0, 550.9 384.0, 556.6 384.0 C 562.2 384.0, 562.2 384.0, 567.9 384.0 C 573.6 384.0, 573.6 384.0, 579.3 384.0 C 585.0 384.0, 585.0 381.5, 590.6 381.5 C 596.3 381.5, 596.3 382.8, 602.0 382.8 L 602.0 384.0 L 318.0 384.0 Z" fill="url(#swingFill-dark)" />
-  <path d="M 318.0 355.4 C 323.7 355.4, 323.7 384.0, 329.4 384.0 C 335.0 384.0, 335.0 384.0, 340.7 384.0 C 346.4 384.0, 346.4 312.0, 352.1 312.0 C 357.8 312.0, 357.8 384.0, 363.4 384.0 C 369.1 384.0, 369.1 384.0, 374.8 384.0 C 380.5 384.0, 380.5 384.0, 386.2 384.0 C 391.8 384.0, 391.8 384.0, 397.5 384.0 C 403.2 384.0, 403.2 384.0, 408.9 384.0 C 414.6 384.0, 414.6 384.0, 420.2 384.0 C 425.9 384.0, 425.9 384.0, 431.6 384.0 C 437.3 384.0, 437.3 384.0, 443.0 384.0 C 448.6 384.0, 448.6 384.0, 454.3 384.0 C 460.0 384.0, 460.0 384.0, 465.7 384.0 C 471.4 384.0, 471.4 384.0, 477.0 384.0 C 482.7 384.0, 482.7 382.8, 488.4 382.8 C 494.1 382.8, 494.1 384.0, 499.8 384.0 C 505.4 384.0, 505.4 384.0, 511.1 384.0 C 516.8 384.0, 516.8 384.0, 522.5 384.0 C 528.2 384.0, 528.2 384.0, 533.8 384.0 C 539.5 384.0, 539.5 384.0, 545.2 384.0 C 550.9 384.0, 550.9 384.0, 556.6 384.0 C 562.2 384.0, 562.2 384.0, 567.9 384.0 C 573.6 384.0, 573.6 384.0, 579.3 384.0 C 585.0 384.0, 585.0 381.5, 590.6 381.5 C 596.3 381.5, 596.3 382.8, 602.0 382.8" fill="none" stroke="url(#classicGrad-dark)" stroke-width="2.6" stroke-linecap="round" class="spark-anim" />
+  <path d="M 318.0 355.4 C 323.7 355.4, 323.7 384.0, 329.4 384.0 C 335.0 384.0, 335.0 384.0, 340.7 384.0 C 346.4 384.0, 346.4 312.0, 352.1 312.0 C 357.8 312.0, 357.8 384.0, 363.4 384.0 C 369.1 384.0, 369.1 384.0, 374.8 384.0 C 380.5 384.0, 380.5 384.0, 386.2 384.0 C 391.8 384.0, 391.8 384.0, 397.5 384.0 C 403.2 384.0, 403.2 384.0, 408.9 384.0 C 414.6 384.0, 414.6 384.0, 420.2 384.0 C 425.9 384.0, 425.9 384.0, 431.6 384.0 C 437.3 384.0, 437.3 384.0, 443.0 384.0 C 448.6 384.0, 448.6 384.0, 454.3 384.0 C 460.0 384.0, 460.0 384.0, 465.7 384.0 C 471.4 384.0, 471.4 384.0, 477.0 384.0 C 482.7 384.0, 482.7 382.8, 488.4 382.8 C 494.1 382.8, 494.1 384.0, 499.8 384.0 C 505.4 384.0, 505.4 384.0, 511.1 384.0 C 516.8 384.0, 516.8 384.0, 522.5 384.0 C 528.2 384.0, 528.2 384.0, 533.8 384.0 C 539.5 384.0, 539.5 384.0, 545.2 384.0 C 550.9 384.0, 550.9 384.0, 556.6 384.0 C 562.2 384.0, 562.2 384.0, 567.9 384.0 C 573.6 384.0, 573.6 384.0, 579.3 384.0 C 585.0 384.0, 585.0 381.5, 590.6 381.5 C 596.3 381.5, 596.3 377.8, 602.0 377.8 L 602.0 384.0 L 318.0 384.0 Z" fill="url(#swingFill-dark)" />
+  <path d="M 318.0 355.4 C 323.7 355.4, 323.7 384.0, 329.4 384.0 C 335.0 384.0, 335.0 384.0, 340.7 384.0 C 346.4 384.0, 346.4 312.0, 352.1 312.0 C 357.8 312.0, 357.8 384.0, 363.4 384.0 C 369.1 384.0, 369.1 384.0, 374.8 384.0 C 380.5 384.0, 380.5 384.0, 386.2 384.0 C 391.8 384.0, 391.8 384.0, 397.5 384.0 C 403.2 384.0, 403.2 384.0, 408.9 384.0 C 414.6 384.0, 414.6 384.0, 420.2 384.0 C 425.9 384.0, 425.9 384.0, 431.6 384.0 C 437.3 384.0, 437.3 384.0, 443.0 384.0 C 448.6 384.0, 448.6 384.0, 454.3 384.0 C 460.0 384.0, 460.0 384.0, 465.7 384.0 C 471.4 384.0, 471.4 384.0, 477.0 384.0 C 482.7 384.0, 482.7 382.8, 488.4 382.8 C 494.1 382.8, 494.1 384.0, 499.8 384.0 C 505.4 384.0, 505.4 384.0, 511.1 384.0 C 516.8 384.0, 516.8 384.0, 522.5 384.0 C 528.2 384.0, 528.2 384.0, 533.8 384.0 C 539.5 384.0, 539.5 384.0, 545.2 384.0 C 550.9 384.0, 550.9 384.0, 556.6 384.0 C 562.2 384.0, 562.2 384.0, 567.9 384.0 C 573.6 384.0, 573.6 384.0, 579.3 384.0 C 585.0 384.0, 585.0 381.5, 590.6 381.5 C 596.3 381.5, 596.3 377.8, 602.0 377.8" fill="none" stroke="url(#classicGrad-dark)" stroke-width="2.6" stroke-linecap="round" class="spark-anim" />
   <circle cx="352.1" cy="312.0" r="8" fill="#FB7185" fill-opacity="0.30" class="sense-ring" />
   <circle cx="352.1" cy="312.0" r="3.6" fill="#FCD34D" stroke="#0C1018" stroke-width="1.5" />
 
   <text x="322" y="406" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="0.06em" fill="#64748B">COMMITS</text>
-  <text x="322" y="427" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">353</text>
+  <text x="322" y="427" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">357</text>
   <line x1="408" y1="396" x2="408" y2="431" stroke="#1E2538" />
   <text x="422" y="406" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="0.06em" fill="#64748B">PULL REQS</text>
   <text x="422" y="427" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#60A5FA">22</text>
@@ -229,17 +248,17 @@
   <text x="528" y="406" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="0.06em" fill="#64748B">PRIVATE</text>
   <text x="528" y="427" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FB7185">5</text>
 
-  <!-- CARD E: SPIDER-MAN 2099 POWER RANK -->
+  <!-- CARD E: PROBLEM SOLVING -->
   
-  <clipPath id="sc-636-228-268-dark"><rect x="636" y="228" width="268" height="218" rx="16" /></clipPath>
-  <g clip-path="url(#sc-636-228-268-dark)">
+  <clipPath id="sc-636-228-268-218-dark"><rect x="636" y="228" width="268" height="218" rx="16" /></clipPath>
+  <g clip-path="url(#sc-636-228-268-218-dark)">
     <rect x="636" y="228" width="268" height="218" fill="url(#sheen-dark)" />
     <rect x="636" y="228" width="268" height="218" fill="url(#meshCyan-dark)" />
      <rect x="636" y="228" width="268" height="3" fill="url(#s2099Grad-dark)" />
   </g>
   <rect x="636.5" y="228.5" width="267" height="217" rx="16" fill="none" stroke="url(#glass-dark)" stroke-width="1" />
-  <g transform="translate(654 246) scale(0.6250)" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 0 1 15 0" /><path d="M7.5 12a4.5 4.5 0 0 1 9 0" /><circle cx="12" cy="12" r="1.4" /></g>
-  <text x="675" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="700" fill="#F8FAFC">Rank 2099</text>
+  <g transform="translate(654 246) scale(0.6250)" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5" /><path d="m9.5 13.5-1.5 7 4-2 4 2-1.5-7" /></g>
+  <text x="675" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#F8FAFC">Problem Solving</text>
   <text x="656" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.03em" fill="url(#s2099Grad-dark)">655+</text>
   <text x="750" y="284" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.08em" fill="#22D3EE">SOLVED</text>
   <text x="750" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">DSA &amp; Contests</text>

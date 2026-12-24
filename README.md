@@ -74,9 +74,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=dark" height="44" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, MongoDB, TypeScript, React, JavaScript, Tailwind CSS, Docker, Git, Maven, Postman" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&amp;theme=dark" height="44" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, MongoDB, TypeScript, React, JavaScript, Tailwind CSS, Docker, Git, Maven, Postman" />
   </picture>
 </div>
 

@@ -1,7 +1,6 @@
-// Original Spider-Verse Suit-Inspired Theme
-// Variants: Classic Red/Blue · Iron Spider (Red/Gold) · Future Foundation (Pearl/Obsidian)
-//           Amazing (Cobalt/Crimson) · Spider-Man 2099 (Neon Cyan/Crimson) · Stealth (Bio-Cyan)
-// Zero copyrighted logos/faces — pure original geometric webs, silk physics & suit palettes.
+// Original Spider-Verse Suit-Inspired Theme (v2 — Refined & Spacious)
+// Accurate engineering terminology + distinct suit palettes (Classic, Iron Spider, Future Foundation, Amazing, 2099).
+// Zero copyrighted logos/faces — pure original geometric webs, silk physics & smooth SMIL motion.
 
 const SV_THEMES = {
   dark: {
@@ -18,25 +17,19 @@ const SV_THEMES = {
     sub: '#CBD5E1',
     muted: '#94A3B8',
     subtle: '#64748B',
-    // Classic Red & Blue
     red: '#EF4444',
     redDeep: '#B91C1C',
     redBright: '#FB7185',
     blue: '#2563EB',
     blueBright: '#60A5FA',
-    // Iron Spider (Red & Molten Gold)
     gold: '#F59E0B',
     goldBright: '#FCD34D',
-    // Future Foundation (Stealth Pearl & Obsidian)
     pearl: '#E2E8F0',
     pearlPure: '#F8FAFC',
     stealth: '#1E293B',
-    // 2099 / Bio-Electric Cyan
     cyan: '#06B6D4',
     cyanBright: '#22D3EE',
     silk: '#E2E8F0',
-    silkGlow: '#67E8F9',
-    // Pills
     pillRed: '#FCA5A5',
     pillGold: '#FDE68A',
     pillBlue: '#93C5FD',
@@ -78,7 +71,6 @@ const SV_THEMES = {
     cyan: '#0369A1',
     cyanBright: '#0284C7',
     silk: '#64748B',
-    silkGlow: '#0284C7',
     pillRed: '#991B1B',
     pillGold: '#92400E',
     pillBlue: '#1E40AF',
@@ -115,6 +107,7 @@ const ICONS = {
   globe: '<circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />',
   web: '<circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" />',
   sense: '<path d="M4.5 12a7.5 7.5 0 0 1 15 0" /><path d="M7.5 12a4.5 4.5 0 0 1 9 0" /><circle cx="12" cy="12" r="1.4" />',
+  code: '<path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12" />',
 };
 
 function icon(name, x, y, size, color, strokeWidth = 1.8) {
@@ -158,7 +151,6 @@ function arcPath(cx, cy, r, start, end) {
   return `M ${s.x.toFixed(2)} ${s.y.toFixed(2)} A ${r} ${r} 0 ${span > 180 ? 1 : 0} 1 ${e.x.toFixed(2)} ${e.y.toFixed(2)}`;
 }
 
-// Corner radial spider-web canopy (quadrant: 'tr', 'tl', 'br', 'bl')
 function radialWeb(cx, cy, maxR, stroke, opacity, quad = 'tr') {
   const baseAngles = {
     tr: [185, 204, 223, 242, 261],
@@ -186,11 +178,9 @@ function radialWeb(cx, cy, maxR, stroke, opacity, quad = 'tr') {
   return out;
 }
 
-// Minimalist articulated geometric spider (zero copyrighted mark — sleek tech silhouette)
 function spiderSprite(t, scale = 1) {
   return `<g transform="scale(${scale})">
-    <!-- 8 articulated Iron-Spider-inspired legs -->
-    <g fill="none" stroke="${t.spiderAccent}" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" class="spider-legs">
+    <g fill="none" stroke="${t.spiderAccent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="spider-legs">
       <path d="M -2 -3 L -9 -9 L -15 -5" />
       <path d="M -3 -1 L -12 -4 L -16 1" />
       <path d="M -3 1 L -11 5 L -14 10" />
@@ -200,14 +190,11 @@ function spiderSprite(t, scale = 1) {
       <path d="M 3 1 L 11 5 L 14 10" />
       <path d="M 2 3 L 7 9 L 9 14" />
     </g>
-    <!-- Sleek armor body -->
-    <ellipse cx="0" cy="-3.5" rx="4.6" ry="5.6" fill="${t.spiderBody}" stroke="${t.spiderAccent}" stroke-width="0.9" />
-    <circle cx="0" cy="4" r="3.4" fill="${t.card}" stroke="${t.spiderAccent}" stroke-width="0.9" />
-    <!-- Expressive glowing eyes -->
-    <path d="M -2.3 3.2 L -0.7 4.7 L -2.3 5.2 Z" fill="${t.spiderEye}" />
-    <path d="M 2.3 3.2 L 0.7 4.7 L 2.3 5.2 Z" fill="${t.spiderEye}" />
-    <!-- Tiny golden emblem dot -->
-    <circle cx="0" cy="-3.5" r="1.4" fill="${t.spiderAccent}" />
+    <ellipse cx="0" cy="-3.5" rx="4.8" ry="5.9" fill="${t.spiderBody}" stroke="${t.spiderAccent}" stroke-width="0.9" />
+    <circle cx="0" cy="4.2" r="3.6" fill="${t.card}" stroke="${t.spiderAccent}" stroke-width="0.9" />
+    <path d="M -2.5 3.3 L -0.7 4.9 L -2.5 5.4 Z" fill="${t.spiderEye}" />
+    <path d="M 2.5 3.3 L 0.7 4.9 L 2.5 5.4 Z" fill="${t.spiderEye}" />
+    <circle cx="0" cy="-3.5" r="1.5" fill="${t.spiderAccent}" />
   </g>`;
 }
 
@@ -298,6 +285,12 @@ function svDefs(tn, t) {
       <stop offset="50%" stop-color="${t.blueBright}" />
       <stop offset="100%" stop-color="${t.redBright}" />
     </linearGradient>
+    <linearGradient id="silkRail-${tn}" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="${t.redBright}" />
+      <stop offset="35%" stop-color="${t.goldBright}" />
+      <stop offset="70%" stop-color="${t.cyanBright}" />
+      <stop offset="100%" stop-color="${t.blueBright}" />
+    </linearGradient>
     <radialGradient id="meshRed-${tn}" cx="12%" cy="18%" r="65%">
       <stop offset="0%" stop-color="${t.red}" stop-opacity="${tn === 'dark' ? '0.28' : '0.14'}" />
       <stop offset="100%" stop-color="${t.red}" stop-opacity="0" />
@@ -321,25 +314,24 @@ function svDefs(tn, t) {
 
 function svCss() {
   return `
-    @keyframes spinFast { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes sensePing { 0% { opacity: 0.9; transform: scale(0.75); } 100% { opacity: 0; transform: scale(1.9); } }
+    @keyframes sensePing { 0% { opacity: 0.9; transform: scale(0.75); } 100% { opacity: 0; transform: scale(1.95); } }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.42; } }
     @keyframes lineDraw { from { stroke-dashoffset: 620; } to { stroke-dashoffset: 0; } }
-    .spin-hud { transform-box: fill-box; transform-origin: center; animation: spinFast 14s linear infinite; }
-    .sense-ring { transform-box: fill-box; transform-origin: center; animation: sensePing 1.9s cubic-bezier(0.2, 0.8, 0.4, 1) infinite; }
-    .pulse { animation: pulse 1.9s ease-in-out infinite; }
-    .spark-anim { stroke-dasharray: 620; animation: lineDraw 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .sense-ring { transform-box: fill-box; transform-origin: center; animation: sensePing 1.8s cubic-bezier(0.2, 0.8, 0.4, 1) infinite; }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+    .spark-anim { stroke-dasharray: 620; animation: lineDraw 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
     @media (prefers-reduced-motion: reduce) {
-      .spin-hud, .sense-ring, .pulse, .spark-anim { animation: none !important; }
+      .sense-ring, .pulse, .spark-anim { animation: none !important; }
       .spark-anim { stroke-dashoffset: 0 !important; }
       .sense-ring { opacity: 0.35 !important; }
+      .smil-rot { display: none; }
     }`;
 }
 
 function cardFrame(x, y, w, h, rx, tn, t, inner = '') {
   return `
-  <clipPath id="sc-${x}-${y}-${w}-${tn}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" /></clipPath>
-  <g clip-path="url(#sc-${x}-${y}-${w}-${tn})">
+  <clipPath id="sc-${x}-${y}-${w}-${h}-${tn}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" /></clipPath>
+  <g clip-path="url(#sc-${x}-${y}-${w}-${h}-${tn})">
     <rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#sheen-${tn})" />
     ${inner}
   </g>
@@ -347,7 +339,7 @@ function cardFrame(x, y, w, h, rx, tn, t, inner = '') {
 }
 
 // ---------------------------------------------------------------------------
-// 1. SPIDER-VERSE SUIT BENTO HERO (920 x 462)
+// 1. HERO BENTO — Counter-rotating 3-ring reactor + accurate naming! (920 x 462)
 // ---------------------------------------------------------------------------
 function renderHero(tn, t, model) {
   const W = 920;
@@ -358,30 +350,35 @@ function renderHero(tn, t, model) {
   const amazing = { x: 300, y: 228, w: 320, h: 218 };
   const s2099 = { x: 636, y: 228, w: 268, h: 218 };
 
-  // Iron Spider Core + 4 subtle articulated mechanical waldo arcs
+  // Iron Spider Reactor: ALL 3 RINGS centered strictly at (0,0) inside translate(rcx, rcy)
+  //   Outer ring:  CLOCKWISE        (18s)
+  //   Middle ring: COUNTER-CLOCKWISE (12s)
+  //   Inner ring:  CLOCKWISE        (8s)
   const rcx = iron.x + 88;
-  const rcy = iron.y + 110;
-  let coreSegs = '';
+  const rcy = iron.y + 111;
+  let outerSegs = '';
   for (let i = 0; i < 8; i++) {
     const s = i * 45 + 6;
-    const lit = i < Math.max(3, Math.round(Math.min(1, model.totalContributions / 450) * 8));
-    coreSegs += `<path d="${arcPath(rcx, rcy, 54, s, s + 33)}" fill="none" stroke="${lit ? (i % 2 === 0 ? t.goldBright : t.redBright) : t.inset}" stroke-width="8" />`;
+    const lit = i < Math.max(4, Math.round(Math.min(1, model.totalContributions / 450) * 8));
+    outerSegs += `<path d="${arcPath(0, 0, 56, s, s + 33)}" fill="none" stroke="${lit ? (i % 2 === 0 ? t.goldBright : t.redBright) : t.inset}" stroke-width="7.5" stroke-linecap="round" />`;
   }
-  const streakEnd = 360 * Math.min(1, Math.max(0.2, model.streaks.longest / 30));
+  const midArcEnd = 360 * Math.min(1, Math.max(0.32, model.streaks.longest / 30));
+  const innerSegs = [0, 120, 240]
+    .map((a) => `<path d="${arcPath(0, 0, 35, a + 10, a + 95)}" fill="none" stroke="${t.goldBright}" stroke-width="2.4" stroke-linecap="round" opacity="0.88" />`)
+    .join('');
   const waldos = `
-    <path d="M ${iron.x + 16} ${iron.y + 62} Q ${iron.x + 36} ${iron.y + 42} ${rcx - 42} ${rcy - 42}" fill="none" stroke="${t.goldBright}" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round" />
-    <path d="M ${iron.x + 16} ${iron.y + 158} Q ${iron.x + 36} ${iron.y + 174} ${rcx - 42} ${rcy + 42}" fill="none" stroke="${t.goldBright}" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round" />`;
+    <path d="M ${iron.x + 14} ${iron.y + 62} Q ${iron.x + 34} ${iron.y + 42} ${rcx - 45} ${rcy - 45}" fill="none" stroke="${t.goldBright}" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round" />
+    <path d="M ${iron.x + 14} ${iron.y + 160} Q ${iron.x + 34} ${iron.y + 178} ${rcx - 45} ${rcy + 45}" fill="none" stroke="${t.goldBright}" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round" />`;
 
-  // Future Foundation Donut
+  // Stack Donut (Future Foundation visual style, clear accurate label "Stack")
   const dcx = ff.x + 76;
   const dcy = ff.y + 125;
   const langs = model.topLanguages.slice(0, 4);
   const totPct = langs.reduce((a, l) => a + l.pct, 0) || 100;
   let curA = 0;
-  const ffColors = [t.pearl, t.cyanBright, t.red, t.goldBright];
   const donutArcs = langs
     .map((l, idx) => {
-      const c = idx === 0 ? t.pearlPure : l.color || ffColors[idx % ffColors.length];
+      const c = idx === 0 ? t.pearlPure : l.color || t.cyanBright;
       const sw = Math.max(6, (l.pct / totPct) * 360 - 5);
       const d = arcPath(dcx, dcy, 47, curA + 2.5, curA + 2.5 + sw);
       curA += (l.pct / totPct) * 360;
@@ -403,20 +400,20 @@ function renderHero(tn, t, model) {
     })
     .join('');
 
-  // Amazing Spider-Man Web-Swing Velocity
+  // Commit Velocity sparkline
   const weekly = model.weeks.slice(-26).map((w) => (w.contributionDays || []).reduce((s, d) => s + d.contributionCount, 0));
   const peak = Math.max(0, ...weekly);
   const peakIdx = weekly.indexOf(peak);
   const { line, area, pts } = smoothAreaPaths(weekly, amazing.x + 18, amazing.y + 74, amazing.w - 36, 82);
   const peakPt = pts[peakIdx] || { x: amazing.x + 160, y: amazing.y + 100 };
 
-  // Spider-Man 2099 Power Rank
+  // Problem Solving
   const cp = model.competitive;
   const barW = s2099.w - 40;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="svh-t svh-d">
-  <title id="svh-t">${esc(model.config.displayName)} — Spider-Verse Suit Edition</title>
-  <desc id="svh-d">With great power comes great responsibility. Original Spider-Verse suit-inspired developer dashboard spanning Classic Red/Blue, Iron Spider, Future Foundation, Amazing, and 2099 themes.</desc>
+  <title id="svh-t">${esc(model.config.displayName)} — Developer Dashboard</title>
+  <desc id="svh-d">With great power comes great responsibility. ${model.totalContributions} contributions, ${cp.totalSolved}+ problems solved, GATE 2026 Qualified.</desc>
   <style>${svCss()}</style>
   <defs>
     ${svDefs(tn, t)}
@@ -441,7 +438,7 @@ function renderHero(tn, t, model) {
   </g>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="none" stroke="${t.border}" />
 
-  <!-- CARD A: CLASSIC SPIDER-MAN IDENTITY + MOTTO -->
+  <!-- CARD A: IDENTITY HERO -->
   ${cardFrame(
     hero.x, hero.y, hero.w, hero.h, 16, tn, t,
     `<rect x="${hero.x}" y="${hero.y}" width="${hero.w}" height="${hero.h}" fill="url(#meshRed-${tn})" />
@@ -450,8 +447,7 @@ function renderHero(tn, t, model) {
      ${radialWeb(hero.x, hero.y + hero.h, 108, t.blueBright, tn === 'dark' ? '0.12' : '0.14', 'bl')}
      <rect x="${hero.x}" y="${hero.y}" width="${hero.w}" height="3.5" fill="url(#classicGrad-${tn})" />`
   )}
-  <!-- Spider-sense arcs beside handle -->
-  <text x="${hero.x + 28}" y="${hero.y + 34}" font-family="${FONT_MONO}" font-size="9.8" font-weight="700" letter-spacing="0.11em" fill="${t.redBright}">CLASSIC SUIT  <tspan fill="${t.blueBright}">·</tspan>  0-YUVRAJSINGH</text>
+  <text x="${hero.x + 28}" y="${hero.y + 34}" font-family="${FONT_MONO}" font-size="9.8" font-weight="700" letter-spacing="0.11em" fill="${t.redBright}">PROFILE  <tspan fill="${t.blueBright}">·</tspan>  @0-YUVRAJSINGH</text>
   <g transform="translate(${hero.x + hero.w - 166}, ${hero.y + 18})">
     <rect width="142" height="23" rx="11.5" fill="${t.red}" fill-opacity="${t.badgeBgOp}" stroke="${t.redBright}" stroke-opacity="${t.badgeStrokeOp}" />
     <circle cx="15" cy="11.5" r="3.5" fill="${t.redBright}" class="sense-ring" />
@@ -461,27 +457,21 @@ function renderHero(tn, t, model) {
 
   <text x="${hero.x + 26}" y="${hero.y + 88}" font-family="${FONT_SANS}" font-size="47" font-weight="800" letter-spacing="-0.03em" fill="url(#svName-${tn})">${esc(model.config.displayName)}</text>
   <text x="${hero.x + 28}" y="${hero.y + 114}" font-family="${FONT_SANS}" font-size="15.2" font-weight="600" fill="${t.sub}">${esc(model.config.role)}  <tspan fill="${t.redBright}">·</tspan>  ${esc(model.config.stackLine)}</text>
-
-  <!-- Spider-Man Motto (editorial italic accent) -->
   <line x1="${hero.x + 28}" y1="${hero.y + 127}" x2="${hero.x + 31}" y2="${hero.y + 143}" stroke="${t.redBright}" stroke-width="2.5" stroke-linecap="round" />
   <text x="${hero.x + 39}" y="${hero.y + 139.5}" font-family="${FONT_SANS}" font-size="12" font-style="italic" fill="${t.sub}">“With great power comes great responsibility.”</text>
 
-  <!-- Pills row (strictly non-overlapping) -->
   <rect x="${hero.x + 28}" y="${hero.y + 157}" width="108" height="22" rx="11" fill="${t.inset}" stroke="${t.border}" />
   ${icon('pin', hero.x + 36, hero.y + 162, 12, t.redBright, 2)}
   <text x="${hero.x + 51}" y="${hero.y + 171.5}" font-family="${FONT_MONO}" font-size="9.2" fill="${t.sub}">${esc(model.config.location)}</text>
-
   <rect x="${hero.x + 143}" y="${hero.y + 157}" width="94" height="22" rx="11" fill="${t.inset}" stroke="${t.border}" />
   ${icon('grad', hero.x + 151, hero.y + 162, 12, t.goldBright, 2)}
   <text x="${hero.x + 166}" y="${hero.y + 171.5}" font-family="${FONT_MONO}" font-size="9.2" fill="${t.sub}">AKGEC · CS</text>
-
   <rect x="${hero.x + 244}" y="${hero.y + 157}" width="140" height="22" rx="11" fill="${t.blue}" fill-opacity="${t.badgeBgOp}" stroke="${t.blueBright}" stroke-opacity="${t.badgeStrokeOp}" />
   ${icon('award', hero.x + 252, hero.y + 162, 12, t.blueBright, 2)}
   <text x="${hero.x + 267}" y="${hero.y + 171.5}" font-family="${FONT_MONO}" font-size="9.2" font-weight="600" fill="${t.pillBlue}">GATE 2026 Qualified</text>
+  <text x="${hero.x + hero.w - 20}" y="${hero.y + 171.5}" text-anchor="end" font-family="${FONT_MONO}" font-size="7.6" letter-spacing="0.04em" fill="${t.subtle}">SPIDER-VERSE THEME</text>
 
-  <text x="${hero.x + hero.w - 20}" y="${hero.y + 171.5}" text-anchor="end" font-family="${FONT_MONO}" font-size="7.4" letter-spacing="0.03em" fill="${t.subtle}">SPIDER-VERSE EDITION</text>
-
-  <!-- CARD B: IRON SPIDER (RED & GOLD) CORE -->
+  <!-- CARD B: ACTIVITY CORE (3 counter-rotating concentric rings!) -->
   ${cardFrame(
     iron.x, iron.y, iron.w, iron.h, 16, tn, t,
     `<rect x="${iron.x}" y="${iron.y}" width="${iron.w}" height="${iron.h}" fill="url(#meshGold-${tn})" />
@@ -489,17 +479,38 @@ function renderHero(tn, t, model) {
      ${waldos}
      <rect x="${iron.x}" y="${iron.y}" width="${iron.w}" height="3.5" fill="url(#ironGrad-${tn})" />`
   )}
-  <text x="${iron.x + 20}" y="${iron.y + 30}" font-family="${FONT_MONO}" font-size="9.6" font-weight="700" letter-spacing="0.1em" fill="${t.goldBright}">IRON SPIDER CORE</text>
-  <text x="${iron.x + iron.w - 20}" y="${iron.y + 30}" text-anchor="end" font-family="${FONT_MONO}" font-size="8.8" fill="${t.redBright}">RED &amp; GOLD</text>
+  <text x="${iron.x + 20}" y="${iron.y + 30}" font-family="${FONT_MONO}" font-size="9.8" font-weight="700" letter-spacing="0.1em" fill="${t.goldBright}">ACTIVITY CORE</text>
+  <text x="${iron.x + iron.w - 20}" y="${iron.y + 30}" text-anchor="end" font-family="${FONT_MONO}" font-size="8.8" fill="${t.redBright}">LAST 12 MO</text>
 
-  <circle cx="${rcx}" cy="${rcy}" r="66" fill="none" stroke="${t.goldBright}" stroke-opacity="0.30" stroke-width="1" stroke-dasharray="5 5" class="spin-hud" />
-  <circle cx="${rcx}" cy="${rcy}" r="54" fill="none" stroke="${t.inset}" stroke-width="8" />
-  ${coreSegs}
-  <circle cx="${rcx}" cy="${rcy}" r="41" fill="none" stroke="${t.inset}" stroke-width="5.5" />
-  <path d="${arcPath(rcx, rcy, 41, 0, streakEnd)}" fill="none" stroke="${t.cyanBright}" stroke-width="5.5" stroke-linecap="round" />
-  <circle cx="${rcx}" cy="${rcy}" r="33" fill="${t.red}" fill-opacity="0.12" stroke="${t.goldBright}" stroke-opacity="0.40" stroke-width="1" />
-  <text x="${rcx}" y="${rcy + 5}" text-anchor="middle" font-family="${FONT_SANS}" font-size="22" font-weight="800" fill="${t.text}">${model.totalContributions}</text>
-  <text x="${rcx}" y="${rcy + 19}" text-anchor="middle" font-family="${FONT_MONO}" font-size="7.5" font-weight="700" letter-spacing="0.06em" fill="${t.goldBright}">CONTRIBUTIONS</text>
+  <!-- Concentric 3-ring counter-rotating reactor (exact origin (0,0) = zero wobble!) -->
+  <g transform="translate(${rcx}, ${rcy})">
+    <!-- Subtle outer dashed HUD reticle (clockwise 22s) -->
+    <g>
+      <circle cx="0" cy="0" r="66" fill="none" stroke="${t.goldBright}" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 6" />
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="22s" repeatCount="indefinite" class="smil-rot" />
+    </g>
+    <!-- OUTER segmented ring: CLOCKWISE (16s) -->
+    <g>
+      <circle cx="0" cy="0" r="56" fill="none" stroke="${t.inset}" stroke-width="7.5" />
+      ${outerSegs}
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="16s" repeatCount="indefinite" class="smil-rot" />
+    </g>
+    <!-- MIDDLE cyan streak ring: COUNTER-CLOCKWISE (11s) -->
+    <g>
+      <circle cx="0" cy="0" r="44.5" fill="none" stroke="${t.inset}" stroke-width="5.5" />
+      <path d="${arcPath(0, 0, 44.5, 0, midArcEnd)}" fill="none" stroke="${t.cyanBright}" stroke-width="5.5" stroke-linecap="round" />
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="11s" repeatCount="indefinite" class="smil-rot" />
+    </g>
+    <!-- INNER core ring: CLOCKWISE (7.5s) -->
+    <g>
+      <circle cx="0" cy="0" r="35" fill="${t.red}" fill-opacity="0.11" stroke="${t.goldBright}" stroke-opacity="0.22" stroke-width="1" />
+      ${innerSegs}
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="7.5s" repeatCount="indefinite" class="smil-rot" />
+    </g>
+    <!-- Upright center readout -->
+    <text x="0" y="5" text-anchor="middle" font-family="${FONT_SANS}" font-size="21" font-weight="800" fill="${t.text}">${model.totalContributions}</text>
+    <text x="0" y="18" text-anchor="middle" font-family="${FONT_MONO}" font-size="6.8" font-weight="700" letter-spacing="0.06em" fill="${t.goldBright}">CONTRIBUTIONS</text>
+  </g>
 
   <text x="${iron.x + 174}" y="${iron.y + 72}" font-family="${FONT_MONO}" font-size="8.8" letter-spacing="0.07em" fill="${t.subtle}">LONGEST STREAK</text>
   <text x="${iron.x + 174}" y="${iron.y + 90}" font-family="${FONT_SANS}" font-size="18" font-weight="800" fill="${t.goldBright}">${model.streaks.longest} days</text>
@@ -508,15 +519,15 @@ function renderHero(tn, t, model) {
   <text x="${iron.x + 174}" y="${iron.y + 157}" font-family="${FONT_MONO}" font-size="8.5" letter-spacing="0.05em" fill="${t.subtle}">REPOS · STARS · FORKS</text>
   <text x="${iron.x + 174}" y="${iron.y + 174}" font-family="${FONT_MONO}" font-size="12" font-weight="700" fill="${t.cyanBright}">${model.publicRepoCount} · ${model.totalStars} · ${model.totalForks}</text>
 
-  <!-- CARD C: FUTURE FOUNDATION STEALTH STACK DONUT -->
+  <!-- CARD C: STACK (Clean, accurate naming — Future Foundation white/obsidian hex aesthetic) -->
   ${cardFrame(
     ff.x, ff.y, ff.w, ff.h, 16, tn, t,
     `<rect x="${ff.x}" y="${ff.y}" width="${ff.w}" height="${ff.h}" fill="url(#ffHex-${tn})" opacity="0.9" />
      <rect x="${ff.x}" y="${ff.y}" width="${ff.w}" height="3" fill="url(#ffGrad-${tn})" />`
   )}
-  ${icon('hex', ff.x + 18, ff.y + 18, 15, t.pearlPure, 2)}
-  <text x="${ff.x + 39}" y="${ff.y + 30}" font-family="${FONT_SANS}" font-size="12.6" font-weight="700" fill="${t.text}">Future Stack</text>
-  <text x="${ff.x + ff.w - 18}" y="${ff.y + 30}" text-anchor="end" font-family="${FONT_MONO}" font-size="8.4" fill="${t.muted}">FOUNDATION</text>
+  ${icon('code', ff.x + 18, ff.y + 18, 15, t.pearlPure, 2)}
+  <text x="${ff.x + 39}" y="${ff.y + 30}" font-family="${FONT_SANS}" font-size="13" font-weight="700" fill="${t.text}">Stack</text>
+  <text x="${ff.x + ff.w - 18}" y="${ff.y + 30}" text-anchor="end" font-family="${FONT_MONO}" font-size="8.5" fill="${t.muted}">LANGUAGES</text>
 
   <polygon points="${hexPolygon(dcx, dcy, 62)}" fill="none" stroke="${t.pearl}" stroke-opacity="0.28" stroke-width="1" />
   <circle cx="${dcx}" cy="${dcy}" r="47" fill="none" stroke="${t.inset}" stroke-width="10.5" />
@@ -525,7 +536,7 @@ function renderHero(tn, t, model) {
   <text x="${dcx}" y="${dcy + 16}" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.4" font-weight="700" fill="${t.muted}">${esc(topLang.name.toUpperCase())}</text>
   ${langRows}
 
-  <!-- CARD D: AMAZING SPIDER-MAN WEB-SWING VELOCITY -->
+  <!-- CARD D: COMMIT VELOCITY -->
   ${cardFrame(
     amazing.x, amazing.y, amazing.w, amazing.h, 16, tn, t,
     `<rect x="${amazing.x}" y="${amazing.y}" width="${amazing.w}" height="${amazing.h}" fill="url(#meshBlue-${tn})" opacity="0.55" />
@@ -533,7 +544,7 @@ function renderHero(tn, t, model) {
      <rect x="${amazing.x}" y="${amazing.y}" width="${amazing.w}" height="3" fill="url(#classicGrad-${tn})" />`
   )}
   ${icon('web', amazing.x + 18, amazing.y + 18, 15, t.redBright, 2)}
-  <text x="${amazing.x + 39}" y="${amazing.y + 30}" font-family="${FONT_SANS}" font-size="12.6" font-weight="700" fill="${t.text}">Web Velocity</text>
+  <text x="${amazing.x + 39}" y="${amazing.y + 30}" font-family="${FONT_SANS}" font-size="12.8" font-weight="700" fill="${t.text}">Commit Velocity</text>
   <rect x="${amazing.x + amazing.w - 102}" y="${amazing.y + 16}" width="82" height="20" rx="10" fill="${t.red}" fill-opacity="${t.badgeBgOp}" stroke="${t.redBright}" stroke-opacity="${t.badgeStrokeOp}" />
   <text x="${amazing.x + amazing.w - 61}" y="${amazing.y + 29.5}" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.2" font-weight="700" fill="${t.pillRed}">Peak ${peak}/wk</text>
 
@@ -554,14 +565,14 @@ function renderHero(tn, t, model) {
   <text x="${amazing.x + 228}" y="${amazing.y + 178}" font-family="${FONT_MONO}" font-size="9" letter-spacing="0.06em" fill="${t.subtle}">PRIVATE</text>
   <text x="${amazing.x + 228}" y="${amazing.y + 199}" font-family="${FONT_SANS}" font-size="17" font-weight="800" fill="${t.redBright}">${model.restricted}</text>
 
-  <!-- CARD E: SPIDER-MAN 2099 POWER RANK -->
+  <!-- CARD E: PROBLEM SOLVING -->
   ${cardFrame(
     s2099.x, s2099.y, s2099.w, s2099.h, 16, tn, t,
     `<rect x="${s2099.x}" y="${s2099.y}" width="${s2099.w}" height="${s2099.h}" fill="url(#meshCyan-${tn})" />
      <rect x="${s2099.x}" y="${s2099.y}" width="${s2099.w}" height="3" fill="url(#s2099Grad-${tn})" />`
   )}
-  ${icon('sense', s2099.x + 18, s2099.y + 18, 15, t.cyanBright, 2)}
-  <text x="${s2099.x + 39}" y="${s2099.y + 30}" font-family="${FONT_SANS}" font-size="12.6" font-weight="700" fill="${t.text}">Rank 2099</text>
+  ${icon('award', s2099.x + 18, s2099.y + 18, 15, t.cyanBright, 2)}
+  <text x="${s2099.x + 39}" y="${s2099.y + 30}" font-family="${FONT_SANS}" font-size="12.8" font-weight="700" fill="${t.text}">Problem Solving</text>
   <text x="${s2099.x + 20}" y="${s2099.y + 68}" font-family="${FONT_SANS}" font-size="36" font-weight="800" letter-spacing="-0.03em" fill="url(#s2099Grad-${tn})">${cp.totalSolved}+</text>
   <text x="${s2099.x + 114}" y="${s2099.y + 56}" font-family="${FONT_MONO}" font-size="9" font-weight="700" letter-spacing="0.08em" fill="${t.cyanBright}">SOLVED</text>
   <text x="${s2099.x + 114}" y="${s2099.y + 70}" font-family="${FONT_SANS}" font-size="11" fill="${t.muted}">DSA &amp; Contests</text>
@@ -582,22 +593,29 @@ function renderHero(tn, t, model) {
 }
 
 // ---------------------------------------------------------------------------
-// 2. SIGNATURE SHOWSTOPPER: SPIDER DRAGGING CONTRIBUTIONS ON WEBS LIKE PREY!
-//    (Saved as snake-dark.svg / snake-light.svg so README works across all themes)
+// 2. SPIDER-PREY CONTRIBUTION WEB — True Cause & Effect + Eating + Respawn!
+//    Each 5.4s hunt (×3 = 16.2s):
+//      0.0–0.45s: Shoot silk line from Web Nest to target square
+//      0.45–1.25s: Spider scurries out along silk to target
+//      1.25–1.60s: Target square HOLLOWS OUT (grabbed!) + Spider-Sense snap ring
+//      1.60–2.70s: Cocooned prey gets dragged straight back to the nest
+//      2.70–4.20s: EATING PHASE — spider pulses/chews + prey shrinks into nest
+//                  + glowing energy ripple & energy crumbs burst outward!
+//      4.20–5.40s: Target cell smoothly re-blooms back to full color on its own!
 // ---------------------------------------------------------------------------
 function renderSpiderPrey(tn, t, model) {
   const W = 920;
-  const H = 208;
-  const card = { x: 16, y: 12, w: 888, h: 184 };
+  const H = 212;
+  const card = { x: 16, y: 12, w: 888, h: 188 };
   const nestX = card.x + 56;
-  const nestY = card.y + 106;
+  const nestY = card.y + 108;
 
   const weeks = model.weeks.slice(-53);
   const cols = weeks.length;
   const cell = 11.4;
   const step = 14.3;
-  const gridX = card.x + 114;
-  const gridY = card.y + 60;
+  const gridX = card.x + 116;
+  const gridY = card.y + 62;
 
   let lastM = -1;
   let months = '';
@@ -626,7 +644,7 @@ function renderSpiderPrey(tn, t, model) {
     }
   }
 
-  // Pick 3 real, well-spaced brightest contribution squares to hunt as "prey"!
+  // Pick 3 real well-spaced brightest contribution squares
   const byCount = [...activeCells].sort((a, b) => b.count - a.count);
   const prey = [];
   for (const cand of byCount) {
@@ -636,115 +654,131 @@ function renderSpiderPrey(tn, t, model) {
   while (prey.length < 3 && activeCells.length > 0) {
     prey.push(activeCells[Math.min(activeCells.length - 1, prey.length)]);
   }
-  if (prey.length === 0) {
+  if (!prey.length) {
     prey.push({ x: gridX + 200, y: gridY + 30, cx: gridX + 205.7, cy: gridY + 35.7, count: 5, lvl: 4 });
   }
 
-  // Build sequential hunting keyframes across 12 seconds (3 × 4s hunts)
-  const totalDur = prey.length * 4;
-  const silkAnims = [];
-  const preyAnims = [];
+  const slotDur = 5.4;
+  const totalDur = prey.length * slotDur;
   const spX = [];
   const spY = [];
-  const spKeyTimes = [];
   const spRot = [];
+  const spKt = [];
+  const spScale = [];
 
-  prey.forEach((p, idx) => {
-    const startT = idx * 4;
-    const t0 = startT / totalDur;
-    const tShoot = (startT + 0.55) / totalDur;
-    const tArrive = (startT + 1.45) / totalDur;
-    const tGrab = (startT + 1.85) / totalDur;
-    const tReel = (startT + 3.45) / totalDur;
-    const tEnd = Math.min(1, (startT + 3.98) / totalDur);
-
-    const dx = p.cx - nestX;
-    const dy = p.cy - nestY;
-    const ang = (Math.atan2(dy, dx) * 180) / Math.PI + 90;
-    const angBack = ang + 180;
-
-    // Spider position along dragline
-    spKeyTimes.push(t0, tShoot, tArrive, tGrab, tReel, tEnd);
-    spX.push(nestX, nestX, p.cx, p.cx, nestX + 12, nestX);
-    spY.push(nestY, nestY, p.cy, p.cy, nestY, nestY);
-    spRot.push(ang, ang, ang, angBack, angBack, ang);
-
-    // Silk dragline shooting out to prey, then reeling back with it
-    silkAnims.push(`
-    <line x1="${nestX}" y1="${nestY}" x2="${nestX}" y2="${nestY}" stroke="${t.silk}" stroke-width="1.35" stroke-opacity="0.88" stroke-linecap="round">
-      <animate attributeName="x2" values="${nestX};${p.cx.toFixed(1)};${p.cx.toFixed(1)};${nestX + 12};${nestX};${nestX}" keyTimes="0;${(tShoot - t0 + 0.001).toFixed(3)};${(tGrab - t0).toFixed(3)};${(tReel - t0).toFixed(3)};${(tEnd - t0).toFixed(3)};1" dur="4s" begin="${startT}s" repeatCount="indefinite" calcMode="linear" />
-      <animate attributeName="y2" values="${nestY};${p.cy.toFixed(1)};${p.cy.toFixed(1)};${nestY};${nestY};${nestY}" keyTimes="0;${(tShoot - t0 + 0.001).toFixed(3)};${(tGrab - t0).toFixed(3)};${(tReel - t0).toFixed(3)};${(tEnd - t0).toFixed(3)};1" dur="4s" begin="${startT}s" repeatCount="indefinite" calcMode="linear" />
-      <animate attributeName="opacity" values="0;0.95;0.95;0.95;0;0" keyTimes="0;0.08;0.48;0.84;0.92;1" dur="${totalDur}s" begin="${startT}s" repeatCount="indefinite" />
-    </line>`);
-  });
-
-  // Clean per-prey silk + dragged cocooned contribution tile + capture ripple
   const huntLayers = prey
     .map((p, idx) => {
-      const startFrac = (idx * 4) / totalDur;
-      const dur = 4;
-      const beginStr = `${idx * 4}s`;
-      // Because repeatCount loops every `totalDur`, use full totalDur keyTimes for perfect sync!
-      const kt = (offsetSec) => ((idx * 4 + offsetSec) / totalDur).toFixed(4);
-      const pts = [
-        [0, 0],
-        [kt(0.01), 0],
-        [kt(0.55), 1],
-        [kt(1.85), 1],
-        [kt(3.45), 1],
-        [kt(3.62), 0],
-        [1, 0],
-      ];
-      // Ensure strictly monotonic keyTimes & safe bounds
-      const a0 = Number(kt(0.01));
-      const a1 = Number(kt(0.55));
-      const a2 = Number(kt(1.45));
-      const a3 = Number(kt(1.85));
-      const a4 = Number(kt(3.45));
-      const a5 = Math.min(0.999, Number(kt(3.75)));
-      void beginStr; void dur; void startFrac; void pts;
+      const base = idx * slotDur;
+      const kt = (offset) => Number(Math.min(0.9995, Math.max(0.0005, (base + offset) / totalDur)).toFixed(4));
+
+      const kStart = kt(0.01);
+      const kShoot = kt(0.45);
+      const kArrive = kt(1.25);
+      const kGrab = kt(1.60);
+      const kNest = kt(2.70);
+      const kEat1 = kt(3.05);
+      const kEat2 = kt(3.40);
+      const kEat3 = kt(3.75);
+      const kDone = kt(4.15);
+      const kRegrow = kt(5.25);
+
+      const dx = p.cx - nestX;
+      const dy = p.cy - nestY;
+      const angOut = Number(((Math.atan2(dy, dx) * 180) / Math.PI + 90).toFixed(1));
+      const angIn = Number((angOut + 180).toFixed(1));
+
+      // Spider locomotion + visible eating chew/swell inside Web Nest!
+      spKt.push(kStart, kShoot, kArrive, kGrab, kNest, kEat1, kEat2, kEat3, kDone, kRegrow);
+      spX.push(nestX, nestX, p.cx, p.cx, nestX, nestX, nestX, nestX, nestX, nestX);
+      spY.push(nestY, nestY, p.cy, p.cy, nestY, nestY, nestY, nestY, nestY, nestY);
+      spRot.push(angOut, angOut, angOut, angIn, angOut, angOut, angOut, angOut, angOut, angOut);
+      spScale.push(1.0, 1.0, 1.0, 1.06, 1.08, 1.24, 1.04, 1.22, 1.02, 1.0);
+
+      // Cause & effect: hollow dark slot appears over the source square while prey is taken,
+      // then gently fades away as the square "comes back out on its own"!
+      const hollowMask = `<rect x="${p.x.toFixed(1)}" y="${p.y.toFixed(1)}" width="${cell}" height="${cell}" rx="3" fill="${t.inset}" stroke="${t.goldBright}" stroke-width="0.9" stroke-dasharray="2 2" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;1;0;0" keyTimes="0;${kArrive};${kGrab};${kDone};${kt(4.65)};${kRegrow};1" dur="${totalDur}s" repeatCount="indefinite" />
+      </rect>`;
+
+      // Re-bloom glow ring when the square returns on its own!
+      const respawnRing = `<circle cx="${p.cx.toFixed(1)}" cy="${p.cy.toFixed(1)}" r="5" fill="none" stroke="${t.cyanBright}" stroke-width="1.4" opacity="0">
+        <animate attributeName="r" values="5;5;15;15;5" keyTimes="0;${kt(4.60)};${kRegrow};${kt(5.32)};1" dur="${totalDur}s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;${kt(4.60)};${kRegrow};${kt(5.32)};1" dur="${totalDur}s" repeatCount="indefinite" />
+      </circle>`;
+
+      // Energy crumbs bursting outward from nest as spider eats the prey!
+      const crumbAngles = [0, 72, 144, 216, 288];
+      const crumbs = crumbAngles
+        .map((ang) => {
+          const rad = (ang * Math.PI) / 180;
+          const ex = (nestX + Math.cos(rad) * 24).toFixed(1);
+          const ey = (nestY + Math.sin(rad) * 24).toFixed(1);
+          return `<circle cx="${nestX}" cy="${nestY}" r="2.2" fill="${t.goldBright}" opacity="0">
+            <animate attributeName="cx" values="${nestX};${nestX};${ex};${nestX};${nestX}" keyTimes="0;${kNest};${kEat2};${kDone};1" dur="${totalDur}s" repeatCount="indefinite" />
+            <animate attributeName="cy" values="${nestY};${nestY};${ey};${nestY};${nestY}" keyTimes="0;${kNest};${kEat2};${kDone};1" dur="${totalDur}s" repeatCount="indefinite" />
+            <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;${kNest};${kEat1};${kDone};1" dur="${totalDur}s" repeatCount="indefinite" />
+          </circle>`;
+        })
+        .join('');
 
       return `
-      <!-- Silk line from nest to prey #${idx + 1} -->
-      <line x1="${nestX}" y1="${nestY}" x2="${nestX}" y2="${nestY}" stroke="${t.silk}" stroke-width="1.4" stroke-dasharray="3 1" stroke-linecap="round">
-        <animate attributeName="x2" values="${nestX};${nestX};${p.cx.toFixed(1)};${p.cx.toFixed(1)};${nestX + 8};${nestX};${nestX}" keyTimes="0;${a0};${a1};${a3};${a4};${a5};1" dur="${totalDur}s" repeatCount="indefinite" />
-        <animate attributeName="y2" values="${nestY};${nestY};${p.cy.toFixed(1)};${p.cy.toFixed(1)};${nestY};${nestY};${nestY}" keyTimes="0;${a0};${a1};${a3};${a4};${a5};1" dur="${totalDur}s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;0.88;0.95;0.9;0;0" keyTimes="0;${a0};${a1};${a3};${a4};${a5};1" dur="${totalDur}s" repeatCount="indefinite" />
+      ${hollowMask}
+      ${respawnRing}
+      <!-- Silk dragline shooting out & reeling prey home -->
+      <line x1="${nestX}" y1="${nestY}" x2="${nestX}" y2="${nestY}" stroke="${t.silk}" stroke-width="1.45" stroke-dasharray="3 1" stroke-linecap="round">
+        <animate attributeName="x2" values="${nestX};${nestX};${p.cx.toFixed(1)};${p.cx.toFixed(1)};${nestX};${nestX};${nestX}" keyTimes="0;${kStart};${kShoot};${kGrab};${kNest};${kEat1};1" dur="${totalDur}s" repeatCount="indefinite" />
+        <animate attributeName="y2" values="${nestY};${nestY};${p.cy.toFixed(1)};${p.cy.toFixed(1)};${nestY};${nestY};${nestY}" keyTimes="0;${kStart};${kShoot};${kGrab};${kNest};${kEat1};1" dur="${totalDur}s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;0.9;0.95;0.9;0;0" keyTimes="0;${kStart};${kShoot};${kGrab};${kNest};${kEat1};1" dur="${totalDur}s" repeatCount="indefinite" />
       </line>
-      <!-- Target Spider-Sense capture ring -->
-      <circle cx="${p.cx.toFixed(1)}" cy="${p.cy.toFixed(1)}" r="6" fill="none" stroke="${t.goldBright}" stroke-width="1.5" opacity="0">
-        <animate attributeName="r" values="6;6;17;17;6;6" keyTimes="0;${a2};${a3};${a4};${a5};1" dur="${totalDur}s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;0.9;0;0;0" keyTimes="0;${a2};${a3};${a4};${a5};1" dur="${totalDur}s" repeatCount="indefinite" />
+      <!-- Grab capture ring -->
+      <circle cx="${p.cx.toFixed(1)}" cy="${p.cy.toFixed(1)}" r="5" fill="none" stroke="${t.goldBright}" stroke-width="1.6" opacity="0">
+        <animate attributeName="r" values="5;5;16;16;5" keyTimes="0;${kArrive};${kGrab};${kt(2.05)};1" dur="${totalDur}s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="0;${kArrive};${kGrab};${kt(2.05)};1" dur="${totalDur}s" repeatCount="indefinite" />
       </circle>
-      <!-- Cocooned contribution prey dragged back to the nest! -->
+      <!-- Cocooned prey dragged back AND visibly shrinking as spider eats it! -->
       <g opacity="0">
-        <animateTransform attributeName="transform" type="translate" values="${p.cx.toFixed(1)} ${p.cy.toFixed(1)};${p.cx.toFixed(1)} ${p.cy.toFixed(1)};${p.cx.toFixed(1)} ${p.cy.toFixed(1)};${(nestX + 8).toFixed(1)} ${nestY.toFixed(1)};${nestX} ${nestY};${p.cx.toFixed(1)} ${p.cy.toFixed(1)}" keyTimes="0;${a2};${a3};${a4};${a5};1" dur="${totalDur}s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;${a2};${a3};${a4};${a5};1" dur="${totalDur}s" repeatCount="indefinite" />
-        <rect x="-6.5" y="-6.5" width="13" height="13" rx="3.5" fill="${t.goldBright}" stroke="${t.red}" stroke-width="1.4" />
-        <path d="M -5 -3 L 5 3 M -5 3 L 5 -3" stroke="${t.silk}" stroke-width="1.1" opacity="0.9" />
-      </g>`;
+        <animateTransform attributeName="transform" type="translate" values="${p.cx.toFixed(1)} ${p.cy.toFixed(1)};${p.cx.toFixed(1)} ${p.cy.toFixed(1)};${p.cx.toFixed(1)} ${p.cy.toFixed(1)};${nestX} ${nestY};${nestX} ${nestY};${nestX} ${nestY}" keyTimes="0;${kArrive};${kGrab};${kNest};${kDone};1" dur="${totalDur}s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;${kArrive};${kGrab};${kEat3};${kDone};1" dur="${totalDur}s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1;1;0.78;0.52;0.18;0;0" keyTimes="0;${kGrab};${kNest};${kEat1};${kEat2};${kEat3};${kDone};1" dur="${totalDur}s" repeatCount="indefinite" />
+          <rect x="-6.8" y="-6.8" width="13.6" height="13.6" rx="3.5" fill="${t.goldBright}" stroke="${t.red}" stroke-width="1.4" />
+          <path d="M -5 -3.5 L 5 3.5 M -5 3.5 L 5 -3.5" stroke="${t.silk}" stroke-width="1.15" />
+        </g>
+      </g>
+      <!-- Nest eating pulse ripple + energy crumbs -->
+      <circle cx="${nestX}" cy="${nestY}" r="10" fill="none" stroke="${t.redBright}" stroke-width="1.6" opacity="0">
+        <animate attributeName="r" values="10;10;29;12;10" keyTimes="0;${kNest};${kEat2};${kDone};1" dur="${totalDur}s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;${kNest};${kEat1};${kDone};1" dur="${totalDur}s" repeatCount="indefinite" />
+      </circle>
+      ${crumbs}
+      <!-- Subtle status label inside nest during eating -->
+      <text x="${nestX}" y="${card.y + 162}" text-anchor="middle" font-family="${FONT_MONO}" font-size="7.8" font-weight="700" letter-spacing="0.06em" fill="${t.redBright}" opacity="0">
+        CONSUMING
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;${kNest};${kEat1};${kEat3};${kDone};1" dur="${totalDur}s" repeatCount="indefinite" />
+      </text>`;
     })
     .join('\n');
 
-  // Monotonic keyTimes for the spider body travel
-  const ktFixed = spKeyTimes.map((v, i) => (i === 0 ? 0 : i === spKeyTimes.length - 1 ? 1 : Number(v.toFixed(4))));
-  for (let i = 1; i < ktFixed.length; i++) {
-    if (ktFixed[i] <= ktFixed[i - 1]) ktFixed[i] = Math.min(1, ktFixed[i - 1] + 0.0005);
+  // Strict monotonic keyTimes with explicit 0 and 1 endpoints
+  const ktAll = [0, ...spKt, 1];
+  for (let i = 1; i < ktAll.length; i++) {
+    if (ktAll[i] <= ktAll[i - 1]) ktAll[i] = Math.min(1, ktAll[i - 1] + 0.0002);
   }
-  const xVals = spX.map((v) => v.toFixed(1)).join(';');
-  const yVals = spY.map((v) => v.toFixed(1)).join(';');
-  const rotVals = spRot.map((v) => v.toFixed(1)).join(';');
-  const ktStr = ktFixed.join(';');
+  const padArr = (arr) => [arr[0], ...arr, arr[arr.length - 1]];
+  const posVals = padArr(spX.map((x, i) => `${x.toFixed(1)} ${spY[i].toFixed(1)}`)).join(';');
+  const rotVals = padArr(spRot).join(';');
+  const scaleVals = padArr(spScale).join(';');
+  const ktStr = ktAll.join(';');
 
   const lx = card.x + card.w - 134;
   const ly = card.y + 18;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="sp-t sp-d">
-  <title id="sp-t">Animated Spider Dragging GitHub Contributions Like Prey</title>
-  <desc id="sp-d">52-week GitHub contribution web matrix with an animated geometric spider shooting silk threads to capture and drag ${model.totalContributions} contributions back to its nest.</desc>
+  <title id="sp-t">Animated Spider-Web Contribution Matrix</title>
+  <desc id="sp-d">52-week GitHub contribution grid where an animated spider shoots silk, captures top contribution squares, drags them back, consumes them in its nest, and watches each square bloom back on its own.</desc>
   <style>
-    @keyframes scurry { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.88); } }
-    .spider-legs { transform-box: fill-box; transform-origin: center; animation: scurry 0.34s ease-in-out infinite; }
+    @keyframes scurry { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.84); } }
+    .spider-legs { transform-box: fill-box; transform-origin: center; animation: scurry 0.28s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
       .hunt-anim { display: none; }
       .spider-legs { animation: none !important; }
@@ -757,20 +791,18 @@ function renderSpiderPrey(tn, t, model) {
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
   ${cardFrame(card.x, card.y, card.w, card.h, 16, tn, t, `
     <rect x="${card.x}" y="${card.y}" width="${card.w}" height="${card.h}" fill="url(#meshRed-${tn})" opacity="0.45" />
-    ${radialWeb(card.x, card.y + card.h / 2, 108, t.silk, tn === 'dark' ? '0.28' : '0.32', 'bl')}
-    ${radialWeb(card.x, card.y + card.h / 2, 108, t.silk, tn === 'dark' ? '0.28' : '0.32', 'tl')}
+    ${radialWeb(card.x, card.y + card.h / 2, 110, t.silk, tn === 'dark' ? '0.28' : '0.32', 'bl')}
+    ${radialWeb(card.x, card.y + card.h / 2, 110, t.silk, tn === 'dark' ? '0.28' : '0.32', 'tl')}
     <rect x="${card.x}" y="${card.y}" width="${card.w}" height="3" fill="url(#classicGrad-${tn})" />
   `)}
 
-  <!-- Corner Web Nest / Lair -->
-  <circle cx="${nestX}" cy="${nestY}" r="18" fill="${t.red}" fill-opacity="0.10" stroke="${t.silk}" stroke-opacity="0.35" stroke-dasharray="3 3" />
-  <circle cx="${nestX}" cy="${nestY}" r="9" fill="${t.card}" stroke="${t.goldBright}" stroke-opacity="0.55" stroke-width="1" />
-  <text x="${nestX}" y="${card.y + 165}" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.2" font-weight="700" letter-spacing="0.08em" fill="${t.goldBright}">WEB NEST</text>
+  <circle cx="${nestX}" cy="${nestY}" r="20" fill="${t.red}" fill-opacity="0.10" stroke="${t.silk}" stroke-opacity="0.35" stroke-dasharray="3 3" />
+  <circle cx="${nestX}" cy="${nestY}" r="10" fill="${t.card}" stroke="${t.goldBright}" stroke-opacity="0.55" stroke-width="1" />
+  <text x="${nestX}" y="${card.y + 175}" text-anchor="middle" font-family="${FONT_MONO}" font-size="8" font-weight="700" letter-spacing="0.08em" fill="${t.goldBright}">WEB NEST</text>
 
-  <!-- Header -->
   ${icon('web', card.x + 20, card.y + 15, 16, t.redBright, 2)}
-  <text x="${card.x + 42}" y="${card.y + 27}" font-family="${FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="${t.text}">CONTRIBUTION HUNT</text>
-  <text x="${card.x + 196}" y="${card.y + 27}" font-family="${FONT_MONO}" font-size="9.2" fill="${t.subtle}">·  ${model.totalContributions} CONTRIBUTIONS  ·  REELING TOP COMMITS LIKE PREY</text>
+  <text x="${card.x + 42}" y="${card.y + 27}" font-family="${FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="${t.text}">CONTRIBUTION WEB</text>
+  <text x="${card.x + 190}" y="${card.y + 27}" font-family="${FONT_MONO}" font-size="9.2" fill="${t.subtle}">·  ${model.totalContributions} CONTRIBUTIONS  ·  CAPTURE → CONSUME → RESPAWN</text>
 
   <text x="${lx - 8}" y="${ly + 9}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.2" fill="${t.subtle}">Less</text>
   ${t.heat.map((c, i) => `<rect x="${lx + i * 13}" y="${ly}" width="10" height="10" rx="2.5" fill="${c}" />`).join('')}
@@ -779,19 +811,20 @@ function renderSpiderPrey(tn, t, model) {
   ${months}
   ${rects.join('\n  ')}
 
-  <!-- Animated prey hunting & spider locomotion -->
   <g class="hunt-anim">
     ${huntLayers}
     <g>
-      <animateTransform attributeName="transform" type="translate" values="${xVals.split(';').map((x, i) => `${x} ${yVals.split(';')[i]}`).join(';')}" keyTimes="${ktStr}" dur="${totalDur}s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="${posVals}" keyTimes="${ktStr}" dur="${totalDur}s" repeatCount="indefinite" />
       <g>
         <animateTransform attributeName="transform" type="rotate" values="${rotVals}" keyTimes="${ktStr}" dur="${totalDur}s" repeatCount="indefinite" />
-        ${spiderSprite(t, 1.0)}
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="${scaleVals}" keyTimes="${ktStr}" dur="${totalDur}s" repeatCount="indefinite" />
+          ${spiderSprite(t, 1.05)}
+        </g>
       </g>
     </g>
   </g>
 
-  <!-- Static spider fallback for reduced-motion users -->
   <g class="static-spider" transform="translate(${nestX}, ${nestY}) rotate(90)">
     ${spiderSprite(t, 1.0)}
   </g>
@@ -799,31 +832,34 @@ function renderSpiderPrey(tn, t, model) {
 }
 
 // ---------------------------------------------------------------------------
-// 3. SUIT-THEMED ANIMATED ARCHITECTURES (920 x 368)
+// 3. FULL-WIDTH STACKED SYSTEM ARCHITECTURES (920 x 540 — spacious, ZERO clipping!)
 // ---------------------------------------------------------------------------
-function archNode(x, y, w, h, title, sub, iconName, accent, t) {
+function wideNode(x, y, w, h, title, sub, iconName, accent, t) {
   return `<g>
-    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${t.node}" stroke="${accent}" stroke-opacity="0.58" stroke-width="1" />
-    <rect x="${x}" y="${y}" width="${w}" height="3" rx="1.5" fill="${accent}" opacity="0.92" />
-    ${icon(iconName, x + 10, y + 12, 14, accent, 1.9)}
-    <text x="${x + 29}" y="${y + 23}" font-family="${FONT_SANS}" font-size="10.8" font-weight="700" fill="${t.text}">${esc(title)}</text>
-    <text x="${x + 10}" y="${y + 40}" font-family="${FONT_MONO}" font-size="8.6" fill="${t.muted}">${esc(sub)}</text>
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${t.node}" stroke="${accent}" stroke-opacity="0.60" stroke-width="1.2" />
+    <rect x="${x}" y="${y}" width="${w}" height="3.5" rx="1.75" fill="${accent}" opacity="0.92" />
+    ${icon(iconName, x + 14, y + 16, 17, accent, 1.9)}
+    <text x="${x + 38}" y="${y + 29}" font-family="${FONT_SANS}" font-size="13.2" font-weight="700" fill="${t.text}">${esc(title)}</text>
+    <text x="${x + 14}" y="${y + 49}" font-family="${FONT_MONO}" font-size="10.2" fill="${t.muted}">${esc(sub)}</text>
   </g>`;
 }
 
 function fastPacket(pathD, color, dur, begin) {
-  return `<path d="${pathD}" fill="none" stroke="${color}" stroke-width="1.6" stroke-opacity="0.48" stroke-dasharray="4 3" />
-  <circle r="3.6" fill="${color}" class="sv-pkt"><animateMotion dur="${dur}s" begin="${begin}s" repeatCount="indefinite" path="${pathD}" /></circle>`;
+  return `<path d="${pathD}" fill="none" stroke="${color}" stroke-width="1.9" stroke-opacity="0.48" stroke-dasharray="5 4" />
+  <circle r="4.2" fill="${color}" class="sv-pkt"><animateMotion dur="${dur}s" begin="${begin}s" repeatCount="indefinite" path="${pathD}" /></circle>`;
 }
 
 function renderArch(tn, t, model) {
   const W = 920;
-  const H = 368;
-  const cW = 436;
-  const cH = 308;
-  const cY = 44;
-  const lx = 16;
-  const rx = lx + cW + 16;
+  const cX = 16;
+  const cW = 888;
+  const cH = 240;
+  const gap = 18;
+  const topY = 44;
+  const agY = topY;
+  const mvY = topY + cH + gap;
+  const H = mvY + cH + 16; // 558
+
   const byName = new Map(model.publicNonForkRepos.map((r) => [r.name.toLowerCase(), r]));
   const ag = byName.get('agiletrack') || { stargazerCount: 1, forkCount: 1, pushedAt: '2026-10-10T00:00:00Z' };
   const mv = byName.get('medvault') || { stargazerCount: 1, forkCount: 0, pushedAt: '2026-10-10T00:00:00Z' };
@@ -832,124 +868,146 @@ function renderArch(tn, t, model) {
     let cx = x;
     return items
       .map((lbl) => {
-        const pw = lbl.length * 6.3 + 18;
-        const s = `<rect x="${cx}" y="${y}" width="${pw.toFixed(1)}" height="21" rx="10.5" fill="${accent}" fill-opacity="${t.badgeBgOp}" stroke="${accent}" stroke-opacity="${t.badgeStrokeOp}" />
-        <text x="${(cx + pw / 2).toFixed(1)}" y="${y + 13.8}" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.2" font-weight="600" fill="${color}">${esc(lbl)}</text>`;
+        const pw = lbl.length * 6.6 + 20;
+        const s = `<rect x="${cx}" y="${y}" width="${pw.toFixed(1)}" height="23" rx="11.5" fill="${accent}" fill-opacity="${t.badgeBgOp}" stroke="${accent}" stroke-opacity="${t.badgeStrokeOp}" />
+        <text x="${(cx + pw / 2).toFixed(1)}" y="${y + 15}" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.6" font-weight="600" fill="${color}">${esc(lbl)}</text>`;
         cx += pw + 8;
         return s;
       })
       .join('');
   };
 
+  // Horizontal spacious 4-stage pipeline inside each 888px card!
+  // Stage: x = 36..884 (width 848, h = 112)
+  const stageX = cX + 20;
+  const stageW = cW - 40; // 848
+  const nY1 = 104;
+  const nH = 64;
+
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="sva-t sva-d">
-  <title id="sva-t">Spider-Verse System Architectures — AgileTrack and MedVault</title>
-  <desc id="sva-d">Animated architecture diagrams themed after Iron Spider (AgileTrack) and Future Foundation x 2099 (MedVault).</desc>
+  <title id="sva-t">System Architectures — AgileTrack and MedVault</title>
+  <desc id="sva-d">Full-width animated request-flow architecture diagrams for AgileTrack and MedVault with zero text clipping.</desc>
   <style>@media (prefers-reduced-motion: reduce) { .sv-pkt { display: none; } }</style>
   <defs>${svDefs(tn, t)}</defs>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
-  <text x="20" y="28" font-family="${FONT_MONO}" font-size="10.4" font-weight="700" letter-spacing="0.11em" fill="${t.redBright}">LIVE SYSTEM ARCHITECTURES</text>
-  <text x="${W - 20}" y="28" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${t.subtle}">IRON SPIDER  ·  FUTURE FOUNDATION × 2099</text>
+  <text x="20" y="28" font-family="${FONT_MONO}" font-size="10.4" font-weight="700" letter-spacing="0.11em" fill="${t.redBright}">SYSTEM ARCHITECTURES</text>
+  <text x="${W - 20}" y="28" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${t.subtle}">FULL-WIDTH LIVE FLOWS  ·  PRODUCTION DEPLOYED</text>
 
-  <!-- AGILETRACK (IRON SPIDER — RED & GOLD) -->
-  ${cardFrame(lx, cY, cW, cH, 16, tn, t, `
-    <rect x="${lx}" y="${cY}" width="${cW}" height="${cH}" fill="url(#meshGold-${tn})" opacity="0.65" />
-    ${radialWeb(lx + cW, cY, 118, t.goldBright, tn === 'dark' ? '0.16' : '0.14', 'tr')}
-    <rect x="${lx}" y="${cY}" width="${cW}" height="3.5" fill="url(#ironGrad-${tn})" />
+  <!-- CARD 1: AGILETRACK (FULL WIDTH, IRON SPIDER RED & GOLD) -->
+  ${cardFrame(cX, agY, cW, cH, 16, tn, t, `
+    <rect x="${cX}" y="${agY}" width="${cW}" height="${cH}" fill="url(#meshGold-${tn})" opacity="0.55" />
+    ${radialWeb(cX + cW, agY, 150, t.goldBright, tn === 'dark' ? '0.15' : '0.13', 'tr')}
+    <rect x="${cX}" y="${agY}" width="${cW}" height="3.5" fill="url(#ironGrad-${tn})" />
   `)}
-  <text x="${lx + 22}" y="${cY + 34}" font-family="${FONT_SANS}" font-size="20" font-weight="800" fill="${t.text}">AgileTrack</text>
-  <rect x="${lx + cW - 122}" y="${cY + 17}" width="100" height="22" rx="11" fill="${t.gold}" fill-opacity="${t.badgeBgOp}" stroke="${t.goldBright}" stroke-opacity="${t.badgeStrokeOp}" />
-  <circle cx="${lx + cW - 109}" cy="${cY + 28}" r="3" fill="${t.goldBright}" />
-  <text x="${lx + cW - 99}" y="${cY + 31.5}" font-family="${FONT_MONO}" font-size="9.2" font-weight="700" fill="${t.pillGold}">IRON SPIDER</text>
-  <text x="${lx + 22}" y="${cY + 54}" font-family="${FONT_SANS}" font-size="12" fill="${t.muted}">Multi-tenant workspace, dependency &amp; release readiness engine</text>
+  <text x="${cX + 24}" y="${agY + 34}" font-family="${FONT_SANS}" font-size="22" font-weight="800" fill="${t.text}">AgileTrack</text>
+  <text x="${cX + 148}" y="${agY + 32}" font-family="${FONT_SANS}" font-size="13" fill="${t.muted}">Multi-tenant workspace, dependency &amp; release-readiness platform</text>
+  <rect x="${cX + cW - 122}" y="${agY + 16}" width="98" height="24" rx="12" fill="${t.gold}" fill-opacity="${t.badgeBgOp}" stroke="${t.goldBright}" stroke-opacity="${t.badgeStrokeOp}" />
+  <circle cx="${cX + cW - 108}" cy="${agY + 28}" r="3.2" fill="${t.goldBright}" />
+  <text x="${cX + cW - 97}" y="${agY + 31.5}" font-family="${FONT_MONO}" font-size="9.5" font-weight="700" fill="${t.pillGold}">LIVE DEMO</text>
 
-  <rect x="${lx + 16}" y="${cY + 70}" width="${cW - 32}" height="162" rx="12" fill="${t.inset}" stroke="${t.border}" />
-  ${fastPacket(`M ${lx + 114} ${cY + 128} L ${lx + 150} ${cY + 128}`, t.redBright, 1.3, 0)}
-  ${fastPacket(`M ${lx + 266} ${cY + 128} C ${lx + 286} ${cY + 128}, ${lx + 280} ${cY + 104}, ${lx + 302} ${cY + 104}`, t.goldBright, 1.5, 0.25)}
-  ${fastPacket(`M ${lx + 266} ${cY + 128} C ${lx + 286} ${cY + 128}, ${lx + 280} ${cY + 166}, ${lx + 302} ${cY + 166}`, t.redBright, 1.5, 0.75)}
-  ${fastPacket(`M ${lx + 208} ${cY + 156} L ${lx + 208} ${cY + 188}`, t.cyanBright, 1.2, 0.45)}
-  ${archNode(lx + 24, cY + 102, 90, 52, 'React TS', 'Web UI SPA', 'web', t.redBright, t)}
-  ${archNode(lx + 150, cY + 102, 116, 52, 'Spring API', 'Workspace RBAC', 'server', t.goldBright, t)}
-  ${archNode(lx + 302, cY + 78, 112, 50, 'BFS Guard', 'Cycle detector', 'layers', t.goldBright, t)}
-  ${archNode(lx + 302, cY + 140, 112, 50, 'Readiness', 'Blocks RELEASED', 'check', t.redBright, t)}
-  ${archNode(lx + 150, cY + 188, 116, 36, 'PostgreSQL', '@Version -> 409', 'db', t.cyanBright, t)}
+  <rect x="${stageX}" y="${agY + 52}" width="${stageW}" height="122" rx="12" fill="${t.inset}" stroke="${t.border}" />
+  ${fastPacket(`M ${stageX + 188} ${agY + 113} L ${stageX + 226} ${agY + 113}`, t.redBright, 1.3, 0)}
+  ${fastPacket(`M ${stageX + 412} ${agY + 113} L ${stageX + 450} ${agY + 113}`, t.goldBright, 1.3, 0.35)}
+  ${fastPacket(`M ${stageX + 636} ${agY + 113} L ${stageX + 672} ${agY + 113}`, t.cyanBright, 1.3, 0.7)}
+  ${wideNode(stageX + 16, agY + nY1 - 24, 172, nH, 'React + TypeScript', 'Vite SPA · Protected UI', 'web', t.redBright, t)}
+  ${wideNode(stageX + 226, agY + nY1 - 24, 186, nH, 'Spring Boot API', 'Workspace-scoped RBAC', 'server', t.goldBright, t)}
+  ${wideNode(stageX + 450, agY + nY1 - 24, 186, nH, 'BFS & Readiness', 'Cycle check · Release gate', 'layers', t.goldBright, t)}
+  ${wideNode(stageX + 672, agY + nY1 - 24, 160, nH, 'PostgreSQL', '@Version → HTTP 409', 'db', t.cyanBright, t)}
 
-  ${pills(lx + 20, cY + 248, ['Spring Boot', 'BFS Graph', 'Optimistic Lock', 'Flyway'], t.gold, t.pillGold)}
-  <line x1="${lx + 20}" y1="${cY + 281}" x2="${lx + cW - 20}" y2="${cY + 281}" stroke="${t.border}" opacity="0.7" />
-  <circle cx="${lx + 26}" cy="${cY + 294}" r="4" fill="#b07219" />
-  <text x="${lx + 36}" y="${cY + 298}" font-family="${FONT_MONO}" font-size="10.2" fill="${t.text}">Java</text>
-  ${icon('star', lx + 82, cY + 288, 12, t.muted, 2)}
-  <text x="${lx + 97}" y="${cY + 298}" font-family="${FONT_MONO}" font-size="10.2" fill="${t.muted}">${ag.stargazerCount}</text>
-  ${icon('fork', lx + 120, cY + 288, 12, t.muted, 2)}
-  <text x="${lx + 135}" y="${cY + 298}" font-family="${FONT_MONO}" font-size="10.2" fill="${t.muted}">${ag.forkCount}</text>
-  <text x="${lx + cW - 20}" y="${cY + 298}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.8" fill="${t.subtle}">Updated ${esc(formatMonthYear(ag.pushedAt))}</text>
+  ${pills(cX + 24, agY + 193, ['Spring Boot', 'Workspace RBAC', 'BFS Cycle Check', 'Optimistic Lock', 'Flyway'], t.gold, t.pillGold)}
+  <circle cx="${cX + cW - 224}" cy="${agY + 205}" r="4.5" fill="#b07219" />
+  <text x="${cX + cW - 213}" y="${agY + 209}" font-family="${FONT_MONO}" font-size="10.8" fill="${t.text}">Java</text>
+  ${icon('star', cX + cW - 170, agY + 198, 13, t.muted, 2)}
+  <text x="${cX + cW - 154}" y="${agY + 209}" font-family="${FONT_MONO}" font-size="10.8" fill="${t.muted}">${ag.stargazerCount}</text>
+  ${icon('fork', cX + cW - 134, agY + 198, 13, t.muted, 2)}
+  <text x="${cX + cW - 118}" y="${agY + 209}" font-family="${FONT_MONO}" font-size="10.8" fill="${t.muted}">${ag.forkCount}</text>
+  <text x="${cX + cW - 24}" y="${agY + 209}" text-anchor="end" font-family="${FONT_MONO}" font-size="10.2" fill="${t.subtle}">Updated ${esc(formatMonthYear(ag.pushedAt))}</text>
 
-  <!-- MEDVAULT (FUTURE FOUNDATION × 2099) -->
-  ${cardFrame(rx, cY, cW, cH, 16, tn, t, `
-    <rect x="${rx}" y="${cY}" width="${cW}" height="${cH}" fill="url(#meshCyan-${tn})" opacity="0.65" />
-    <rect x="${rx}" y="${cY}" width="${cW}" height="${cH}" fill="url(#ffHex-${tn})" opacity="0.85" />
-    <rect x="${rx}" y="${cY}" width="${cW}" height="3.5" fill="url(#ffGrad-${tn})" />
+  <!-- CARD 2: MEDVAULT (FULL WIDTH, FUTURE FOUNDATION × 2099) -->
+  ${cardFrame(cX, mvY, cW, cH, 16, tn, t, `
+    <rect x="${cX}" y="${mvY}" width="${cW}" height="${cH}" fill="url(#meshCyan-${tn})" opacity="0.55" />
+    <rect x="${cX}" y="${mvY}" width="${cW}" height="${cH}" fill="url(#ffHex-${tn})" opacity="0.80" />
+    <rect x="${cX}" y="${mvY}" width="${cW}" height="3.5" fill="url(#ffGrad-${tn})" />
   `)}
-  <text x="${rx + 22}" y="${cY + 34}" font-family="${FONT_SANS}" font-size="20" font-weight="800" fill="${t.text}">MedVault</text>
-  <rect x="${rx + cW - 122}" y="${cY + 17}" width="100" height="22" rx="11" fill="${t.cyan}" fill-opacity="${t.badgeBgOp}" stroke="${t.cyanBright}" stroke-opacity="${t.badgeStrokeOp}" />
-  <circle cx="${rx + cW - 109}" cy="${cY + 28}" r="3" fill="${t.cyanBright}" />
-  <text x="${rx + cW - 99}" y="${cY + 31.5}" font-family="${FONT_MONO}" font-size="9.2" font-weight="700" fill="${t.pillCyan}">SUIT 2099</text>
-  <text x="${rx + 22}" y="${cY + 54}" font-family="${FONT_SANS}" font-size="12" fill="${t.muted}">Role-based clinical records, instant JWT revoke &amp; audit trail</text>
+  <text x="${cX + 24}" y="${mvY + 34}" font-family="${FONT_SANS}" font-size="22" font-weight="800" fill="${t.text}">MedVault</text>
+  <text x="${cX + 138}" y="${mvY + 32}" font-family="${FONT_SANS}" font-size="13" fill="${t.muted}">Role-based clinical records, real-time JWT revocation &amp; audit trail</text>
+  <rect x="${cX + cW - 122}" y="${mvY + 16}" width="98" height="24" rx="12" fill="${t.cyan}" fill-opacity="${t.badgeBgOp}" stroke="${t.cyanBright}" stroke-opacity="${t.badgeStrokeOp}" />
+  <circle cx="${cX + cW - 108}" cy="${mvY + 28}" r="3.2" fill="${t.cyanBright}" />
+  <text x="${cX + cW - 97}" y="${mvY + 31.5}" font-family="${FONT_MONO}" font-size="9.5" font-weight="700" fill="${t.pillCyan}">LIVE DEMO</text>
 
-  <rect x="${rx + 16}" y="${cY + 70}" width="${cW - 32}" height="162" rx="12" fill="${t.inset}" stroke="${t.border}" />
-  ${fastPacket(`M ${rx + 114} ${cY + 128} L ${rx + 150} ${cY + 128}`, t.pearlPure, 1.3, 0.15)}
-  ${fastPacket(`M ${rx + 266} ${cY + 128} C ${rx + 286} ${cY + 128}, ${rx + 280} ${cY + 104}, ${rx + 302} ${cY + 104}`, t.cyanBright, 1.5, 0.4)}
-  ${fastPacket(`M ${rx + 266} ${cY + 128} C ${rx + 286} ${cY + 128}, ${rx + 280} ${cY + 166}, ${rx + 302} ${cY + 166}`, t.blueBright, 1.5, 0.9)}
-  ${fastPacket(`M ${rx + 208} ${cY + 156} L ${rx + 208} ${cY + 188}`, t.pearlPure, 1.2, 0.6)}
-  ${archNode(rx + 24, cY + 102, 90, 52, 'React 18', 'Query + TS', 'globe', t.pearlPure, t)}
-  ${archNode(rx + 150, cY + 102, 116, 52, 'JWT Filter', 'DB isActive()', 'sense', t.cyanBright, t)}
-  ${archNode(rx + 302, cY + 78, 112, 50, 'IDOR Guard', 'Assigned only', 'shield', t.blueBright, t)}
-  ${archNode(rx + 302, cY + 140, 112, 50, 'Atomic Tx', 'Audit + Notify', 'bolt', t.cyanBright, t)}
-  ${archNode(rx + 150, cY + 188, 116, 36, 'PostgreSQL', 'Flyway 10 · v15', 'db', t.pearlPure, t)}
+  <rect x="${stageX}" y="${mvY + 52}" width="${stageW}" height="122" rx="12" fill="${t.inset}" stroke="${t.border}" />
+  ${fastPacket(`M ${stageX + 188} ${mvY + 113} L ${stageX + 226} ${mvY + 113}`, t.pearlPure, 1.3, 0.2)}
+  ${fastPacket(`M ${stageX + 412} ${mvY + 113} L ${stageX + 450} ${mvY + 113}`, t.cyanBright, 1.3, 0.55)}
+  ${fastPacket(`M ${stageX + 636} ${mvY + 113} L ${stageX + 672} ${mvY + 113}`, t.blueBright, 1.3, 0.9)}
+  ${wideNode(stageX + 16, mvY + nY1 - 24, 172, nH, 'React 18 + Query', 'Role-specific portals', 'globe', t.pearlPure, t)}
+  ${wideNode(stageX + 226, mvY + nY1 - 24, 186, nH, 'JWT Auth Filter', 'DB isActive() check', 'sense', t.cyanBright, t)}
+  ${wideNode(stageX + 450, mvY + nY1 - 24, 186, nH, 'IDOR & Tx Layer', 'Ownership · Atomic audit', 'shield', t.blueBright, t)}
+  ${wideNode(stageX + 672, mvY + nY1 - 24, 160, nH, 'PostgreSQL 15', 'Flyway 10 · Audit log', 'db', t.pearlPure, t)}
 
-  ${pills(rx + 20, cY + 248, ['Java 21', 'Spring Sec 6', 'Audit Snapshots', 'Docker'], t.cyan, t.pillCyan)}
-  <line x1="${rx + 20}" y1="${cY + 281}" x2="${rx + cW - 20}" y2="${cY + 281}" stroke="${t.border}" opacity="0.7" />
-  <circle cx="${rx + 26}" cy="${cY + 294}" r="4" fill="#b07219" />
-  <text x="${rx + 36}" y="${cY + 298}" font-family="${FONT_MONO}" font-size="10.2" fill="${t.text}">Java</text>
-  ${icon('star', rx + 82, cY + 288, 12, t.muted, 2)}
-  <text x="${rx + 97}" y="${cY + 298}" font-family="${FONT_MONO}" font-size="10.2" fill="${t.muted}">${mv.stargazerCount}</text>
-  ${icon('fork', rx + 120, cY + 288, 12, t.muted, 2)}
-  <text x="${rx + 135}" y="${cY + 298}" font-family="${FONT_MONO}" font-size="10.2" fill="${t.muted}">${mv.forkCount}</text>
-  <text x="${rx + cW - 20}" y="${cY + 298}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.8" fill="${t.subtle}">Updated ${esc(formatMonthYear(mv.pushedAt))}</text>
+  ${pills(cX + 24, mvY + 193, ['Java 21', 'Spring Security 6', 'Per-Request Revoke', 'IDOR Protection', 'Docker Compose'], t.cyan, t.pillCyan)}
+  <circle cx="${cX + cW - 224}" cy="${mvY + 205}" r="4.5" fill="#b07219" />
+  <text x="${cX + cW - 213}" y="${mvY + 209}" font-family="${FONT_MONO}" font-size="10.8" fill="${t.text}">Java</text>
+  ${icon('star', cX + cW - 170, mvY + 198, 13, t.muted, 2)}
+  <text x="${cX + cW - 154}" y="${mvY + 209}" font-family="${FONT_MONO}" font-size="10.8" fill="${t.muted}">${mv.stargazerCount}</text>
+  ${icon('fork', cX + cW - 134, mvY + 198, 13, t.muted, 2)}
+  <text x="${cX + cW - 118}" y="${mvY + 209}" font-family="${FONT_MONO}" font-size="10.8" fill="${t.muted}">${mv.forkCount}</text>
+  <text x="${cX + cW - 24}" y="${mvY + 209}" text-anchor="end" font-family="${FONT_MONO}" font-size="10.2" fill="${t.subtle}">Updated ${esc(formatMonthYear(mv.pushedAt))}</text>
 </svg>`;
 }
 
 // ---------------------------------------------------------------------------
-// 4. SPIDER-VERSE SUIT REPO CARDS (920 x dynamic)
+// 4. AUTO-SYNCED ADDITIONAL PROJECTS (only shows repos NOT already in Architecture!)
+//    When 0 extra repos exist yet, renders a sleek "Next Project Slot · Auto-Syncs on Push"
+//    instead of duplicating plain AgileTrack / MedVault boxes!
 // ---------------------------------------------------------------------------
 function renderProjects(tn, t, model) {
   const W = 920;
-  const cols = 2;
   const padX = 16;
+  const showcased = new Set(['agiletrack', 'medvault']);
+  const extraRepos = model.featuredRepos.filter((r) => !showcased.has(r.name.toLowerCase()));
+
+  if (extraRepos.length === 0) {
+    const H = 104;
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="np-t np-d">
+      <title id="np-t">Additional Projects — Auto-Sync Ready</title>
+      <desc id="np-d">Any newly created or pinned public repository automatically appears here without manual edits.</desc>
+      <defs>${svDefs(tn, t)}</defs>
+      <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
+      ${cardFrame(padX, 14, W - padX * 2, 76, 14, tn, t, `
+        <rect x="${padX}" y="14" width="${W - padX * 2}" height="76" fill="url(#ffHex-${tn})" opacity="0.5" />
+        <rect x="${padX}" y="14" width="${W - padX * 2}" height="2" fill="url(#classicGrad-${tn})" opacity="0.7" />
+      `)}
+      ${icon('web', padX + 24, 39, 24, t.cyanBright, 1.8)}
+      <text x="${padX + 60}" y="47" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${t.text}">More Projects — Auto-Sync Armed</text>
+      <text x="${padX + 60}" y="66" font-family="${FONT_SANS}" font-size="11.8" fill="${t.muted}">AgileTrack &amp; MedVault are showcased above. Any new public or pinned repo you push appears here automatically.</text>
+      <rect x="${W - padX - 134}" y="40" width="110" height="24" rx="12" fill="${t.cyan}" fill-opacity="${t.badgeBgOp}" stroke="${t.cyanBright}" stroke-opacity="${t.badgeStrokeOp}" />
+      <text x="${W - padX - 79}" y="55.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.2" font-weight="700" fill="${t.pillCyan}">NEXT SLOT OPEN</text>
+    </svg>`;
+  }
+
+  const cols = 2;
   const gap = 16;
   const cardW = (W - padX * 2 - gap) / cols;
   const cardH = 148;
   const topY = 44;
-  const repos = model.featuredRepos.slice(0, 6);
-  const rows = Math.max(1, Math.ceil(repos.length / cols));
+  const rows = Math.max(1, Math.ceil(extraRepos.length / cols));
   const H = topY + rows * cardH + (rows - 1) * gap + 16;
-
   const suits = [
-    { a: t.redBright, soft: t.red, txt: t.pillRed, mesh: 'meshRed', tag: 'CLASSIC' },
-    { a: t.goldBright, soft: t.gold, txt: t.pillGold, mesh: 'meshGold', tag: 'IRON SPIDER' },
-    { a: t.pearlPure, soft: t.stealth, txt: t.pillPearl, mesh: 'meshCyan', tag: 'FOUNDATION' },
-    { a: t.cyanBright, soft: t.cyan, txt: t.pillCyan, mesh: 'meshBlue', tag: '2099' },
-    { a: t.blueBright, soft: t.blue, txt: t.pillBlue, mesh: 'meshBlue', tag: 'AMAZING' },
-    { a: t.redBright, soft: t.red, txt: t.pillRed, mesh: 'meshRed', tag: 'STEALTH' },
+    { a: t.redBright, soft: t.red, txt: t.pillRed, mesh: 'meshRed' },
+    { a: t.goldBright, soft: t.gold, txt: t.pillGold, mesh: 'meshGold' },
+    { a: t.pearlPure, soft: t.stealth, txt: t.pillPearl, mesh: 'meshCyan' },
+    { a: t.cyanBright, soft: t.cyan, txt: t.pillCyan, mesh: 'meshBlue' },
   ];
 
-  const cards = repos
+  const cards = extraRepos
+    .slice(0, 6)
     .map((repo, i) => {
       const col = i % cols;
       const row = Math.floor(i / cols);
       const x = padX + col * (cardW + gap);
       const y = topY + row * (cardH + gap);
       const s = suits[i % suits.length];
-      const badge = repo.homepageUrl ? 'LIVE' : model.usingPinned ? 'PINNED' : s.tag;
+      const badge = repo.homepageUrl ? 'LIVE DEMO' : model.usingPinned ? 'PINNED' : 'PUBLIC';
       const badgeW = badge.length * 6.8 + 20;
       const bx = x + cardW - 18 - badgeW;
       const desc = model.config.featuredOverrides?.[repo.name]?.shortDesc || repo.description || 'Public repository on GitHub.';
@@ -978,74 +1036,145 @@ function renderProjects(tn, t, model) {
     })
     .join('\n');
 
-  const label = model.usingPinned ? 'PINNED SUITS' : 'FEATURED REPOSITORIES';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="svp-t svp-d">
-  <title id="svp-t">${esc(label)} — Spider-Verse Edition</title>
-  <desc id="svp-d">Auto-synced repository cards cycling through Classic, Iron Spider, Future Foundation, 2099, and Amazing suit palettes.</desc>
+  <title id="svp-t">More Public Projects — Auto-Synced</title>
+  <desc id="svp-d">Automatically displays newly added or pinned repositories.</desc>
   <defs>${svDefs(tn, t)}</defs>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
-  <text x="20" y="28" font-family="${FONT_MONO}" font-size="10.4" font-weight="700" letter-spacing="0.11em" fill="${t.goldBright}">${esc(label)}  ·  AUTO-SYNCED</text>
-  <text x="${W - 20}" y="28" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${t.subtle}">Pin any repo on GitHub to weave it here</text>
+  <text x="20" y="28" font-family="${FONT_MONO}" font-size="10.4" font-weight="700" letter-spacing="0.11em" fill="${t.goldBright}">MORE PROJECTS  ·  AUTO-SYNCED</text>
+  <text x="${W - 20}" y="28" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${t.subtle}">Pin or push any repo to add it automatically</text>
   ${cards}
 </svg>`;
 }
 
 // ---------------------------------------------------------------------------
-// 5. ORIGIN STORY & SPIDER-SENSE ABILITIES (920 x 216)
+// 5. FULL-WIDTH VERTICAL SILK-WEB TIMELINE + MATCHED ABILITIES (920 x 452)
+//    - Single downward silk web thread holding BOTH shipped projects & experience!
+//    - Auto-inserts any newly created public non-fork repo at the top of the thread!
+//    - Spacious 4-card Engineering Strengths row with accurate Spider-Man analogies!
 // ---------------------------------------------------------------------------
-function renderExperience(tn, t) {
+function renderExperience(tn, t, model) {
   const W = 920;
-  const H = 216;
-  const left = { x: 16, y: 16, w: 520, h: 184 };
-  const right = { x: 552, y: 16, w: 352, h: 184 };
+  const padX = 16;
+  const cW = W - padX * 2; // 888
 
-  const abilities = [
-    { x: right.x + 18, y: right.y + 52, title: 'Iron Armor', sub: 'JWT · RBAC · IDOR', icon: 'shield', c: t.goldBright },
-    { x: right.x + 182, y: right.y + 52, title: 'Web Graph', sub: 'Postgres · Flyway', icon: 'web', c: t.redBright },
-    { x: right.x + 18, y: right.y + 114, title: 'Spider-Sense', sub: 'Locks · Audit Logs', icon: 'sense', c: t.cyanBright },
-    { x: right.x + 182, y: right.y + 114, title: 'Future Tech', sub: 'React 18 · Docker', icon: 'hex', c: t.pearlPure },
+  // Build chronological timeline entries (auto-pulled repos + internships)
+  const repoEvents = (model?.publicNonForkRepos || [])
+    .slice(0, 4)
+    .map((r) => ({
+      date: formatMonthYear(r.pushedAt || r.updatedAt).toUpperCase(),
+      kind: 'PROJECT',
+      title: r.name,
+      role: r.homepageUrl ? 'Shipped Full-Stack · Live Demo' : 'Public Repository',
+      detail: model?.config?.featuredOverrides?.[r.name]?.label || r.description || 'Software project on GitHub.',
+      color: r.name.toLowerCase() === 'agiletrack' ? t.goldBright : r.name.toLowerCase() === 'medvault' ? t.cyanBright : t.redBright,
+      sortKey: new Date(r.pushedAt || r.updatedAt || '2026-01-01').getTime(),
+    }));
+
+  const workEvents = [
+    {
+      date: 'OCT – DEC 2025',
+      kind: 'EXPERIENCE',
+      title: 'Infosys Springboard',
+      role: 'Backend Developer Trainee',
+      detail: 'Built JWT-secured Spring Boot REST APIs with RBAC, @ControllerAdvice error handling, and agile sprint delivery.',
+      color: t.redBright,
+      sortKey: new Date('2025-12-01').getTime(),
+    },
+    {
+      date: 'JUL – AUG 2025',
+      kind: 'EXPERIENCE',
+      title: 'IBM SkillsBuild (WBCEP)',
+      role: 'Virtual Web Development Intern',
+      detail: 'Delivered a MERN food-ordering app with MongoDB schema validation, Postman API contracts, and Git branch flow.',
+      color: t.blueBright,
+      sortKey: new Date('2025-08-01').getTime(),
+    },
   ];
 
-  const aSvg = abilities
-    .map(
-      (a) => `<rect x="${a.x}" y="${a.y}" width="152" height="52" rx="11" fill="${t.inset}" stroke="${a.c}" stroke-opacity="0.34" />
-      ${icon(a.icon, a.x + 13, a.y + 16, 18, a.c, 1.9)}
-      <text x="${a.x + 39}" y="${a.y + 23}" font-family="${FONT_SANS}" font-size="12" font-weight="700" fill="${t.text}">${esc(a.title)}</text>
-      <text x="${a.x + 39}" y="${a.y + 39}" font-family="${FONT_MONO}" font-size="9" fill="${t.muted}">${esc(a.sub)}</text>`
-    )
-    .join('\n  ');
+  const events = [...repoEvents, ...workEvents].sort((a, b) => b.sortKey - a.sortKey);
+  const rowH = 62;
+  const tlCardH = 68 + events.length * rowH;
+  const strCardY = 16 + tlCardH + 16;
+  const strCardH = 148;
+  const H = strCardY + strCardH + 16;
+
+  // Single downward silk web thread at x = 64
+  const webX = padX + 46;
+  const webTopY = 56;
+  const webBotY = 16 + tlCardH - 28;
+
+  const eventsSvg = events
+    .map((ev, idx) => {
+      const ey = 16 + 76 + idx * rowH;
+      const badgeW = ev.kind === 'PROJECT' ? 68 : 84;
+      const bx = padX + cW - 24 - badgeW;
+      return `
+      <!-- Horizontal silk tether connecting milestone to downward web thread -->
+      <line x1="${webX}" y1="${ey}" x2="${webX + 28}" y2="${ey}" stroke="${ev.color}" stroke-width="1.5" stroke-opacity="0.7" />
+      <circle cx="${webX}" cy="${ey}" r="7" fill="${t.card}" stroke="${ev.color}" stroke-width="2.2" />
+      <circle cx="${webX}" cy="${ey}" r="2.8" fill="${ev.color}" />
+      <text x="${webX + 38}" y="${ey - 3}" font-family="${FONT_SANS}" font-size="14.5" font-weight="800" fill="${t.text}">${esc(ev.title)}</text>
+      <text x="${webX + 38}" y="${ey + 13}" font-family="${FONT_SANS}" font-size="11.5" font-weight="600" fill="${ev.color}">${esc(ev.role)}</text>
+      <text x="${webX + 38}" y="${ey + 29}" font-family="${FONT_SANS}" font-size="11" fill="${t.muted}">${esc(ev.detail)}</text>
+      <rect x="${bx}" y="${ey - 16}" width="${badgeW}" height="20" rx="10" fill="${ev.color}" fill-opacity="${t.badgeBgOp}" stroke="${ev.color}" stroke-opacity="${t.badgeStrokeOp}" />
+      <text x="${bx + badgeW / 2}" y="${ey - 3}" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.6" font-weight="700" letter-spacing="0.06em" fill="${ev.color}">${ev.kind}</text>
+      <text x="${padX + cW - 24}" y="${ey + 20}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.6" fill="${t.subtle}">${esc(ev.date)}</text>`;
+    })
+    .join('\n');
+
+  // Spacious 4-card Engineering Strengths (exact analogy → matching tech!)
+  const strengths = [
+    { title: 'Iron Armor', sub: 'Protection & Access', tech: 'JWT · RBAC · IDOR', icon: 'shield', c: t.goldBright },
+    { title: 'Web Schema', sub: 'Connected Data', tech: 'PostgreSQL · JPA · Flyway', icon: 'web', c: t.redBright },
+    { title: 'Spider-Sense', sub: 'Conflict Detection', tech: 'Optimistic Lock · Audit Log', icon: 'sense', c: t.cyanBright },
+    { title: 'Web Slinging', sub: 'Fast Full-Stack Ship', tech: 'React 18 · TS · Docker', icon: 'bolt', c: t.pearlPure },
+  ];
+  const sGap = 14;
+  const sCardW = (cW - 40 - sGap * 3) / 4; // 201.5
+  const sSvg = strengths
+    .map((s, idx) => {
+      const sx = padX + 20 + idx * (sCardW + sGap);
+      const sy = strCardY + 50;
+      return `<rect x="${sx.toFixed(1)}" y="${sy}" width="${sCardW.toFixed(1)}" height="78" rx="12" fill="${t.inset}" stroke="${s.c}" stroke-opacity="0.34" />
+      <rect x="${sx.toFixed(1)}" y="${sy}" width="${sCardW.toFixed(1)}" height="2.5" rx="1.25" fill="${s.c}" opacity="0.85" />
+      ${icon(s.icon, sx + 14, sy + 14, 20, s.c, 1.9)}
+      <text x="${sx + 42}" y="${sy + 26}" font-family="${FONT_SANS}" font-size="13.5" font-weight="800" fill="${t.text}">${esc(s.title)}</text>
+      <text x="${sx + 14}" y="${sy + 48}" font-family="${FONT_SANS}" font-size="10.8" font-weight="600" fill="${s.c}">${esc(s.sub)}</text>
+      <text x="${sx + 14}" y="${sy + 64}" font-family="${FONT_MONO}" font-size="9.2" fill="${t.muted}">${esc(s.tech)}</text>`;
+    })
+    .join('\n');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="sve-t sve-d">
-  <title id="sve-t">Origin Story and Engineering Abilities</title>
-  <desc id="sve-d">Infosys Springboard and IBM SkillsBuild experience timeline paired with four Spider-Verse engineering pillars.</desc>
+  <title id="sve-t">Web Timeline and Engineering Strengths</title>
+  <desc id="sve-d">Downward silk-web timeline connecting shipped projects and internships, plus four clearly mapped engineering strengths.</desc>
   <defs>${svDefs(tn, t)}</defs>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
 
-  ${cardFrame(left.x, left.y, left.w, left.h, 16, tn, t, `
-    <rect x="${left.x}" y="${left.y}" width="${left.w}" height="${left.h}" fill="url(#meshRed-${tn})" opacity="0.45" />
-    <rect x="${left.x}" y="${left.y}" width="${left.w}" height="2.5" fill="url(#classicGrad-${tn})" />
+  <!-- CARD 1: SINGLE DOWNWARD SILK-WEB TIMELINE -->
+  ${cardFrame(padX, 16, cW, tlCardH, 16, tn, t, `
+    <rect x="${padX}" y="16" width="${cW}" height="${tlCardH}" fill="url(#meshRed-${tn})" opacity="0.32" />
+    ${radialWeb(webX, 16, 62, t.silk, tn === 'dark' ? '0.26' : '0.28', 'bl')}
+    ${radialWeb(webX, 16, 62, t.silk, tn === 'dark' ? '0.26' : '0.28', 'br')}
+    <rect x="${padX}" y="16" width="${cW}" height="3" fill="url(#classicGrad-${tn})" />
   `)}
-  <text x="${left.x + 22}" y="${left.y + 32}" font-family="${FONT_MONO}" font-size="10" font-weight="700" letter-spacing="0.1em" fill="${t.redBright}">ORIGIN TIMELINE</text>
-  <line x1="${left.x + 32}" y1="${left.y + 62}" x2="${left.x + 32}" y2="${left.y + 144}" stroke="url(#ironGrad-${tn})" stroke-width="2" stroke-opacity="0.75" />
+  <text x="${padX + 24}" y="44" font-family="${FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="${t.redBright}">EXPERIENCE &amp; PROJECT TIMELINE</text>
+  <text x="${padX + cW - 24}" y="44" text-anchor="end" font-family="${FONT_MONO}" font-size="9.2" fill="${t.subtle}">SINGLE SILK THREAD · AUTO-UPDATES WITH NEW REPOS</text>
 
-  <circle cx="${left.x + 32}" cy="${left.y + 62}" r="6" fill="${t.goldBright}" stroke="${t.card}" stroke-width="2" />
-  <text x="${left.x + 50}" y="${left.y + 62}" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${t.text}">Infosys Springboard</text>
-  <text x="${left.x + left.w - 22}" y="${left.y + 62}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${t.goldBright}">OCT – DEC 2025</text>
-  <text x="${left.x + 50}" y="${left.y + 79}" font-family="${FONT_SANS}" font-size="11.5" font-weight="600" fill="${t.sub}">Backend Developer Trainee</text>
-  <text x="${left.x + 50}" y="${left.y + 96}" font-family="${FONT_SANS}" font-size="11" fill="${t.muted}">JWT-secured Spring Boot APIs, RBAC, @ControllerAdvice &amp; agile sprints.</text>
+  <!-- Single downward web strand -->
+  <line x1="${webX}" y1="${webTopY}" x2="${webX}" y2="${webBotY}" stroke="url(#silkRail-${tn})" stroke-width="2.6" stroke-linecap="round" />
+  <circle cx="${webX}" cy="${webTopY}" r="3.5" fill="${t.silk}" />
+  <polygon points="${webX - 4},${webBotY - 2} ${webX + 4},${webBotY - 2} ${webX},${webBotY + 7}" fill="${t.blueBright}" opacity="0.85" />
+  ${eventsSvg}
 
-  <circle cx="${left.x + 32}" cy="${left.y + 132}" r="6" fill="${t.redBright}" stroke="${t.card}" stroke-width="2" />
-  <text x="${left.x + 50}" y="${left.y + 132}" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${t.text}">IBM SkillsBuild (WBCEP)</text>
-  <text x="${left.x + left.w - 22}" y="${left.y + 132}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${t.redBright}">JUL – AUG 2025</text>
-  <text x="${left.x + 50}" y="${left.y + 149}" font-family="${FONT_SANS}" font-size="11.5" font-weight="600" fill="${t.sub}">Virtual Web Development Intern</text>
-  <text x="${left.x + 50}" y="${left.y + 166}" font-family="${FONT_SANS}" font-size="11" fill="${t.muted}">MERN ordering app, MongoDB validation, Postman contracts &amp; Git flow.</text>
-
-  ${cardFrame(right.x, right.y, right.w, right.h, 16, tn, t, `
-    <rect x="${right.x}" y="${right.y}" width="${right.w}" height="${right.h}" fill="url(#ffHex-${tn})" opacity="0.7" />
-    <rect x="${right.x}" y="${right.y}" width="${right.w}" height="2.5" fill="url(#ffGrad-${tn})" />
+  <!-- CARD 2: SPACIOUS ENGINEERING STRENGTHS -->
+  ${cardFrame(padX, strCardY, cW, strCardH, 16, tn, t, `
+    <rect x="${padX}" y="${strCardY}" width="${cW}" height="${strCardH}" fill="url(#ffHex-${tn})" opacity="0.55" />
+    <rect x="${padX}" y="${strCardY}" width="${cW}" height="3" fill="url(#ffGrad-${tn})" />
   `)}
-  <text x="${right.x + 20}" y="${right.y + 32}" font-family="${FONT_MONO}" font-size="10" font-weight="700" letter-spacing="0.1em" fill="${t.pearlPure}">SUIT ABILITIES</text>
-  ${aSvg}
+  <text x="${padX + 24}" y="${strCardY + 30}" font-family="${FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="${t.pearlPure}">ENGINEERING STRENGTHS</text>
+  <text x="${padX + cW - 24}" y="${strCardY + 30}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.2" fill="${t.subtle}">ABILITY  →  MATCHED REAL TECH</text>
+  ${sSvg}
 </svg>`;
 }
 
@@ -1057,7 +1186,7 @@ export function renderSpiderVerseTheme(model) {
     files[`snake-${tn}.svg`] = renderSpiderPrey(tn, t, model);
     files[`arch-showcase-${tn}.svg`] = renderArch(tn, t, model);
     files[`projects-bento-${tn}.svg`] = renderProjects(tn, t, model);
-    files[`experience-bento-${tn}.svg`] = renderExperience(tn, t);
+    files[`experience-bento-${tn}.svg`] = renderExperience(tn, t, model);
   }
   return files;
 }
