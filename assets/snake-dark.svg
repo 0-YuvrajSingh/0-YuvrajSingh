@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="208" viewBox="0 0 920 208" role="img" aria-labelledby="sp-t sp-d">
   <title id="sp-t">Animated Spider Dragging GitHub Contributions Like Prey</title>
-  <desc id="sp-d">52-week GitHub contribution web matrix with an animated geometric spider shooting silk threads to capture and drag 390 contributions back to its nest.</desc>
+  <desc id="sp-d">52-week GitHub contribution web matrix with an animated geometric spider shooting silk threads to capture and drag 387 contributions back to its nest.</desc>
   <style>
     @keyframes scurry { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.88); } }
     .spider-legs { transform-box: fill-box; transform-origin: center; animation: scurry 0.34s ease-in-out infinite; }
@@ -83,7 +83,7 @@
   <!-- Header -->
   <g transform="translate(36 27) scale(0.6667)" fill="none" stroke="#FB7185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></g>
   <text x="58" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="#F8FAFC">CONTRIBUTION HUNT</text>
-  <text x="212" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">·  390 CONTRIBUTIONS  ·  REELING TOP COMMITS LIKE PREY</text>
+  <text x="212" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">·  387 CONTRIBUTIONS  ·  REELING TOP COMMITS LIKE PREY</text>
 
   <text x="762" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">Less</text>
   <rect x="770" y="30" width="10" height="10" rx="2.5" fill="#121622" /><rect x="783" y="30" width="10" height="10" rx="2.5" fill="#3B1520" /><rect x="796" y="30" width="10" height="10" rx="2.5" fill="#991B1B" /><rect x="809" y="30" width="10" height="10" rx="2.5" fill="#EF4444" /><rect x="822" y="30" width="10" height="10" rx="2.5" fill="#FCD34D" />
@@ -472,7 +472,6 @@
   <rect x="873.6" y="100.6" width="11.4" height="11.4" rx="3" fill="#121622" stroke="#1D2436" stroke-width="0.6" />
   <rect x="873.6" y="114.9" width="11.4" height="11.4" rx="3" fill="#121622" stroke="#1D2436" stroke-width="0.6" />
   <rect x="873.6" y="129.2" width="11.4" height="11.4" rx="3" fill="#121622" stroke="#1D2436" stroke-width="0.6" />
-  <rect x="873.6" y="143.5" width="11.4" height="11.4" rx="3" fill="#991B1B" stroke="#1D2436" stroke-width="0.6" />
 
   <!-- Animated prey hunting & spider locomotion -->
   <g class="hunt-anim">
