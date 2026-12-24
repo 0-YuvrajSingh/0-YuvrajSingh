@@ -151,6 +151,7 @@ function arcPath(cx, cy, r, start, end) {
   return `M ${s.x.toFixed(2)} ${s.y.toFixed(2)} A ${r} ${r} 0 ${span > 180 ? 1 : 0} 1 ${e.x.toFixed(2)} ${e.y.toFixed(2)}`;
 }
 
+// Corner radial spider-web canopy — bolder, stickier white silk so webs pop cleanly!
 function radialWeb(cx, cy, maxR, stroke, opacity, quad = 'tr') {
   const baseAngles = {
     tr: [185, 204, 223, 242, 261],
@@ -158,22 +159,23 @@ function radialWeb(cx, cy, maxR, stroke, opacity, quad = 'tr') {
     bl: [5, 24, 43, 62, 81],
     br: [275, 294, 313, 332, 351],
   }[quad];
+  const boostOp = Math.min(0.68, Number(opacity) * 1.65).toFixed(2);
   let out = '';
   for (const a of baseAngles) {
     const p = polar(cx, cy, maxR, a);
-    out += `<line x1="${cx}" y1="${cy}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="${stroke}" stroke-width="0.9" stroke-opacity="${opacity}" />`;
+    out += `<line x1="${cx}" y1="${cy}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="${stroke}" stroke-width="1.3" stroke-opacity="${boostOp}" stroke-linecap="round" />`;
   }
-  for (const frac of [0.26, 0.48, 0.70, 0.92]) {
+  for (const frac of [0.24, 0.46, 0.68, 0.92]) {
     const r = maxR * frac;
     let d = '';
     baseAngles.forEach((a, i) => {
       const p = polar(cx, cy, r, a);
-      const mid = polar(cx, cy, r * 0.87, a - 9.5);
+      const mid = polar(cx, cy, r * 0.85, a - 9.5);
       d += i === 0
         ? `M ${p.x.toFixed(1)} ${p.y.toFixed(1)}`
         : ` Q ${mid.x.toFixed(1)} ${mid.y.toFixed(1)} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`;
     });
-    out += `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="0.8" stroke-opacity="${opacity}" />`;
+    out += `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="1.15" stroke-opacity="${(Number(boostOp) * 0.82).toFixed(2)}" stroke-linecap="round" />`;
   }
   return out;
 }
@@ -549,6 +551,7 @@ function renderHero(tn, t, model) {
   ${cardFrame(
     ff.x, ff.y, ff.w, ff.h, 16, tn, t,
     `<rect x="${ff.x}" y="${ff.y}" width="${ff.w}" height="${ff.h}" fill="url(#ffHex-${tn})" opacity="0.9" />
+     ${radialWeb(ff.x, ff.y + ff.h, 76, t.silk, tn === 'dark' ? '0.16' : '0.18', 'bl')}
      <rect x="${ff.x}" y="${ff.y}" width="${ff.w}" height="3" fill="url(#ffGrad-${tn})" />`
   )}
   ${icon('code', ff.x + 18, ff.y + 18, 15, t.pearlPure, 2)}
@@ -594,6 +597,7 @@ function renderHero(tn, t, model) {
   ${cardFrame(
     s2099.x, s2099.y, s2099.w, s2099.h, 16, tn, t,
     `<rect x="${s2099.x}" y="${s2099.y}" width="${s2099.w}" height="${s2099.h}" fill="url(#meshCyan-${tn})" />
+     ${radialWeb(s2099.x + s2099.w, s2099.y, 92, t.silk, tn === 'dark' ? '0.18' : '0.18', 'tr')}
      <rect x="${s2099.x}" y="${s2099.y}" width="${s2099.w}" height="3" fill="url(#s2099Grad-${tn})" />`
   )}
   ${icon('award', s2099.x + 18, s2099.y + 18, 15, t.cyanBright, 2)}
@@ -816,8 +820,9 @@ function renderSpiderPrey(tn, t, model) {
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
   ${cardFrame(card.x, card.y, card.w, card.h, 16, tn, t, `
     <rect x="${card.x}" y="${card.y}" width="${card.w}" height="${card.h}" fill="url(#meshRed-${tn})" opacity="0.45" />
-    ${radialWeb(card.x, card.y + card.h / 2, 110, t.silk, tn === 'dark' ? '0.28' : '0.32', 'bl')}
-    ${radialWeb(card.x, card.y + card.h / 2, 110, t.silk, tn === 'dark' ? '0.28' : '0.32', 'tl')}
+    ${radialWeb(card.x, card.y + card.h / 2, 118, t.silk, tn === 'dark' ? '0.34' : '0.32', 'bl')}
+    ${radialWeb(card.x, card.y + card.h / 2, 118, t.silk, tn === 'dark' ? '0.34' : '0.32', 'tl')}
+    ${radialWeb(card.x + card.w, card.y + card.h, 74, t.silk, tn === 'dark' ? '0.22' : '0.22', 'br')}
     <rect x="${card.x}" y="${card.y}" width="${card.w}" height="3" fill="url(#classicGrad-${tn})" />
   `)}
 
@@ -994,7 +999,9 @@ function renderProjects(tn, t, model) {
       <defs>${svDefs(tn, t)}</defs>
       <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
       ${cardFrame(padX, 14, W - padX * 2, 76, 14, tn, t, `
-        <rect x="${padX}" y="14" width="${W - padX * 2}" height="76" fill="url(#ffHex-${tn})" opacity="0.5" />
+        <rect x="${padX}" y="14" width="${W - padX * 2}" height="76" fill="url(#ffHex-${tn})" opacity="0.55" />
+        ${radialWeb(padX, 14, 72, t.silk, tn === 'dark' ? '0.20' : '0.20', 'tl')}
+        ${radialWeb(W - padX, 90, 72, t.silk, tn === 'dark' ? '0.20' : '0.20', 'br')}
         <rect x="${padX}" y="14" width="${W - padX * 2}" height="2" fill="url(#classicGrad-${tn})" opacity="0.7" />
       `)}
       ${icon('web', padX + 24, 39, 24, t.cyanBright, 1.8)}
@@ -1171,22 +1178,29 @@ function renderExperience(tn, t, model) {
   <!-- CARD 1: SINGLE DOWNWARD SILK-WEB TIMELINE -->
   ${cardFrame(padX, 16, cW, tlCardH, 16, tn, t, `
     <rect x="${padX}" y="16" width="${cW}" height="${tlCardH}" fill="url(#meshRed-${tn})" opacity="0.32" />
-    ${radialWeb(webX, 16, 62, t.silk, tn === 'dark' ? '0.26' : '0.28', 'bl')}
-    ${radialWeb(webX, 16, 62, t.silk, tn === 'dark' ? '0.26' : '0.28', 'br')}
+    ${radialWeb(webX, 16, 78, t.silk, tn === 'dark' ? '0.38' : '0.34', 'bl')}
+    ${radialWeb(webX, 16, 78, t.silk, tn === 'dark' ? '0.38' : '0.34', 'br')}
+    ${radialWeb(padX + cW, 16, 118, t.silk, tn === 'dark' ? '0.24' : '0.22', 'tr')}
+    ${radialWeb(padX + cW, 16 + tlCardH, 92, t.silk, tn === 'dark' ? '0.20' : '0.20', 'br')}
     <rect x="${padX}" y="16" width="${cW}" height="3" fill="url(#classicGrad-${tn})" />
   `)}
   <text x="${padX + 24}" y="44" font-family="${FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="${t.redBright}">EXPERIENCE &amp; PROJECT TIMELINE</text>
   <text x="${padX + cW - 24}" y="44" text-anchor="end" font-family="${FONT_MONO}" font-size="9.2" fill="${t.subtle}">SINGLE SILK THREAD · AUTO-UPDATES WITH NEW REPOS</text>
 
-  <!-- Single downward web strand -->
-  <line x1="${webX}" y1="${webTopY}" x2="${webX}" y2="${webBotY}" stroke="url(#silkRail-${tn})" stroke-width="2.6" stroke-linecap="round" />
-  <circle cx="${webX}" cy="${webTopY}" r="3.5" fill="${t.silk}" />
-  <polygon points="${webX - 4},${webBotY - 2} ${webX + 4},${webBotY - 2} ${webX},${webBotY + 7}" fill="${t.blueBright}" opacity="0.85" />
+  <!-- Single sticky braided WHITE downward web strand (zero vertical-gradient bug!) -->
+  <line x1="${webX}" y1="${webTopY}" x2="${webX}" y2="${webBotY}" stroke="${t.silk}" stroke-width="9" stroke-opacity="${tn === 'dark' ? '0.16' : '0.12'}" stroke-linecap="round" />
+  <line x1="${webX}" y1="${webTopY}" x2="${webX}" y2="${webBotY}" stroke="${t.silk}" stroke-width="3.8" stroke-opacity="${tn === 'dark' ? '0.94' : '0.88'}" stroke-linecap="round" />
+  <line x1="${webX}" y1="${webTopY}" x2="${webX}" y2="${webBotY}" stroke="${tn === 'dark' ? '#FFFFFF' : '#CBD5E1'}" stroke-width="1.3" stroke-dasharray="6 5" stroke-opacity="0.85" />
+  <!-- Sticky silk anchor knots & top anchor -->
+  <circle cx="${webX}" cy="${webTopY}" r="5.5" fill="${t.silk}" fill-opacity="0.95" />
+  <circle cx="${webX}" cy="${webTopY}" r="10" fill="none" stroke="${t.silk}" stroke-width="1" stroke-opacity="0.45" />
+  <polygon points="${webX - 5.5},${webBotY - 2} ${webX + 5.5},${webBotY - 2} ${webX},${webBotY + 9}" fill="${t.silk}" />
   ${eventsSvg}
 
   <!-- CARD 2: SPACIOUS ENGINEERING STRENGTHS -->
   ${cardFrame(padX, strCardY, cW, strCardH, 16, tn, t, `
     <rect x="${padX}" y="${strCardY}" width="${cW}" height="${strCardH}" fill="url(#ffHex-${tn})" opacity="0.55" />
+    ${radialWeb(padX + cW, strCardY, 92, t.silk, tn === 'dark' ? '0.20' : '0.20', 'tr')}
     <rect x="${padX}" y="${strCardY}" width="${cW}" height="3" fill="url(#ffGrad-${tn})" />
   `)}
   <text x="${padX + 24}" y="${strCardY + 30}" font-family="${FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="${t.pearlPure}">ENGINEERING STRENGTHS</text>
@@ -1358,7 +1372,8 @@ function renderTechStack(tn, t) {
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
   ${cardFrame(padX, 12, cW, H - 24, 16, tn, t, `
     <rect x="${padX}" y="12" width="${cW}" height="${H - 24}" fill="url(#ffHex-${tn})" opacity="0.55" />
-    ${radialWeb(padX + cW, 12, 110, t.silk, tn === 'dark' ? '0.13' : '0.14', 'tr')}
+    ${radialWeb(padX + cW, 12, 118, t.silk, tn === 'dark' ? '0.24' : '0.22', 'tr')}
+    ${radialWeb(padX, H - 12, 86, t.silk, tn === 'dark' ? '0.18' : '0.18', 'bl')}
     <rect x="${padX}" y="12" width="${cW}" height="3" fill="url(#classicGrad-${tn})" />
   `)}
   <text x="${padX + 22}" y="35" font-family="${FONT_MONO}" font-size="10" font-weight="700" letter-spacing="0.11em" fill="${t.text}">TECHNICAL ARSENAL</text>
@@ -1378,7 +1393,10 @@ function renderFooter(tn, t, model) {
   <desc id="ft-d">Auto-synced from GitHub GraphQL. Theme: Spider-Verse Edition. Last updated ${esc(model.updatedLabel)} UTC.</desc>
   <defs>${svDefs(tn, t)}</defs>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="${t.canvas}" stroke="${t.border}" />
-  <line x1="28" y1="22" x2="${W - 28}" y2="22" stroke="url(#classicGrad-${tn})" stroke-width="1.8" stroke-opacity="0.7" />
+  ${radialWeb(0, H, 68, t.silk, tn === 'dark' ? '0.22' : '0.20', 'bl')}
+  ${radialWeb(W, H, 68, t.silk, tn === 'dark' ? '0.22' : '0.20', 'br')}
+  <line x1="28" y1="22" x2="${W - 28}" y2="22" stroke="${t.silk}" stroke-width="6.5" stroke-opacity="${tn === 'dark' ? '0.16' : '0.12'}" stroke-linecap="round" />
+  <line x1="28" y1="22" x2="${W - 28}" y2="22" stroke="${t.silk}" stroke-width="2.6" stroke-opacity="${tn === 'dark' ? '0.90' : '0.82'}" stroke-linecap="round" />
   <g transform="translate(${W / 2}, 22)">
     <circle cx="0" cy="0" r="10" fill="${t.canvas}" stroke="${t.goldBright}" stroke-opacity="0.55" stroke-width="1" />
     ${spiderSprite(t, 0.56)}
@@ -1389,8 +1407,108 @@ function renderFooter(tn, t, model) {
 </svg>`;
 }
 
+// ---------------------------------------------------------------------------
+// 10. UNIFIED PROJECT HUB CARDS (ONE complete card per project — ZERO duplication!)
+//     Combines: Header + Live Tag + Animated Architecture Flow + 4-Quadrant Blueprint
+//               + Chamfered Tech Tags + Live Repo Stats ALL INSIDE ONE GROUP!
+// ---------------------------------------------------------------------------
+function renderUnifiedProject(tn, t, spec, repoData) {
+  const W = 920;
+  const H = 372;
+  const cX = 16;
+  const cW = W - cX * 2; // 888
+  const cY = 12;
+  const cH = H - 24; // 348
+  const stageX = cX + 20;
+  const stageW = cW - 40; // 848
+  const nY = cY + 66;
+  const nH = 58;
+  const qGap = 12;
+  const qW = (cW - 40 - qGap * 3) / 4; // 203
+  const qY = cY + 190;
+  const qH = 92;
+
+  const nodesSvg = spec.nodes
+    .map((n, i) => {
+      const nx = stageX + 16 + i * 210;
+      const nw = 186;
+      return wideNode(nx, nY, nw, nH, n.title, n.sub, n.icon, n.accent, t);
+    })
+    .join('\n');
+
+  const packetsSvg = [
+    fastPacket(`M ${stageX + 202} ${nY + 29} L ${stageX + 226} ${nY + 29}`, spec.packets[0], 1.25, 0),
+    fastPacket(`M ${stageX + 412} ${nY + 29} L ${stageX + 436} ${nY + 29}`, spec.packets[1], 1.25, 0.35),
+    fastPacket(`M ${stageX + 622} ${nY + 29} L ${stageX + 646} ${nY + 29}`, spec.packets[2], 1.25, 0.7),
+  ].join('\n');
+
+  const blueprintSvg = spec.blueprints
+    .map((bp, i) => {
+      const bx = cX + 20 + i * (qW + qGap);
+      return `<rect x="${bx.toFixed(1)}" y="${qY}" width="${qW.toFixed(1)}" height="${qH}" rx="11" fill="${t.inset}" stroke="${spec.accent}" stroke-opacity="0.30" />
+      <rect x="${bx.toFixed(1)}" y="${qY}" width="${qW.toFixed(1)}" height="2.5" rx="1.25" fill="${spec.accent}" opacity="0.85" />
+      ${icon(bp.icon, bx + 13, qY + 14, 16, spec.accent, 1.9)}
+      <text x="${bx + 36}" y="${qY + 26}" font-family="${FONT_SANS}" font-size="11.5" font-weight="700" fill="${t.text}">${esc(bp.title)}</text>
+      ${wrapText(bp.desc, 29, 2).map((ln, li) => `<text x="${bx + 13}" y="${qY + 50 + li * 16}" font-family="${FONT_MONO}" font-size="9.0" fill="${t.muted}">${esc(ln)}</text>`).join('')}`;
+    })
+    .join('\n');
+
+  let tx = cX + 22;
+  const tagSvg = spec.tags
+    .map((lbl) => {
+      const pw = lbl.length * 6.5 + 24;
+      const out = spiderTag(tx, cY + 301, pw, 22, lbl, spec.accent, spec.pillText, t, { fontSize: 8.7, fontWeight: 600 });
+      tx += pw + 10;
+      return out;
+    })
+    .join('');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="up-${spec.id}-t up-${spec.id}-d">
+  <title id="up-${spec.id}-t">${esc(spec.name)} — Unified Project Hub</title>
+  <desc id="up-${spec.id}-d">${esc(spec.subtitle)}. Includes live architecture flow and core engineering blueprints in one card.</desc>
+  <style>@media (prefers-reduced-motion: reduce) { .sv-pkt { display: none; } }</style>
+  <defs>${svDefs(tn, t)}</defs>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
+  ${cardFrame(cX, cY, cW, cH, 16, tn, t, `
+    <rect x="${cX}" y="${cY}" width="${cW}" height="${cH}" fill="url(#${spec.mesh}-${tn})" opacity="0.50" />
+    ${spec.hexBg ? `<rect x="${cX}" y="${cY}" width="${cW}" height="${cH}" fill="url(#ffHex-${tn})" opacity="0.72" />` : ''}
+    ${radialWeb(cX + cW, cY, 138, t.silk, tn === 'dark' ? '0.24' : '0.22', 'tr')}
+    ${radialWeb(cX, cY + cH, 86, t.silk, tn === 'dark' ? '0.18' : '0.18', 'bl')}
+    <rect x="${cX}" y="${cY}" width="${cW}" height="3.5" fill="url(#${spec.topGrad}-${tn})" />
+  `)}
+
+  <text x="${cX + 24}" y="${cY + 34}" font-family="${FONT_SANS}" font-size="22" font-weight="800" fill="${t.text}">${esc(spec.name)}</text>
+  <text x="${cX + spec.subX}" y="${cY + 32}" font-family="${FONT_SANS}" font-size="12.8" fill="${t.muted}">${esc(spec.subtitle)}</text>
+  ${spiderTag(cX + cW - 128, cY + 15, 104, 24, 'LIVE DEMO', spec.accent, spec.pillText, t, { fill: spec.soft, dot: true, textX: cX + cW - 102, textAnchor: 'start', fontSize: 9.0 })}
+
+  <!-- Architecture Pipeline Stage -->
+  <rect x="${stageX}" y="${cY + 50}" width="${stageW}" height="122" rx="12" fill="${t.inset}" stroke="${t.border}" />
+  <text x="${stageX + 16}" y="${cY + 62}" font-family="${FONT_MONO}" font-size="7.8" font-weight="700" letter-spacing="0.09em" fill="${t.subtle}">ARCHITECTURE FLOW</text>
+  ${packetsSvg}
+  ${nodesSvg}
+
+  <!-- 4-Quadrant Blueprint Decisions (unified inside the same card!) -->
+  ${blueprintSvg}
+
+  <!-- Footer Tags & Live Stats -->
+  <line x1="${cX + 22}" y1="${cY + 292}" x2="${cX + cW - 22}" y2="${cY + 292}" stroke="${t.border}" opacity="0.7" />
+  ${tagSvg}
+  <circle cx="${cX + cW - 224}" cy="${cY + 312}" r="4.5" fill="#b07219" />
+  <text x="${cX + cW - 213}" y="${cY + 316}" font-family="${FONT_MONO}" font-size="10.6" fill="${t.text}">Java</text>
+  ${icon('star', cX + cW - 170, cY + 305, 13, t.muted, 2)}
+  <text x="${cX + cW - 154}" y="${cY + 316}" font-family="${FONT_MONO}" font-size="10.6" fill="${t.muted}">${repoData.stargazerCount}</text>
+  ${icon('fork', cX + cW - 134, cY + 305, 13, t.muted, 2)}
+  <text x="${cX + cW - 118}" y="${cY + 316}" font-family="${FONT_MONO}" font-size="10.6" fill="${t.muted}">${repoData.forkCount}</text>
+  <text x="${cX + cW - 24}" y="${cY + 316}" text-anchor="end" font-family="${FONT_MONO}" font-size="10" fill="${t.subtle}">Updated ${esc(formatMonthYear(repoData.pushedAt))}</text>
+</svg>`;
+}
+
 export function renderSpiderVerseTheme(model) {
   const cp = model.competitive;
+  const byName = new Map(model.publicNonForkRepos.map((r) => [r.name.toLowerCase(), r]));
+  const agData = byName.get('agiletrack') || { stargazerCount: 1, forkCount: 1, pushedAt: '2026-10-10T00:00:00Z' };
+  const mvData = byName.get('medvault') || { stargazerCount: 1, forkCount: 0, pushedAt: '2026-10-10T00:00:00Z' };
+
   const actionButtons = [
     { id: 'linkedin', title: 'LinkedIn', sub: 'CONNECT', icon: 'globe', accent: '#3B82F6', pillColor: '#93C5FD' },
     { id: 'github', title: 'Repositories', sub: `${model.publicRepoCount} PUBLIC`, icon: 'code', accent: '#E2E8F0', pillColor: '#CBD5E1' },
@@ -1409,10 +1527,64 @@ export function renderSpiderVerseTheme(model) {
   const files = {};
   for (const tn of ['dark', 'light']) {
     const t = SV_THEMES[tn];
+    const agSpec = {
+      id: 'agiletrack',
+      name: 'AgileTrack',
+      subX: 148,
+      subtitle: 'Multi-tenant workspace, dependency & release-readiness platform',
+      accent: t.goldBright,
+      soft: t.gold,
+      pillText: t.pillGold,
+      mesh: 'meshGold',
+      topGrad: 'ironGrad',
+      hexBg: false,
+      packets: [t.redBright, t.goldBright, t.cyanBright],
+      nodes: [
+        { title: 'React + TS', sub: 'Vite SPA · Protected UI', icon: 'web', accent: t.redBright },
+        { title: 'Spring Boot API', sub: 'Workspace-scoped RBAC', icon: 'server', accent: t.goldBright },
+        { title: 'BFS & Readiness', sub: 'Cycle check · Release gate', icon: 'layers', accent: t.goldBright },
+        { title: 'PostgreSQL', sub: '@Version → HTTP 409', icon: 'db', accent: t.cyanBright },
+      ],
+      blueprints: [
+        { icon: 'shield', title: 'Workspace RBAC', desc: 'Blocks cross-tenant reads & VIEWER edits' },
+        { icon: 'layers', title: 'BFS Cycle Guard', desc: 'Rejects circular task dependencies' },
+        { icon: 'check', title: 'Release Gate', desc: 'Blocks RELEASED unless READY' },
+        { icon: 'db', title: 'Optimistic Lock', desc: '@Version → HTTP 409 + Flyway' },
+      ],
+      tags: ['Spring Boot', 'RBAC', 'BFS Graph', 'Optimistic Lock', 'Flyway', 'Docker'],
+    };
+
+    const mvSpec = {
+      id: 'medvault',
+      name: 'MedVault',
+      subX: 138,
+      subtitle: 'Role-based clinical records, real-time JWT revocation & audit trail',
+      accent: t.cyanBright,
+      soft: t.cyan,
+      pillText: t.pillCyan,
+      mesh: 'meshCyan',
+      topGrad: 'ffGrad',
+      hexBg: true,
+      packets: [t.pearlPure, t.cyanBright, t.blueBright],
+      nodes: [
+        { title: 'React 18 + Query', sub: 'Role-specific portals', icon: 'globe', accent: t.pearlPure },
+        { title: 'JWT Auth Filter', sub: 'DB isActive() check', icon: 'sense', accent: t.cyanBright },
+        { title: 'IDOR & Tx Layer', sub: 'Ownership · Atomic audit', icon: 'shield', accent: t.blueBright },
+        { title: 'PostgreSQL 15', sub: 'Flyway 10 · Audit log', icon: 'db', accent: t.pearlPure },
+      ],
+      blueprints: [
+        { icon: 'sense', title: 'Live JWT Revoke', desc: 'Checks DB isActive() every request' },
+        { icon: 'shield', title: 'IDOR Isolation', desc: 'Assigned only · Admin barred' },
+        { icon: 'bolt', title: 'Atomic Audits', desc: 'Single @Transactional boundary' },
+        { icon: 'globe', title: 'Role Portals', desc: 'Patient, Doctor & Admin UI' },
+      ],
+      tags: ['Java 21', 'Spring Sec 6', 'JWT Revoke', 'IDOR Guard', 'Tailwind', 'Docker'],
+    };
+
     files[`bento-hero-${tn}.svg`] = renderHero(tn, t, model);
     files[`snake-${tn}.svg`] = renderSpiderPrey(tn, t, model);
-    files[`arch-showcase-${tn}.svg`] = renderArch(tn, t, model);
-    files[`deep-dive-${tn}.svg`] = renderDeepDive(tn, t);
+    files[`project-agiletrack-${tn}.svg`] = renderUnifiedProject(tn, t, agSpec, agData);
+    files[`project-medvault-${tn}.svg`] = renderUnifiedProject(tn, t, mvSpec, mvData);
     files[`projects-bento-${tn}.svg`] = renderProjects(tn, t, model);
     files[`experience-bento-${tn}.svg`] = renderExperience(tn, t, model);
     files[`tech-stack-${tn}.svg`] = renderTechStack(tn, t);
@@ -1421,6 +1593,15 @@ export function renderSpiderVerseTheme(model) {
     for (const btn of btns) {
       files[`btn-${btn.id}-${tn}.svg`] = renderActionButton(tn, t, btn);
     }
+    // Clean source-link compact buttons for each unified project card
+    files[`btn-agiletrack-src-${tn}.svg`] = renderActionButton(tn, t, {
+      id: 'ag-src', title: 'View Source', sub: 'AGILETRACK · GIT ↗', icon: 'code',
+      accent: tn === 'dark' ? '#FCD34D' : '#B45309', pillColor: tn === 'dark' ? '#FDE68A' : '#92400E',
+    });
+    files[`btn-medvault-src-${tn}.svg`] = renderActionButton(tn, t, {
+      id: 'mv-src', title: 'View Source', sub: 'MEDVAULT · GIT ↗', icon: 'code',
+      accent: tn === 'dark' ? '#60A5FA' : '#1D4ED8', pillColor: tn === 'dark' ? '#93C5FD' : '#1E40AF',
+    });
   }
   return files;
 }
