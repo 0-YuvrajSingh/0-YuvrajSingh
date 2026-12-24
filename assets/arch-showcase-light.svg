@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="364" viewBox="0 0 920 364" role="img" aria-labelledby="ar-t ar-d">
+  <title id="ar-t">Animated System Architecture — AgileTrack and MedVault</title>
+  <desc id="ar-d">Interactive request flow diagrams showing AgileTrack's BFS cycle detection, release-readiness rules, and optimistic locking alongside MedVault's JWT active-user revocation, IDOR guards, and atomic audit logs.</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .packet { display: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="glassEdge-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="40%" stop-color="#D5DEE9" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="cardSheen-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <linearGradient id="emCyan-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="cyanIndigo-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="triBrand-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="55%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <radialGradient id="meshEmerald-light" cx="12%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="meshCyan-light" cx="85%" cy="10%" r="58%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="meshIndigo-light" cx="75%" cy="95%" r="60%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid-light" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#CBD5E1" opacity="0.55" />
+    </pattern></defs>
+
+  <rect x="0.5" y="0.5" width="919" height="363" rx="20" fill="#F3F6FA" stroke="#D5DEE9" />
+  <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.4" font-weight="700" letter-spacing="0.11em" fill="#10B981">LIVE SYSTEM ARCHITECTURES</text>
+  <text x="900" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">REAL-TIME DATA FLOW SCHEMATICS  ·  PRODUCTION DEPLOYED</text>
+
+  <!-- AGILETRACK CARD -->
+  
+  <clipPath id="clip-16-44-436-light"><rect x="16" y="44" width="436" height="304" rx="16" /></clipPath>
+  <g clip-path="url(#clip-16-44-436-light)">
+    <rect x="16" y="44" width="436" height="304" fill="url(#cardSheen-light)" />
+    <rect x="16" y="44" width="436" height="304" fill="url(#meshEmerald-light)" />
+     <rect x="16" y="44" width="436" height="304" fill="url(#dotGrid-light)" opacity="0.55" />
+     <rect x="16" y="44" width="436" height="3" fill="url(#emCyan-light)" />
+  </g>
+  <rect x="16.5" y="44.5" width="435" height="303" rx="16" fill="none" stroke="url(#glassEdge-light)" stroke-width="1" />
+  <text x="38" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#0F172A">AgileTrack</text>
+  <rect x="330" y="61" width="100" height="22" rx="11" fill="#059669" fill-opacity="0.11" stroke="#10B981" stroke-opacity="0.38" />
+  <circle cx="343" cy="72" r="3" fill="#10B981" />
+  <text x="353" y="75.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="700" fill="#047857">LIVE DEMO</text>
+  <text x="38" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Multi-tenant workspace, dependency &amp; release readiness engine</text>
+
+  <!-- Diagram stage -->
+  <rect x="32" y="114" width="404" height="162" rx="12" fill="#EDF2F7" stroke="#D5DEE9" />
+  <path d="M 130 172 L 166 172" fill="none" stroke="#10B981" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <circle r="3.4" fill="#10B981" class="packet">
+    <animateMotion dur="1.8s" begin="0s" repeatCount="indefinite" path="M 130 172 L 166 172" />
+  </circle>
+  <path d="M 282 172 C 302 172, 296 148, 318 148" fill="none" stroke="#0EA5E9" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <circle r="3.4" fill="#0EA5E9" class="packet">
+    <animateMotion dur="2.2s" begin="0.3s" repeatCount="indefinite" path="M 282 172 C 302 172, 296 148, 318 148" />
+  </circle>
+  <path d="M 282 172 C 302 172, 296 210, 318 210" fill="none" stroke="#10B981" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <circle r="3.4" fill="#10B981" class="packet">
+    <animateMotion dur="2.2s" begin="1s" repeatCount="indefinite" path="M 282 172 C 302 172, 296 210, 318 210" />
+  </circle>
+  <path d="M 224 200 L 224 232" fill="none" stroke="#6366F1" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <circle r="3.4" fill="#6366F1" class="packet">
+    <animateMotion dur="1.7s" begin="0.6s" repeatCount="indefinite" path="M 224 200 L 224 232" />
+  </circle>
+  <g>
+    <rect x="40" y="146" width="90" height="52" rx="10" fill="#F8FAFC" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="40" y="146" width="90" height="3" rx="1.5" fill="#0EA5E9" opacity="0.85" />
+    <g transform="translate(50 158) scale(0.5833)" fill="none" stroke="#0EA5E9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></g>
+    <text x="69" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">React TS</text>
+    <text x="50" y="186" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">Vite SPA</text>
+  </g>
+  <g>
+    <rect x="166" y="146" width="116" height="52" rx="10" fill="#F8FAFC" stroke="#10B981" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="166" y="146" width="116" height="3" rx="1.5" fill="#10B981" opacity="0.85" />
+    <g transform="translate(176 158) scale(0.5833)" fill="none" stroke="#10B981" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2" /><rect x="3" y="14" width="18" height="6" rx="2" /><path d="M7 7h.01M7 17h.01" /></g>
+    <text x="195" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">Spring API</text>
+    <text x="176" y="186" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">Workspace RBAC</text>
+  </g>
+  <g>
+    <rect x="318" y="122" width="112" height="50" rx="10" fill="#F8FAFC" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="318" y="122" width="112" height="3" rx="1.5" fill="#0EA5E9" opacity="0.85" />
+    <g transform="translate(328 134) scale(0.5833)" fill="none" stroke="#0EA5E9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" /><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" /></g>
+    <text x="347" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">BFS Guard</text>
+    <text x="328" y="162" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">Cycle detector</text>
+  </g>
+  <g>
+    <rect x="318" y="184" width="112" height="50" rx="10" fill="#F8FAFC" stroke="#10B981" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="318" y="184" width="112" height="3" rx="1.5" fill="#10B981" opacity="0.85" />
+    <g transform="translate(328 196) scale(0.5833)" fill="none" stroke="#10B981" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.5 12.2 2.3 2.3 4.7-4.8" /></g>
+    <text x="347" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">Readiness</text>
+    <text x="328" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">Blocks RELEASED</text>
+  </g>
+  <g>
+    <rect x="166" y="232" width="116" height="36" rx="10" fill="#F8FAFC" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="166" y="232" width="116" height="3" rx="1.5" fill="#6366F1" opacity="0.85" />
+    <g transform="translate(176 244) scale(0.5833)" fill="none" stroke="#6366F1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.7" /><path d="M5 6v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7V6M5 12v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7v-6" /></g>
+    <text x="195" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">PostgreSQL</text>
+    <text x="176" y="272" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">@Version -&gt; 409</text>
+  </g>
+
+  <rect x="36" y="290" width="87.3" height="21" rx="10.5" fill="#059669" fill-opacity="0.11" stroke="#059669" stroke-opacity="0.38" />
+        <text x="79.7" y="303.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#047857">Spring Boot</text><rect x="131.3" y="290" width="74.7" height="21" rx="10.5" fill="#059669" fill-opacity="0.11" stroke="#059669" stroke-opacity="0.38" />
+        <text x="168.7" y="303.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#047857">BFS Graph</text><rect x="214" y="290" width="112.5" height="21" rx="10.5" fill="#059669" fill-opacity="0.11" stroke="#059669" stroke-opacity="0.38" />
+        <text x="270.3" y="303.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#047857">Optimistic Lock</text><rect x="334.5" y="290" width="55.8" height="21" rx="10.5" fill="#059669" fill-opacity="0.11" stroke="#059669" stroke-opacity="0.38" />
+        <text x="362.4" y="303.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#047857">Flyway</text>
+  <line x1="36" y1="322" x2="432" y2="322" stroke="#D5DEE9" opacity="0.7" />
+  <circle cx="42" cy="335" r="4" fill="#b07219" />
+  <text x="52" y="339" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#0F172A">Java</text>
+  <g transform="translate(98 329) scale(0.5000)" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6L12 16.8 6.6 19.6l1-6L3.3 9.4l6-.9L12 3Z" /></g>
+  <text x="113" y="339" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#475569">1</text>
+  <g transform="translate(136 329) scale(0.5000)" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.3" /><circle cx="18" cy="6" r="2.3" /><circle cx="12" cy="18" r="2.3" /><path d="M6 8.3v1.2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V8.3M12 12.5v3.2" /></g>
+  <text x="151" y="339" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#475569">1</text>
+  <text x="432" y="339" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#64748B">Updated Oct 2026</text>
+
+  <!-- MEDVAULT CARD -->
+  
+  <clipPath id="clip-468-44-436-light"><rect x="468" y="44" width="436" height="304" rx="16" /></clipPath>
+  <g clip-path="url(#clip-468-44-436-light)">
+    <rect x="468" y="44" width="436" height="304" fill="url(#cardSheen-light)" />
+    <rect x="468" y="44" width="436" height="304" fill="url(#meshCyan-light)" />
+     <rect x="468" y="44" width="436" height="304" fill="url(#meshIndigo-light)" opacity="0.75" />
+     <rect x="468" y="44" width="436" height="304" fill="url(#dotGrid-light)" opacity="0.55" />
+     <rect x="468" y="44" width="436" height="3" fill="url(#cyanIndigo-light)" />
+  </g>
+  <rect x="468.5" y="44.5" width="435" height="303" rx="16" fill="none" stroke="url(#glassEdge-light)" stroke-width="1" />
+  <text x="490" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#0F172A">MedVault</text>
+  <rect x="782" y="61" width="100" height="22" rx="11" fill="#0284C7" fill-opacity="0.11" stroke="#0EA5E9" stroke-opacity="0.38" />
+  <circle cx="795" cy="72" r="3" fill="#0EA5E9" />
+  <text x="805" y="75.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="700" fill="#0369A1">LIVE DEMO</text>
+  <text x="490" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Role-based clinical records, instant JWT revoke &amp; audit trail</text>
+
+  <!-- Diagram stage -->
+  <rect x="484" y="114" width="404" height="162" rx="12" fill="#EDF2F7" stroke="#D5DEE9" />
+  <path d="M 582 172 L 618 172" fill="none" stroke="#0EA5E9" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <circle r="3.4" fill="#0EA5E9" class="packet">
+    <animateMotion dur="1.8s" begin="0.2s" repeatCount="indefinite" path="M 582 172 L 618 172" />
+  </circle>
+  <path d="M 734 172 C 754 172, 748 148, 770 148" fill="none" stroke="#6366F1" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <circle r="3.4" fill="#6366F1" class="packet">
+    <animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M 734 172 C 754 172, 748 148, 770 148" />
+  </circle>
+  <path d="M 734 172 C 754 172, 748 210, 770 210" fill="none" stroke="#0EA5E9" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <circle r="3.4" fill="#0EA5E9" class="packet">
+    <animateMotion dur="2.2s" begin="1.2s" repeatCount="indefinite" path="M 734 172 C 754 172, 748 210, 770 210" />
+  </circle>
+  <path d="M 676 200 L 676 232" fill="none" stroke="#10B981" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <circle r="3.4" fill="#10B981" class="packet">
+    <animateMotion dur="1.7s" begin="0.8s" repeatCount="indefinite" path="M 676 200 L 676 232" />
+  </circle>
+  <g>
+    <rect x="492" y="146" width="90" height="52" rx="10" fill="#F8FAFC" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="492" y="146" width="90" height="3" rx="1.5" fill="#0EA5E9" opacity="0.85" />
+    <g transform="translate(502 158) scale(0.5833)" fill="none" stroke="#0EA5E9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></g>
+    <text x="521" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">React 18</text>
+    <text x="502" y="186" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">Query + TS</text>
+  </g>
+  <g>
+    <rect x="618" y="146" width="116" height="52" rx="10" fill="#F8FAFC" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="618" y="146" width="116" height="3" rx="1.5" fill="#6366F1" opacity="0.85" />
+    <g transform="translate(628 158) scale(0.5833)" fill="none" stroke="#6366F1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></g>
+    <text x="647" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">JWT Filter</text>
+    <text x="628" y="186" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">DB isActive()</text>
+  </g>
+  <g>
+    <rect x="770" y="122" width="112" height="50" rx="10" fill="#F8FAFC" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="770" y="122" width="112" height="3" rx="1.5" fill="#0EA5E9" opacity="0.85" />
+    <g transform="translate(780 134) scale(0.5833)" fill="none" stroke="#0EA5E9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></g>
+    <text x="799" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">IDOR Guard</text>
+    <text x="780" y="162" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">Assigned only</text>
+  </g>
+  <g>
+    <rect x="770" y="184" width="112" height="50" rx="10" fill="#F8FAFC" stroke="#10B981" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="770" y="184" width="112" height="3" rx="1.5" fill="#10B981" opacity="0.85" />
+    <g transform="translate(780 196) scale(0.5833)" fill="none" stroke="#10B981" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" /><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" /></g>
+    <text x="799" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">Atomic Tx</text>
+    <text x="780" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">Audit + Notify</text>
+  </g>
+  <g>
+    <rect x="618" y="232" width="116" height="36" rx="10" fill="#F8FAFC" stroke="#10B981" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="618" y="232" width="116" height="3" rx="1.5" fill="#10B981" opacity="0.85" />
+    <g transform="translate(628 244) scale(0.5833)" fill="none" stroke="#10B981" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.7" /><path d="M5 6v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7V6M5 12v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7v-6" /></g>
+    <text x="647" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F172A">PostgreSQL</text>
+    <text x="628" y="272" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" fill="#475569">Flyway 10 · v15</text>
+  </g>
+
+  <rect x="488" y="290" width="62.1" height="21" rx="10.5" fill="#4F46E5" fill-opacity="0.11" stroke="#4F46E5" stroke-opacity="0.38" />
+        <text x="519.0" y="303.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#4338CA">Java 21</text><rect x="558.1" y="290" width="93.6" height="21" rx="10.5" fill="#4F46E5" fill-opacity="0.11" stroke="#4F46E5" stroke-opacity="0.38" />
+        <text x="604.9" y="303.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#4338CA">Spring Sec 6</text><rect x="659.7" y="290" width="112.5" height="21" rx="10.5" fill="#4F46E5" fill-opacity="0.11" stroke="#4F46E5" stroke-opacity="0.38" />
+        <text x="716.0" y="303.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#4338CA">Audit Snapshots</text><rect x="780.2" y="290" width="55.8" height="21" rx="10.5" fill="#4F46E5" fill-opacity="0.11" stroke="#4F46E5" stroke-opacity="0.38" />
+        <text x="808.1" y="303.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" font-weight="600" fill="#4338CA">Docker</text>
+  <line x1="488" y1="322" x2="884" y2="322" stroke="#D5DEE9" opacity="0.7" />
+  <circle cx="494" cy="335" r="4" fill="#b07219" />
+  <text x="504" y="339" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#0F172A">Java</text>
+  <g transform="translate(550 329) scale(0.5000)" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6L12 16.8 6.6 19.6l1-6L3.3 9.4l6-.9L12 3Z" /></g>
+  <text x="565" y="339" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#475569">1</text>
+  <g transform="translate(588 329) scale(0.5000)" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.3" /><circle cx="18" cy="6" r="2.3" /><circle cx="12" cy="18" r="2.3" /><path d="M6 8.3v1.2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V8.3M12 12.5v3.2" /></g>
+  <text x="603" y="339" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#475569">0</text>
+  <text x="884" y="339" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#64748B">Updated Oct 2026</text>
+</svg>
