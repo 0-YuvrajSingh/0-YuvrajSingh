@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="152" viewBox="0 0 880 152" role="img" aria-labelledby="hi-title hi-desc">
+  <title id="hi-title">Competitive Programming and Credentials</title>
+  <desc id="hi-desc">655+ problems solved, LeetCode rating 1666, CodeChef rating 1399, GATE 2026 CS / IT · National Exam.</desc>
+  <rect x="0.5" y="0.5" width="879" height="151" rx="14" fill="#F6F8FA" stroke="#D6DEE8" stroke-width="1" />
+  <text x="28" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" letter-spacing="0.1em" fill="#15803D">PROBLEM SOLVING  &amp;  CREDENTIALS</text>
+  <text x="852" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">LeetCode synced when available</text>
+  <rect x="28" y="46" width="194" height="88" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-opacity="0.35" stroke-width="1" />
+  <text x="46" y="71" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" font-weight="700" letter-spacing="0.08em" fill="#64748B">PROBLEMS SOLVED</text>
+  <text x="46" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#16A34A">655+</text>
+  <text x="46" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Across all platforms</text>
+<rect x="238" y="46" width="194" height="88" rx="12" fill="#FFFFFF" stroke="#D6DEE8" stroke-opacity="1" stroke-width="1" />
+  <text x="256" y="71" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" font-weight="700" letter-spacing="0.08em" fill="#64748B">LEETCODE RATING</text>
+  <text x="256" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#0F172A">1666</text>
+  <text x="256" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">356+ solved · 16 contests</text>
+<rect x="448" y="46" width="194" height="88" rx="12" fill="#FFFFFF" stroke="#D6DEE8" stroke-opacity="1" stroke-width="1" />
+  <text x="466" y="71" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" font-weight="700" letter-spacing="0.08em" fill="#64748B">CODECHEF RATING</text>
+  <text x="466" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#0F172A">1399</text>
+  <text x="466" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">297+ solved · peak 1478</text>
+<rect x="658" y="46" width="194" height="88" rx="12" fill="#FFFFFF" stroke="#D6DEE8" stroke-opacity="1" stroke-width="1" />
+  <text x="676" y="71" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" font-weight="700" letter-spacing="0.08em" fill="#64748B">GATE 2026</text>
+  <text x="676" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#0F172A">Qualified</text>
+  <text x="676" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">CS / IT · National Exam</text>
+</svg>

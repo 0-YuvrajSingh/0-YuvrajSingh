@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="224" viewBox="0 0 880 224" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Yuvraj Singh — Backend Developer</title>
+  <desc id="hero-desc">Java · Spring Boot · PostgreSQL · React. 387 contributions in the last year, 5 public repositories, 7 followers.</desc>
+  <defs>
+    <pattern id="heroGrid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#E8EDF3" stroke-width="1" />
+    </pattern>
+    <linearGradient id="heroRail-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16A34A" />
+      <stop offset="100%" stop-color="#15803D" stop-opacity="0.35" />
+    </linearGradient>
+    <clipPath id="heroClip-light">
+      <rect x="0.5" y="0.5" width="879" height="223" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip-light)">
+    <rect x="0" y="0" width="880" height="224" fill="#F6F8FA" />
+    <rect x="0" y="0" width="880" height="146" fill="url(#heroGrid-light)" opacity="0.72" />
+    <circle cx="785" cy="46" r="150" fill="#15803D" opacity="0.055" />
+    <rect x="0" y="0" width="5" height="224" fill="url(#heroRail-light)" />
+    <rect x="0" y="146" width="880" height="78" fill="#FFFFFF" />
+    <line x1="0" y1="146" x2="880" y2="146" stroke="#D6DEE8" stroke-width="1" />
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="223" rx="14" fill="none" stroke="#D6DEE8" stroke-width="1" />
+
+  <!-- Top metadata bar -->
+  <text x="36" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em" fill="#15803D">@0-YuvrajSingh  ·  Ghaziabad, IN  ·  CS Undergrad, AKGEC</text>
+
+  <!-- Status pill -->
+  <rect x="719.2" y="17" width="132.8" height="24" rx="12" fill="#15803D" fill-opacity="0.10" stroke="#15803D" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="733.2" cy="29" r="3.5" fill="#16A34A" />
+  <text x="743.2" y="33" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.07em" fill="#166534">OPEN TO ROLES</text>
+
+  <!-- Main identity -->
+  <text x="36" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.02em" fill="#0F172A">Yuvraj Singh</text>
+  <text x="36" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#475569">Backend Developer  <tspan fill="#15803D">—</tspan>  Java · Spring Boot · PostgreSQL · React</text>
+  <text x="36" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Building secure, reliable REST APIs and full-stack software with clean architecture.</text>
+
+  <!-- KPI footer strip -->
+  
+      <text x="36" y="175" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#64748B">CONTRIBUTIONS (1Y)</text>
+      <text x="36" y="199" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">387</text>
+<line x1="224" y1="158" x2="224" y2="202" stroke="#D6DEE8" stroke-width="1" />
+      <text x="244" y="175" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#64748B">PUBLIC REPOS</text>
+      <text x="244" y="199" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">5</text>
+<line x1="432" y1="158" x2="432" y2="202" stroke="#D6DEE8" stroke-width="1" />
+      <text x="452" y="175" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#64748B">STARS / FORKS</text>
+      <text x="452" y="199" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">2 / 1</text>
+<line x1="640" y1="158" x2="640" y2="202" stroke="#D6DEE8" stroke-width="1" />
+      <text x="660" y="175" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#64748B">FOLLOWERS</text>
+      <text x="660" y="199" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">7</text>
+</svg>

@@ -1,0 +1,45 @@
+{
+  "displayName": "Yuvraj Singh",
+  "handle": "0-YuvrajSingh",
+  "role": "Backend Developer",
+  "stackLine": "Java · Spring Boot · PostgreSQL · React",
+  "tagline": "Building secure, reliable REST APIs and full-stack software with clean architecture.",
+  "location": "Ghaziabad, IN",
+  "education": "CS Undergrad, AKGEC",
+  "statusLabel": "OPEN TO ROLES",
+  "links": {
+    "linkedin": "https://linkedin.com/in/yuvraj-singh1008",
+    "github": "https://github.com/0-YuvrajSingh",
+    "leetcode": "https://leetcode.com/u/0-YuvrajSingh/"
+  },
+  "featuredOverrides": {
+    "AgileTrack": {
+      "label": "Multi-tenant delivery & release management",
+      "shortDesc": "Workspaces, BFS dependency-cycle detection, dynamic release-readiness rules, JPA optimistic locking (HTTP 409), and Flyway migrations."
+    },
+    "MedVault": {
+      "label": "Role-based clinical records platform",
+      "shortDesc": "Java 21 & Spring Boot 3.2.5 with per-request JWT active-user checks, IDOR guards, atomic @Transactional audit snapshots, and React 18 + TS."
+    }
+  },
+  "competitive": {
+    "leetcodeHandle": "0-YuvrajSingh",
+    "leetcode": {
+      "rating": 1666,
+      "solved": 356,
+      "contests": 16
+    },
+    "codechef": {
+      "rating": 1399,
+      "maxRating": 1478,
+      "solved": 297,
+      "contests": 40
+    },
+    "totalSolvedFallback": 655,
+    "credential": {
+      "title": "GATE 2026",
+      "value": "Qualified",
+      "subtitle": "CS / IT · National Exam"
+    }
+  }
+}

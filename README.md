@@ -1,72 +1,130 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a2a,100:6DB33F&height=180&section=header&text=Yuvraj%20Singh&fontSize=60&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Yuvraj Singh" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Yuvraj Singh — Backend Developer specializing in Java, Spring Boot, PostgreSQL, and React" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-### Backend Developer | Java, Spring Boot, and secure REST APIs
+<br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yuvraj-singh1008)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0-YuvrajSingh)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/0-YuvrajSingh/)
+<a href="https://linkedin.com/in/yuvraj-singh1008"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/0-YuvrajSingh?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
+<a href="https://leetcode.com/u/0-YuvrajSingh/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://agile-track-ivory.vercel.app"><img src="https://img.shields.io/badge/AgileTrack_Live-15803D?style=flat-square&logo=vercel&logoColor=white" alt="AgileTrack Live Demo" /></a>
+<a href="https://med-vault-topaz.vercel.app"><img src="https://img.shields.io/badge/MedVault_Live-15803D?style=flat-square&logo=vercel&logoColor=white" alt="MedVault Live Demo" /></a>
 
 </div>
 
-## About
+---
 
-Computer Science undergraduate at AKGEC, focused on building secure backend systems with Java and Spring Boot. I work with REST APIs, JWT authentication, role-based access control, relational data modelling, and Docker-based delivery.
+### About
 
-## Projects
+I'm a Computer Science undergraduate at **AKGEC** who designs and builds **secure, dependable backend systems** — the kind of software that keeps data consistent, permissions airtight, and releases predictable.
 
-### [AgileTrack](https://github.com/0-YuvrajSingh/sprint-management) | Project and task management platform
+Whether you're a recruiter scanning for shipped impact or an engineer reading system design details, here's the short version: I specialize in **Java, Spring Boot, PostgreSQL, and React**, care deeply about **authorization boundaries and transactional integrity**, and enjoy shipping full-stack apps end-to-end with Docker and versioned database migrations.
 
-`Spring Boot` `Spring Security` `JWT` `PostgreSQL` `React` `Docker` `Flyway`
+---
 
-- Built a JWT-secured REST API with **OWNER**, **MEMBER**, and **VIEWER** roles enforced at the service layer.
-- Designed a five-table PostgreSQL schema with versioned Flyway migrations and a workspace-to-project-to-task hierarchy.
-- Created a React frontend with protected routes, in-memory auth state, and an Axios Bearer-token interceptor.
-- Containerised the full stack with Docker Compose and multi-stage Dockerfiles.
-- Added Bean Validation, global exception handling, and JUnit 5/Mockito tests for service logic and RBAC flows.
+### Featured Projects
 
-### [MedVault](https://github.com/0-YuvrajSingh/MedVault) | Medical records platform
-
-`Spring Boot` `Spring Security` `JWT` `PostgreSQL` `React` `Docker` `Flyway`
-
-- Implemented **PATIENT**, **DOCTOR**, and **ADMIN** authentication with role-based account activation and doctor-patient assignment.
-- Enforced domain-scoped access control: patients can access their own records, while doctors can access only assigned patients.
-- Added an append-only audit log for medical-record changes and transactional boundaries for atomic record writes.
-- Built a Flyway-managed PostgreSQL schema and Docker Compose deployment with role-specific frontend routes.
-
-## Experience
-
-**Backend Developer Trainee** | Infosys Springboard | Oct 2025 - Dec 2025
-
-- Implemented JWT-secured Spring Boot REST APIs with role-based authorization.
-- Used `@ControllerAdvice` and Bean Validation for consistent, structured API error responses.
-- Delivered backend features through agile sprints, code reviews, and collaborative module design.
-
-**Virtual Web Development Intern** | IBM SkillsBuild (WBCEP Program) | Jul 2025 - Aug 2025
-
-- Built a MERN food-ordering platform with JWT authentication and REST APIs for authentication, carts, and orders.
-- Applied MongoDB schema validation, tested API contracts with Postman, and followed a Git feature-branch workflow.
-
-## Technical skills
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
+  <img alt="Featured GitHub repositories automatically synced from pinned and active projects" src="./assets/projects-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,react,js,docker,git,maven,postman&theme=dark" height="46" alt="Technology icons: Java, Spring, Hibernate, PostgreSQL, MySQL, MongoDB, React, JavaScript, Docker, Git, Maven, and Postman" />
-
+<!-- AUTO:PROJECTS:START -->
+`Java` [AgileTrack](https://github.com/0-YuvrajSingh/AgileTrack) · [Live Demo ↗](https://agile-track-ivory.vercel.app) &nbsp;|&nbsp; `Java` [MedVault](https://github.com/0-YuvrajSingh/MedVault) · [Live Demo ↗](https://med-vault-topaz.vercel.app)
+<!-- AUTO:PROJECTS:END -->
 </div>
 
-- **Backend:** Spring Boot, Spring Security, Spring Data JPA/Hibernate, REST APIs, JWT, Node.js
-- **Frontend:** React, Axios, protected routes
-- **Data:** PostgreSQL, MySQL, MongoDB, Flyway
-- **Testing:** JUnit 5, Mockito
-- **Fundamentals:** Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks
+<details>
+<summary><b>Architecture deep dive — AgileTrack &amp; MedVault</b></summary>
+<br />
 
-## Highlights
+#### [AgileTrack](https://github.com/0-YuvrajSingh/AgileTrack) · [Live Demo ↗](https://agile-track-ivory.vercel.app)
+*Multi-tenant project, dependency, and release management platform for software teams.*
+- **Workspace-Scoped Authorization:** Enforces membership and role checks (`OWNER`, `MEMBER`, `VIEWER`) inside the service layer to block cross-workspace access and read-only mutations.
+- **Cycle-Free Task Graphs:** Runs bounded BFS traversal (`DependencyCycleDetector.java`) to reject circular task dependencies before persistence.
+- **Dynamic Release Readiness:** Evaluates release readiness on the fly (`ReadinessService`) and strictly rejects transitioning to `RELEASED` unless the verdict is `READY`.
+- **Concurrency Safety:** Uses JPA `@Version` optimistic locking and translates stale writes into clean `HTTP 409 Conflict` responses via `GlobalExceptionHandler`, backed by Flyway migrations.
 
-- Solved **655+** programming problems across platforms.
-- LeetCode: **1666 rating**, **356+ problems**, and **16 contests**.
-- CodeChef: **1399 rating**, **297+ problems**, **40 contests**, with a **1478** maximum rating.
-- Qualified **GATE 2026 (CS/IT)**.
+#### [MedVault](https://github.com/0-YuvrajSingh/MedVault) · [Live Demo ↗](https://med-vault-topaz.vercel.app)
+*Secure role-based clinical record platform for patients, doctors, and administrators.*
+- **Real-Time JWT Revocation:** Validates JWT signatures and queries active user status in PostgreSQL on every request so deactivated accounts lose access immediately.
+- **Clinical Access Isolation (IDOR Protection):** Verifies patient ownership or active doctor-patient assignment before releasing clinical data; administrators are barred from clinical endpoints via `@PreAuthorize`.
+- **Atomic Audit Trails:** Persists medical records, audit snapshots, notifications, and timeline events inside a single `@Transactional` boundary.
+- **Modern Stack:** Java 21, Spring Boot 3.2.5, Spring Security 6, PostgreSQL 15, Flyway 10, React 18, TypeScript, Tailwind CSS, TanStack Query, and Docker Compose.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,50:1a3a2a,100:0d1117&height=120&section=footer" width="100%" alt="" />
+</details>
+
+---
+
+### All Public Projects (Auto-Synced)
+
+<!-- AUTO:REPOS:START -->
+| Repository | Focus | Language | Demo | Stars | Updated |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| **[AgileTrack](https://github.com/0-YuvrajSingh/AgileTrack)** | Multi-tenant delivery & release management | Java | [Live](https://agile-track-ivory.vercel.app) | ★ 1 | Oct 2026 |
+| **[MedVault](https://github.com/0-YuvrajSingh/MedVault)** | Role-based clinical records platform | Java | [Live](https://med-vault-topaz.vercel.app) | ★ 1 | Oct 2026 |
+<!-- AUTO:REPOS:END -->
+
+---
+
+### Engineering Pulse
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+  <img alt="52-week GitHub contribution heatmap, streaks, commit breakdown, and top languages" src="./assets/activity-dark.svg" width="100%" />
+</picture>
+
+---
+
+### Experience
+
+| Role | Organization | Period | Highlights |
+| :--- | :--- | :--- | :--- |
+| **Backend Developer Trainee** | Infosys Springboard | Oct 2025 – Dec 2025 | Built JWT-secured Spring Boot REST APIs with RBAC, standardized error handling via `@ControllerAdvice` & Bean Validation, and shipped features in agile sprints with code reviews. |
+| **Virtual Web Development Intern** | IBM SkillsBuild (WBCEP) | Jul 2025 – Aug 2025 | Delivered a MERN food-ordering platform with JWT auth, MongoDB schema validation, cart/order APIs tested in Postman, and Git feature-branch workflows. |
+
+---
+
+### Problem Solving & Credentials
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/highlights-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/highlights-light.svg" />
+  <img alt="Competitive programming ratings and GATE 2026 qualification scorecard" src="./assets/highlights-dark.svg" width="100%" />
+</picture>
+
+---
+
+### Technical Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=dark" height="44" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, MongoDB, TypeScript, React, JavaScript, Tailwind CSS, Docker, Git, Maven, Postman" />
+  </picture>
+</div>
+
+<br />
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend & Security** | Java 21, Spring Boot 3, Spring Security 6, Spring Data JPA / Hibernate, JWT, REST APIs, Node.js |
+| **Frontend** | React 18, TypeScript, Vite, Tailwind CSS, TanStack React Query, Axios |
+| **Data & Delivery** | PostgreSQL, MySQL, MongoDB, Flyway, Docker, Docker Compose, Maven, Git, Postman |
+| **Testing & Core CS** | JUnit 5, Mockito, MockMvc · DSA, OOP, DBMS, Operating Systems, Computer Networks |
+
+---
+
+<div align="center">
+<!-- AUTO:UPDATED:START -->
+<sub>Auto-generated directly from GitHub GraphQL · Last synced **24 Dec 2026 UTC** · No external stats proxy required</sub>
+<!-- AUTO:UPDATED:END -->
+</div>
