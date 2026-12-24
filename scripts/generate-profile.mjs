@@ -1066,13 +1066,20 @@ function buildAutoRepoTable(model) {
 }
 
 function buildAutoProjectLinks(model) {
+  const palette = ['B91C1C', '0284C7', '4F46E5', 'D97706', '059669', 'DC2626'];
   return model.featuredRepos
-    .map((repo) => {
-      const parts = [`[${repo.name}](${repo.url})`];
-      if (repo.homepageUrl) parts.push(`[Live Demo ↗](${repo.homepageUrl})`);
-      return `\`${repo.primaryLanguage?.name || 'Repo'}\` ${parts.join(' · ')}`;
+    .map((repo, idx) => {
+      const color = palette[idx % palette.length];
+      const name = encodeURIComponent(repo.name.replace(/-/g, '--'));
+      const lang = encodeURIComponent(repo.primaryLanguage?.name || 'Repo');
+      const repoBadge = `<a href="${repo.url}"><img src="https://img.shields.io/badge/${name}-${lang}-0F172A?style=flat-square&amp;labelColor=${color}&amp;logo=github&amp;logoColor=white" height="24" alt="${repo.name} GitHub repository" /></a>`;
+      if (repo.homepageUrl) {
+        const liveBadge = `<a href="${repo.homepageUrl}"><img src="https://img.shields.io/badge/LIVE_DEMO-↗-${color}?style=flat-square&amp;labelColor=0F172A" height="24" alt="${repo.name} live demo" /></a>`;
+        return `${repoBadge}&nbsp;${liveBadge}`;
+      }
+      return repoBadge;
     })
-    .join(' &nbsp;|&nbsp; ');
+    .join('&nbsp;&nbsp;&nbsp;');
 }
 
 function replaceBlock(content, markerName, replacement) {
@@ -1168,8 +1175,10 @@ async function main() {
 
   fs.mkdirSync(ASSETS_DIR, { recursive: true });
   const activeTheme = (config.theme || 'bento').toLowerCase();
+  let generatedCount = 10;
   if (activeTheme === 'spiderverse') {
     const svFiles = renderSpiderVerseTheme(model);
+    generatedCount = Object.keys(svFiles).length;
     for (const [name, svg] of Object.entries(svFiles)) {
       fs.writeFileSync(path.join(ASSETS_DIR, name), svg, 'utf8');
     }
@@ -1207,7 +1216,7 @@ async function main() {
   }
 
   console.log(
-    `Generated 10 SVGs [theme=${activeTheme}] (${model.featuredRepos.length} featured repos, ${model.publicRepoCount} public repos, ${model.totalContributions} contributions).`
+    `Generated ${generatedCount} SVGs [theme=${activeTheme}] (${model.featuredRepos.length} featured repos, ${model.publicRepoCount} public repos, ${model.totalContributions} contributions).`
   );
 }
 

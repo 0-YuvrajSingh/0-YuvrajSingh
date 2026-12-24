@@ -328,6 +328,43 @@ function svCss() {
     }`;
 }
 
+// Custom non-generic Spider-Tech chamfered/hexagonal tag holder (replaces generic rounded pills!)
+// Sharp angled facets + silk anchor vertex ticks — inspired by Iron Spider / 2099 HUD plates.
+function spiderTag(x, y, w, h, label, accent, textColor, t, opts = {}) {
+  const cut = Math.min(h * 0.44, 9);
+  const pts = [
+    `${(x + cut).toFixed(1)},${y.toFixed(1)}`,
+    `${(x + w - cut).toFixed(1)},${y.toFixed(1)}`,
+    `${(x + w).toFixed(1)},${(y + h / 2).toFixed(1)}`,
+    `${(x + w - cut).toFixed(1)},${(y + h).toFixed(1)}`,
+    `${(x + cut).toFixed(1)},${(y + h).toFixed(1)}`,
+    `${x.toFixed(1)},${(y + h / 2).toFixed(1)}`,
+  ].join(' ');
+  const fillColor = opts.fill || accent;
+  const fillOp = opts.fillOp ?? t.badgeBgOp;
+  const strokeOp = opts.strokeOp ?? t.badgeStrokeOp;
+  const fontSize = opts.fontSize ?? 9.2;
+  const fontWeight = opts.fontWeight ?? 700;
+  const textX = opts.textX ?? x + w / 2;
+  const textAnchor = opts.textAnchor ?? 'middle';
+  const pulseDot = opts.dot
+    ? `<circle cx="${(x + cut + 5).toFixed(1)}" cy="${(y + h / 2).toFixed(1)}" r="3.1" fill="${accent}" ${opts.sense ? 'class="sense-ring"' : ''} />
+       <circle cx="${(x + cut + 5).toFixed(1)}" cy="${(y + h / 2).toFixed(1)}" r="2.6" fill="${opts.dotColor || accent}" ${opts.sense ? 'class="pulse"' : ''} />`
+    : '';
+  const leadIcon = opts.icon ? icon(opts.icon, x + cut + 2, y + (h - 11.5) / 2, 11.5, opts.iconColor || accent, 2) : '';
+  const ticks = `
+    <line x1="${(x - 3).toFixed(1)}" y1="${(y + h / 2).toFixed(1)}" x2="${x.toFixed(1)}" y2="${(y + h / 2).toFixed(1)}" stroke="${accent}" stroke-width="1.1" stroke-opacity="0.7" />
+    <line x1="${(x + w).toFixed(1)}" y1="${(y + h / 2).toFixed(1)}" x2="${(x + w + 3).toFixed(1)}" y2="${(y + h / 2).toFixed(1)}" stroke="${accent}" stroke-width="1.1" stroke-opacity="0.7" />
+    <circle cx="${x.toFixed(1)}" cy="${(y + h / 2).toFixed(1)}" r="1.4" fill="${accent}" opacity="0.9" />
+    <circle cx="${(x + w).toFixed(1)}" cy="${(y + h / 2).toFixed(1)}" r="1.4" fill="${accent}" opacity="0.9" />`;
+  return `<g>
+    ${ticks}
+    <polygon points="${pts}" fill="${fillColor}" fill-opacity="${fillOp}" stroke="${accent}" stroke-opacity="${strokeOp}" stroke-width="1" />
+    ${pulseDot}${leadIcon}
+    <text x="${textX.toFixed(1)}" y="${(y + h / 2 + fontSize * 0.35).toFixed(1)}" text-anchor="${textAnchor}" font-family="${FONT_MONO}" font-size="${fontSize}" font-weight="${fontWeight}" letter-spacing="0.06em" fill="${textColor}">${esc(label)}</text>
+  </g>`;
+}
+
 function cardFrame(x, y, w, h, rx, tn, t, inner = '') {
   return `
   <clipPath id="sc-${x}-${y}-${w}-${h}-${tn}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" /></clipPath>
@@ -448,28 +485,17 @@ function renderHero(tn, t, model) {
      <rect x="${hero.x}" y="${hero.y}" width="${hero.w}" height="3.5" fill="url(#classicGrad-${tn})" />`
   )}
   <text x="${hero.x + 28}" y="${hero.y + 34}" font-family="${FONT_MONO}" font-size="9.8" font-weight="700" letter-spacing="0.11em" fill="${t.redBright}">PROFILE  <tspan fill="${t.blueBright}">·</tspan>  @0-YUVRAJSINGH</text>
-  <g transform="translate(${hero.x + hero.w - 166}, ${hero.y + 18})">
-    <rect width="142" height="23" rx="11.5" fill="${t.red}" fill-opacity="${t.badgeBgOp}" stroke="${t.redBright}" stroke-opacity="${t.badgeStrokeOp}" />
-    <circle cx="15" cy="11.5" r="3.5" fill="${t.redBright}" class="sense-ring" />
-    <circle cx="15" cy="11.5" r="3.5" fill="${t.goldBright}" class="pulse" />
-    <text x="26" y="15" font-family="${FONT_MONO}" font-size="9.2" font-weight="700" letter-spacing="0.06em" fill="${t.pillRed}">${esc(model.config.statusLabel)}</text>
-  </g>
+  ${spiderTag(hero.x + hero.w - 170, hero.y + 18, 146, 23, model.config.statusLabel, t.redBright, t.pillRed, t, { dot: true, sense: true, dotColor: t.goldBright, textX: hero.x + hero.w - 142, textAnchor: 'start', fontSize: 9.0 })}
 
   <text x="${hero.x + 26}" y="${hero.y + 88}" font-family="${FONT_SANS}" font-size="47" font-weight="800" letter-spacing="-0.03em" fill="url(#svName-${tn})">${esc(model.config.displayName)}</text>
   <text x="${hero.x + 28}" y="${hero.y + 114}" font-family="${FONT_SANS}" font-size="15.2" font-weight="600" fill="${t.sub}">${esc(model.config.role)}  <tspan fill="${t.redBright}">·</tspan>  ${esc(model.config.stackLine)}</text>
   <line x1="${hero.x + 28}" y1="${hero.y + 127}" x2="${hero.x + 31}" y2="${hero.y + 143}" stroke="${t.redBright}" stroke-width="2.5" stroke-linecap="round" />
   <text x="${hero.x + 39}" y="${hero.y + 139.5}" font-family="${FONT_SANS}" font-size="12" font-style="italic" fill="${t.sub}">“With great power comes great responsibility.”</text>
 
-  <rect x="${hero.x + 28}" y="${hero.y + 157}" width="108" height="22" rx="11" fill="${t.inset}" stroke="${t.border}" />
-  ${icon('pin', hero.x + 36, hero.y + 162, 12, t.redBright, 2)}
-  <text x="${hero.x + 51}" y="${hero.y + 171.5}" font-family="${FONT_MONO}" font-size="9.2" fill="${t.sub}">${esc(model.config.location)}</text>
-  <rect x="${hero.x + 143}" y="${hero.y + 157}" width="94" height="22" rx="11" fill="${t.inset}" stroke="${t.border}" />
-  ${icon('grad', hero.x + 151, hero.y + 162, 12, t.goldBright, 2)}
-  <text x="${hero.x + 166}" y="${hero.y + 171.5}" font-family="${FONT_MONO}" font-size="9.2" fill="${t.sub}">AKGEC · CS</text>
-  <rect x="${hero.x + 244}" y="${hero.y + 157}" width="140" height="22" rx="11" fill="${t.blue}" fill-opacity="${t.badgeBgOp}" stroke="${t.blueBright}" stroke-opacity="${t.badgeStrokeOp}" />
-  ${icon('award', hero.x + 252, hero.y + 162, 12, t.blueBright, 2)}
-  <text x="${hero.x + 267}" y="${hero.y + 171.5}" font-family="${FONT_MONO}" font-size="9.2" font-weight="600" fill="${t.pillBlue}">GATE 2026 Qualified</text>
-  <text x="${hero.x + hero.w - 20}" y="${hero.y + 171.5}" text-anchor="end" font-family="${FONT_MONO}" font-size="7.6" letter-spacing="0.04em" fill="${t.subtle}">SPIDER-VERSE THEME</text>
+  ${spiderTag(hero.x + 28, hero.y + 157, 118, 22, model.config.location, t.redBright, t.sub, t, { fill: t.inset, fillOp: '1', strokeOp: '0.45', icon: 'pin', textX: hero.x + 54, textAnchor: 'start', fontSize: 8.8, fontWeight: 600 })}
+  ${spiderTag(hero.x + 156, hero.y + 157, 102, 22, 'AKGEC · CS', t.goldBright, t.sub, t, { fill: t.inset, fillOp: '1', strokeOp: '0.45', icon: 'grad', textX: hero.x + 182, textAnchor: 'start', fontSize: 8.8, fontWeight: 600 })}
+  ${spiderTag(hero.x + 268, hero.y + 157, 152, 22, 'GATE 2026 Qualified', t.blueBright, t.pillBlue, t, { fill: t.blue, icon: 'award', textX: hero.x + 294, textAnchor: 'start', fontSize: 8.8, fontWeight: 700 })}
+  <text x="${hero.x + hero.w - 20}" y="${hero.y + 171.5}" text-anchor="end" font-family="${FONT_MONO}" font-size="7.5" letter-spacing="0.04em" fill="${t.subtle}">SPIDER-VERSE</text>
 
   <!-- CARD B: ACTIVITY CORE (3 counter-rotating concentric rings!) -->
   ${cardFrame(
@@ -545,8 +571,7 @@ function renderHero(tn, t, model) {
   )}
   ${icon('web', amazing.x + 18, amazing.y + 18, 15, t.redBright, 2)}
   <text x="${amazing.x + 39}" y="${amazing.y + 30}" font-family="${FONT_SANS}" font-size="12.8" font-weight="700" fill="${t.text}">Commit Velocity</text>
-  <rect x="${amazing.x + amazing.w - 102}" y="${amazing.y + 16}" width="82" height="20" rx="10" fill="${t.red}" fill-opacity="${t.badgeBgOp}" stroke="${t.redBright}" stroke-opacity="${t.badgeStrokeOp}" />
-  <text x="${amazing.x + amazing.w - 61}" y="${amazing.y + 29.5}" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.2" font-weight="700" fill="${t.pillRed}">Peak ${peak}/wk</text>
+  ${spiderTag(amazing.x + amazing.w - 110, amazing.y + 16, 90, 21, `Peak ${peak}/wk`, t.redBright, t.pillRed, t, { fill: t.red, fontSize: 8.9 })}
 
   <line x1="${amazing.x + 18}" y1="${amazing.y + 74}" x2="${amazing.x + amazing.w - 18}" y2="${amazing.y + 74}" stroke="${t.border}" stroke-dasharray="3 4" />
   <line x1="${amazing.x + 18}" y1="${amazing.y + 115}" x2="${amazing.x + amazing.w - 18}" y2="${amazing.y + 115}" stroke="${t.border}" stroke-dasharray="3 4" />
@@ -868,10 +893,9 @@ function renderArch(tn, t, model) {
     let cx = x;
     return items
       .map((lbl) => {
-        const pw = lbl.length * 6.6 + 20;
-        const s = `<rect x="${cx}" y="${y}" width="${pw.toFixed(1)}" height="23" rx="11.5" fill="${accent}" fill-opacity="${t.badgeBgOp}" stroke="${accent}" stroke-opacity="${t.badgeStrokeOp}" />
-        <text x="${(cx + pw / 2).toFixed(1)}" y="${y + 15}" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.6" font-weight="600" fill="${color}">${esc(lbl)}</text>`;
-        cx += pw + 8;
+        const pw = lbl.length * 6.8 + 26;
+        const s = spiderTag(cx, y, pw, 23, lbl, accent, color, t, { fontSize: 9.0, fontWeight: 600 });
+        cx += pw + 10;
         return s;
       })
       .join('');
@@ -901,9 +925,7 @@ function renderArch(tn, t, model) {
   `)}
   <text x="${cX + 24}" y="${agY + 34}" font-family="${FONT_SANS}" font-size="22" font-weight="800" fill="${t.text}">AgileTrack</text>
   <text x="${cX + 148}" y="${agY + 32}" font-family="${FONT_SANS}" font-size="13" fill="${t.muted}">Multi-tenant workspace, dependency &amp; release-readiness platform</text>
-  <rect x="${cX + cW - 122}" y="${agY + 16}" width="98" height="24" rx="12" fill="${t.gold}" fill-opacity="${t.badgeBgOp}" stroke="${t.goldBright}" stroke-opacity="${t.badgeStrokeOp}" />
-  <circle cx="${cX + cW - 108}" cy="${agY + 28}" r="3.2" fill="${t.goldBright}" />
-  <text x="${cX + cW - 97}" y="${agY + 31.5}" font-family="${FONT_MONO}" font-size="9.5" font-weight="700" fill="${t.pillGold}">LIVE DEMO</text>
+  ${spiderTag(cX + cW - 128, agY + 16, 104, 24, 'LIVE DEMO', t.goldBright, t.pillGold, t, { fill: t.gold, dot: true, textX: cX + cW - 102, textAnchor: 'start', fontSize: 9.1 })}
 
   <rect x="${stageX}" y="${agY + 52}" width="${stageW}" height="122" rx="12" fill="${t.inset}" stroke="${t.border}" />
   ${fastPacket(`M ${stageX + 188} ${agY + 113} L ${stageX + 226} ${agY + 113}`, t.redBright, 1.3, 0)}
@@ -931,9 +953,7 @@ function renderArch(tn, t, model) {
   `)}
   <text x="${cX + 24}" y="${mvY + 34}" font-family="${FONT_SANS}" font-size="22" font-weight="800" fill="${t.text}">MedVault</text>
   <text x="${cX + 138}" y="${mvY + 32}" font-family="${FONT_SANS}" font-size="13" fill="${t.muted}">Role-based clinical records, real-time JWT revocation &amp; audit trail</text>
-  <rect x="${cX + cW - 122}" y="${mvY + 16}" width="98" height="24" rx="12" fill="${t.cyan}" fill-opacity="${t.badgeBgOp}" stroke="${t.cyanBright}" stroke-opacity="${t.badgeStrokeOp}" />
-  <circle cx="${cX + cW - 108}" cy="${mvY + 28}" r="3.2" fill="${t.cyanBright}" />
-  <text x="${cX + cW - 97}" y="${mvY + 31.5}" font-family="${FONT_MONO}" font-size="9.5" font-weight="700" fill="${t.pillCyan}">LIVE DEMO</text>
+  ${spiderTag(cX + cW - 128, mvY + 16, 104, 24, 'LIVE DEMO', t.cyanBright, t.pillCyan, t, { fill: t.cyan, dot: true, textX: cX + cW - 102, textAnchor: 'start', fontSize: 9.1 })}
 
   <rect x="${stageX}" y="${mvY + 52}" width="${stageW}" height="122" rx="12" fill="${t.inset}" stroke="${t.border}" />
   ${fastPacket(`M ${stageX + 188} ${mvY + 113} L ${stageX + 226} ${mvY + 113}`, t.pearlPure, 1.3, 0.2)}
@@ -944,7 +964,7 @@ function renderArch(tn, t, model) {
   ${wideNode(stageX + 450, mvY + nY1 - 24, 186, nH, 'IDOR & Tx Layer', 'Ownership · Atomic audit', 'shield', t.blueBright, t)}
   ${wideNode(stageX + 672, mvY + nY1 - 24, 160, nH, 'PostgreSQL 15', 'Flyway 10 · Audit log', 'db', t.pearlPure, t)}
 
-  ${pills(cX + 24, mvY + 193, ['Java 21', 'Spring Security 6', 'Per-Request Revoke', 'IDOR Protection', 'Docker Compose'], t.cyan, t.pillCyan)}
+  ${pills(cX + 24, mvY + 193, ['Java 21', 'Spring Sec 6', 'JWT Revoke', 'IDOR Guard', 'Docker Compose'], t.cyan, t.pillCyan)}
   <circle cx="${cX + cW - 224}" cy="${mvY + 205}" r="4.5" fill="#b07219" />
   <text x="${cX + cW - 213}" y="${mvY + 209}" font-family="${FONT_MONO}" font-size="10.8" fill="${t.text}">Java</text>
   ${icon('star', cX + cW - 170, mvY + 198, 13, t.muted, 2)}
@@ -980,8 +1000,7 @@ function renderProjects(tn, t, model) {
       ${icon('web', padX + 24, 39, 24, t.cyanBright, 1.8)}
       <text x="${padX + 60}" y="47" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${t.text}">More Projects — Auto-Sync Armed</text>
       <text x="${padX + 60}" y="66" font-family="${FONT_SANS}" font-size="11.8" fill="${t.muted}">AgileTrack &amp; MedVault are showcased above. Any new public or pinned repo you push appears here automatically.</text>
-      <rect x="${W - padX - 134}" y="40" width="110" height="24" rx="12" fill="${t.cyan}" fill-opacity="${t.badgeBgOp}" stroke="${t.cyanBright}" stroke-opacity="${t.badgeStrokeOp}" />
-      <text x="${W - padX - 79}" y="55.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.2" font-weight="700" fill="${t.pillCyan}">NEXT SLOT OPEN</text>
+      ${spiderTag(W - padX - 156, 39, 132, 26, 'AUTO-SYNC ON', t.cyanBright, t.pillCyan, t, { fill: t.cyan, dot: true, textX: W - padX - 130, textAnchor: 'start', fontSize: 9.0 })}
     </svg>`;
   }
 
@@ -1022,8 +1041,7 @@ function renderProjects(tn, t, model) {
         <rect x="${x}" y="${y}" width="${cardW}" height="2.5" fill="${s.a}" opacity="0.92" />
       `)}
       <text x="${x + 22}" y="${y + 34}" font-family="${FONT_SANS}" font-size="17" font-weight="800" fill="${t.text}">${esc(repo.name)}</text>
-      <rect x="${bx}" y="${y + 18}" width="${badgeW.toFixed(1)}" height="21" rx="10.5" fill="${s.soft}" fill-opacity="${t.badgeBgOp}" stroke="${s.a}" stroke-opacity="${t.badgeStrokeOp}" />
-      <text x="${(bx + badgeW / 2).toFixed(1)}" y="${y + 31.8}" text-anchor="middle" font-family="${FONT_MONO}" font-size="9" font-weight="700" letter-spacing="0.06em" fill="${s.txt}">${badge}</text>
+      ${spiderTag(bx - 6, y + 18, badgeW + 6, 21, badge, s.a, s.txt, t, { fill: s.soft, fontSize: 8.8 })}
       ${linesSvg}
       <line x1="${x + 22}" y1="${y + cardH - 35}" x2="${x + cardW - 22}" y2="${y + cardH - 35}" stroke="${t.border}" opacity="0.75" />
       <circle cx="${x + 27}" cy="${y + cardH - 19}" r="4.2" fill="${esc(langColor)}" />
@@ -1117,8 +1135,7 @@ function renderExperience(tn, t, model) {
       <text x="${webX + 38}" y="${ey - 3}" font-family="${FONT_SANS}" font-size="14.5" font-weight="800" fill="${t.text}">${esc(ev.title)}</text>
       <text x="${webX + 38}" y="${ey + 13}" font-family="${FONT_SANS}" font-size="11.5" font-weight="600" fill="${ev.color}">${esc(ev.role)}</text>
       <text x="${webX + 38}" y="${ey + 29}" font-family="${FONT_SANS}" font-size="11" fill="${t.muted}">${esc(ev.detail)}</text>
-      <rect x="${bx}" y="${ey - 16}" width="${badgeW}" height="20" rx="10" fill="${ev.color}" fill-opacity="${t.badgeBgOp}" stroke="${ev.color}" stroke-opacity="${t.badgeStrokeOp}" />
-      <text x="${bx + badgeW / 2}" y="${ey - 3}" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.6" font-weight="700" letter-spacing="0.06em" fill="${ev.color}">${ev.kind}</text>
+      ${spiderTag(bx - 6, ey - 16, badgeW + 6, 20, ev.kind, ev.color, ev.color, t, { fontSize: 8.2 })}
       <text x="${padX + cW - 24}" y="${ey + 20}" text-anchor="end" font-family="${FONT_MONO}" font-size="9.6" fill="${t.subtle}">${esc(ev.date)}</text>`;
     })
     .join('\n');
@@ -1178,6 +1195,97 @@ function renderExperience(tn, t, model) {
 </svg>`;
 }
 
+// ---------------------------------------------------------------------------
+// 6. ENGINEERING DEEP-DIVE BLUEPRINT SVG (920 x 478)
+//    Replaces plain Markdown bullet lists with sleek 4-quadrant visual blueprints!
+// ---------------------------------------------------------------------------
+function renderDeepDive(tn, t) {
+  const W = 920;
+  const padX = 16;
+  const cW = W - padX * 2; // 888
+  const cH = 204;
+  const agY = 44;
+  const mvY = agY + cH + 18;
+  const H = mvY + cH + 16; // 486
+
+  const renderCard = (y, name, subtitle, accent, soft, pillTxt, mesh, topGrad, items, stackLabel, webRight) => {
+    const qGap = 12;
+    const qW = (cW - 40 - qGap) / 2; // 418
+    const qH = 56;
+    const quads = items
+      .map((it, idx) => {
+        const col = idx % 2;
+        const row = Math.floor(idx / 2);
+        const qx = padX + 20 + col * (qW + qGap);
+        const qy = y + 54 + row * (qH + 10);
+        return `<rect x="${qx.toFixed(1)}" y="${qy}" width="${qW.toFixed(1)}" height="${qH}" rx="10" fill="${t.inset}" stroke="${accent}" stroke-opacity="0.28" />
+        <line x1="${qx.toFixed(1)}" y1="${qy + 12}" x2="${qx.toFixed(1)}" y2="${qy + qH - 12}" stroke="${accent}" stroke-width="2.5" stroke-linecap="round" />
+        ${icon(it.icon, qx + 14, qy + 18, 17, accent, 1.9)}
+        <text x="${qx + 40}" y="${qy + 24}" font-family="${FONT_SANS}" font-size="12.4" font-weight="700" fill="${t.text}">${esc(it.title)}</text>
+        <text x="${qx + 40}" y="${qy + 42}" font-family="${FONT_MONO}" font-size="9.4" fill="${t.muted}">${esc(it.desc)}</text>`;
+      })
+      .join('\n');
+
+    return `${cardFrame(padX, y, cW, cH, 16, tn, t, `
+      <rect x="${padX}" y="${y}" width="${cW}" height="${cH}" fill="url(#${mesh}-${tn})" opacity="0.45" />
+      ${webRight ? radialWeb(padX + cW, y, 128, accent, tn === 'dark' ? '0.15' : '0.13', 'tr') : `<rect x="${padX}" y="${y}" width="${cW}" height="${cH}" fill="url(#ffHex-${tn})" opacity="0.7" />`}
+      <rect x="${padX}" y="${y}" width="${cW}" height="3" fill="url(#${topGrad}-${tn})" />
+    `)}
+    <text x="${padX + 24}" y="${y + 33}" font-family="${FONT_SANS}" font-size="18.5" font-weight="800" fill="${t.text}">${esc(name)}</text>
+    <text x="${padX + 136}" y="${y + 32}" font-family="${FONT_SANS}" font-size="12.2" fill="${t.muted}">${esc(subtitle)}</text>
+    ${spiderTag(padX + cW - 140, y + 16, 116, 22, 'BLUEPRINT', accent, pillTxt, t, { fill: soft, fontSize: 8.8 })}
+    ${quads}
+    <text x="${padX + 24}" y="${y + cH - 12}" font-family="${FONT_MONO}" font-size="9.2" fill="${t.subtle}">${esc(stackLabel)}</text>`;
+  };
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="dd-t dd-d">
+  <title id="dd-t">Engineering Blueprints — AgileTrack and MedVault</title>
+  <desc id="dd-d">Visual technical deep-dive cards summarizing key backend design choices in AgileTrack and MedVault.</desc>
+  <defs>${svDefs(tn, t)}</defs>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
+  <text x="20" y="28" font-family="${FONT_MONO}" font-size="10.4" font-weight="700" letter-spacing="0.11em" fill="${t.cyanBright}">ENGINEERING BLUEPRINTS</text>
+  <text x="${W - 20}" y="28" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${t.subtle}">DESIGN DECISIONS  ·  SECURITY &amp; DATA INTEGRITY</text>
+
+  ${renderCard(
+    agY,
+    'AgileTrack',
+    'Multi-tenant project, dependency & release management',
+    t.goldBright,
+    t.gold,
+    t.pillGold,
+    'meshGold',
+    'ironGrad',
+    [
+      { icon: 'shield', title: 'Workspace-Scoped RBAC', desc: 'WorkspaceService blocks cross-tenant reads & VIEWER edits' },
+      { icon: 'layers', title: 'Cycle-Free Task Graphs', desc: 'Bounded BFS in DependencyCycleDetector rejects circular edges' },
+      { icon: 'check', title: 'Dynamic Release Readiness', desc: 'ReadinessService blocks RELEASED unless verdict is READY' },
+      { icon: 'db', title: 'Optimistic Concurrency', desc: 'JPA @Version maps stale writes to HTTP 409 + Flyway migrations' },
+    ],
+    'STACK  ·  Spring Boot · Spring Security · PostgreSQL · Flyway · React + TS · Docker Compose',
+    true
+  )}
+
+  ${renderCard(
+    mvY,
+    'MedVault',
+    'Secure role-based clinical record platform',
+    t.cyanBright,
+    t.cyan,
+    t.pillCyan,
+    'meshCyan',
+    'ffGrad',
+    [
+      { icon: 'sense', title: 'Real-Time JWT Revocation', desc: 'Checks DB isActive() per request — deactivated users revoked live' },
+      { icon: 'shield', title: 'IDOR & Role Isolation', desc: 'Ownership + active assignment checks; Admin blocked via @PreAuthorize' },
+      { icon: 'bolt', title: 'Atomic Audit Trails', desc: 'Record, audit snapshot, notify & timeline in one @Transactional' },
+      { icon: 'globe', title: 'Role-Specific Portals', desc: 'Patient, Doctor & Admin flows powered by React 18 + TanStack Query' },
+    ],
+    'STACK  ·  Java 21 · Spring Boot 3.2.5 · Spring Security 6 · PostgreSQL 15 · Flyway 10 · Tailwind',
+    false
+  )}
+</svg>`;
+}
+
 export function renderSpiderVerseTheme(model) {
   const files = {};
   for (const tn of ['dark', 'light']) {
@@ -1185,6 +1293,7 @@ export function renderSpiderVerseTheme(model) {
     files[`bento-hero-${tn}.svg`] = renderHero(tn, t, model);
     files[`snake-${tn}.svg`] = renderSpiderPrey(tn, t, model);
     files[`arch-showcase-${tn}.svg`] = renderArch(tn, t, model);
+    files[`deep-dive-${tn}.svg`] = renderDeepDive(tn, t);
     files[`projects-bento-${tn}.svg`] = renderProjects(tn, t, model);
     files[`experience-bento-${tn}.svg`] = renderExperience(tn, t, model);
   }

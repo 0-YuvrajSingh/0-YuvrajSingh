@@ -86,8 +86,16 @@
       <text x="100" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">AgileTrack</text>
       <text x="100" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D97706">Shipped Full-Stack · Live Demo</text>
       <text x="100" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Multi-tenant delivery &amp; release management</text>
-      <rect x="812" y="76" width="68" height="20" rx="10" fill="#D97706" fill-opacity="0.11" stroke="#D97706" stroke-opacity="0.40" />
-      <text x="846" y="89" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.06em" fill="#D97706">PROJECT</text>
+      <g>
+    
+    <line x1="803.0" y1="86.0" x2="806.0" y2="86.0" stroke="#D97706" stroke-width="1.1" stroke-opacity="0.7" />
+    <line x1="880.0" y1="86.0" x2="883.0" y2="86.0" stroke="#D97706" stroke-width="1.1" stroke-opacity="0.7" />
+    <circle cx="806.0" cy="86.0" r="1.4" fill="#D97706" opacity="0.9" />
+    <circle cx="880.0" cy="86.0" r="1.4" fill="#D97706" opacity="0.9" />
+    <polygon points="814.8,76.0 871.2,76.0 880.0,86.0 871.2,96.0 814.8,96.0 806.0,86.0" fill="#D97706" fill-opacity="0.11" stroke="#D97706" stroke-opacity="0.40" stroke-width="1" />
+    
+    <text x="843.0" y="88.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.06em" fill="#D97706">PROJECT</text>
+  </g>
       <text x="880" y="112" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" fill="#64748B">OCT 2026</text>
 
       <!-- Horizontal silk tether connecting milestone to downward web thread -->
@@ -97,8 +105,16 @@
       <text x="100" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">MedVault</text>
       <text x="100" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0284C7">Shipped Full-Stack · Live Demo</text>
       <text x="100" y="183" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Role-based clinical records platform</text>
-      <rect x="812" y="138" width="68" height="20" rx="10" fill="#0284C7" fill-opacity="0.11" stroke="#0284C7" stroke-opacity="0.40" />
-      <text x="846" y="151" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.06em" fill="#0284C7">PROJECT</text>
+      <g>
+    
+    <line x1="803.0" y1="148.0" x2="806.0" y2="148.0" stroke="#0284C7" stroke-width="1.1" stroke-opacity="0.7" />
+    <line x1="880.0" y1="148.0" x2="883.0" y2="148.0" stroke="#0284C7" stroke-width="1.1" stroke-opacity="0.7" />
+    <circle cx="806.0" cy="148.0" r="1.4" fill="#0284C7" opacity="0.9" />
+    <circle cx="880.0" cy="148.0" r="1.4" fill="#0284C7" opacity="0.9" />
+    <polygon points="814.8,138.0 871.2,138.0 880.0,148.0 871.2,158.0 814.8,158.0 806.0,148.0" fill="#0284C7" fill-opacity="0.11" stroke="#0284C7" stroke-opacity="0.40" stroke-width="1" />
+    
+    <text x="843.0" y="150.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.06em" fill="#0284C7">PROJECT</text>
+  </g>
       <text x="880" y="174" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" fill="#64748B">OCT 2026</text>
 
       <!-- Horizontal silk tether connecting milestone to downward web thread -->
@@ -108,8 +124,16 @@
       <text x="100" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Infosys Springboard</text>
       <text x="100" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#EF4444">Backend Developer Trainee</text>
       <text x="100" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Built JWT-secured Spring Boot REST APIs with RBAC, @ControllerAdvice error handling, and agile sprint delivery.</text>
-      <rect x="796" y="200" width="84" height="20" rx="10" fill="#EF4444" fill-opacity="0.11" stroke="#EF4444" stroke-opacity="0.40" />
-      <text x="838" y="213" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.06em" fill="#EF4444">EXPERIENCE</text>
+      <g>
+    
+    <line x1="787.0" y1="210.0" x2="790.0" y2="210.0" stroke="#EF4444" stroke-width="1.1" stroke-opacity="0.7" />
+    <line x1="880.0" y1="210.0" x2="883.0" y2="210.0" stroke="#EF4444" stroke-width="1.1" stroke-opacity="0.7" />
+    <circle cx="790.0" cy="210.0" r="1.4" fill="#EF4444" opacity="0.9" />
+    <circle cx="880.0" cy="210.0" r="1.4" fill="#EF4444" opacity="0.9" />
+    <polygon points="798.8,200.0 871.2,200.0 880.0,210.0 871.2,220.0 798.8,220.0 790.0,210.0" fill="#EF4444" fill-opacity="0.11" stroke="#EF4444" stroke-opacity="0.40" stroke-width="1" />
+    
+    <text x="835.0" y="212.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.06em" fill="#EF4444">EXPERIENCE</text>
+  </g>
       <text x="880" y="236" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" fill="#64748B">OCT – DEC 2025</text>
 
       <!-- Horizontal silk tether connecting milestone to downward web thread -->
@@ -119,8 +143,16 @@
       <text x="100" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">IBM SkillsBuild (WBCEP)</text>
       <text x="100" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#2563EB">Virtual Web Development Intern</text>
       <text x="100" y="307" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Delivered a MERN food-ordering app with MongoDB schema validation, Postman API contracts, and Git branch flow.</text>
-      <rect x="796" y="262" width="84" height="20" rx="10" fill="#2563EB" fill-opacity="0.11" stroke="#2563EB" stroke-opacity="0.40" />
-      <text x="838" y="275" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.06em" fill="#2563EB">EXPERIENCE</text>
+      <g>
+    
+    <line x1="787.0" y1="272.0" x2="790.0" y2="272.0" stroke="#2563EB" stroke-width="1.1" stroke-opacity="0.7" />
+    <line x1="880.0" y1="272.0" x2="883.0" y2="272.0" stroke="#2563EB" stroke-width="1.1" stroke-opacity="0.7" />
+    <circle cx="790.0" cy="272.0" r="1.4" fill="#2563EB" opacity="0.9" />
+    <circle cx="880.0" cy="272.0" r="1.4" fill="#2563EB" opacity="0.9" />
+    <polygon points="798.8,262.0 871.2,262.0 880.0,272.0 871.2,282.0 798.8,282.0 790.0,272.0" fill="#2563EB" fill-opacity="0.11" stroke="#2563EB" stroke-opacity="0.40" stroke-width="1" />
+    
+    <text x="835.0" y="274.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.06em" fill="#2563EB">EXPERIENCE</text>
+  </g>
       <text x="880" y="298" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" fill="#64748B">JUL – AUG 2025</text>
 
   <!-- CARD 2: SPACIOUS ENGINEERING STRENGTHS -->
