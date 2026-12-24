@@ -1072,9 +1072,9 @@ function buildAutoProjectLinks(model) {
       const color = palette[idx % palette.length];
       const name = encodeURIComponent(repo.name.replace(/-/g, '--'));
       const lang = encodeURIComponent(repo.primaryLanguage?.name || 'Repo');
-      const repoBadge = `<a href="${repo.url}"><img src="https://img.shields.io/badge/${name}-${lang}-0F172A?style=flat-square&amp;labelColor=${color}&amp;logo=github&amp;logoColor=white" height="24" alt="${repo.name} GitHub repository" /></a>`;
+      const repoBadge = `<a href="${repo.url}"><img src="https://img.shields.io/badge/${name}-${lang}-0F172A?style=for-the-badge&amp;labelColor=${color}&amp;logo=github&amp;logoColor=white" height="32" alt="${repo.name} GitHub repository" /></a>`;
       if (repo.homepageUrl) {
-        const liveBadge = `<a href="${repo.homepageUrl}"><img src="https://img.shields.io/badge/LIVE_DEMO-↗-${color}?style=flat-square&amp;labelColor=0F172A" height="24" alt="${repo.name} live demo" /></a>`;
+        const liveBadge = `<a href="${repo.homepageUrl}"><img src="https://img.shields.io/badge/LIVE_DEMO-↗-${color}?style=for-the-badge&amp;labelColor=0F172A" height="32" alt="${repo.name} live demo" /></a>`;
         return `${repoBadge}&nbsp;${liveBadge}`;
       }
       return repoBadge;
@@ -1203,14 +1203,14 @@ async function main() {
     readme = replaceBlock(readme, 'REPOS', buildAutoRepoTable(model));
     const themeLabel =
       activeTheme === 'spiderverse'
-        ? 'Spider-Verse Suit Edition'
+        ? 'Spider-Verse Edition'
         : activeTheme === 'marvel'
           ? 'Stark × Chaos × Web × Storm'
           : 'Linear / Apple Bento';
     readme = replaceBlock(
       readme,
       'UPDATED',
-      `<sub>Auto-synced directly from GitHub GraphQL · Theme: **${themeLabel}** · Last updated **${model.updatedLabel} UTC**</sub>`
+      `<sub>Auto-synced directly from GitHub GraphQL · Theme: <b>${themeLabel}</b> · Last updated <b>${model.updatedLabel} UTC</b></sub>`
     );
     fs.writeFileSync(README_PATH, readme, 'utf8');
   }

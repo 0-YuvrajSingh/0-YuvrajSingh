@@ -1286,7 +1286,126 @@ function renderDeepDive(tn, t) {
 </svg>`;
 }
 
+// ---------------------------------------------------------------------------
+// 7. CLICKABLE SPIDER-TECH ACTION BUTTONS (5 × 176 × 44 — replaces tiny shields.io!)
+// ---------------------------------------------------------------------------
+function renderActionButton(tn, t, cfg) {
+  const W = 176;
+  const H = 44;
+  const cut = 9;
+  const pts = `${cut},1 ${W - cut},1 ${W - 1},${H / 2} ${W - cut},${H - 1} ${cut},${H - 1} 1,${H / 2}`;
+  const innerPts = `${cut + 1.5},3.5 ${W - cut - 1.5},3.5 ${W - 3.5},${H / 2} ${W - cut - 1.5},${H - 3.5} ${cut + 1.5},${H - 3.5} 3.5,${H / 2}`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(cfg.title)} — ${esc(cfg.sub)}">
+  <defs>
+    <linearGradient id="bg-${cfg.id}-${tn}" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${t.cardAlt}" />
+      <stop offset="100%" stop-color="${t.card}" />
+    </linearGradient>
+    <radialGradient id="glow-${cfg.id}-${tn}" cx="20%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="${cfg.accent}" stop-opacity="${tn === 'dark' ? '0.26' : '0.13'}" />
+      <stop offset="100%" stop-color="${cfg.accent}" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <polygon points="${pts}" fill="url(#bg-${cfg.id}-${tn})" stroke="${cfg.accent}" stroke-opacity="0.72" stroke-width="1.3" />
+  <polygon points="${pts}" fill="url(#glow-${cfg.id}-${tn})" />
+  <polygon points="${innerPts}" fill="none" stroke="${t.borderHighlight}" stroke-opacity="${tn === 'dark' ? '0.10' : '0.55'}" stroke-width="0.7" />
+  <circle cx="1" cy="${H / 2}" r="1.6" fill="${cfg.accent}" />
+  <circle cx="${W - 1}" cy="${H / 2}" r="1.6" fill="${cfg.accent}" />
+  ${icon(cfg.icon, 19, 13, 18, cfg.accent, 2)}
+  <text x="45" y="20" font-family="${FONT_SANS}" font-size="12.5" font-weight="800" fill="${t.text}">${esc(cfg.title)}</text>
+  <text x="45" y="34" font-family="${FONT_MONO}" font-size="8.6" font-weight="700" letter-spacing="0.06em" fill="${cfg.pillColor}">${esc(cfg.sub)}</text>
+</svg>`;
+}
+
+// ---------------------------------------------------------------------------
+// 8. BESPOKE TECH STACK MATRIX (920 x 192 — replaces broken skillicons.dev!)
+// ---------------------------------------------------------------------------
+function renderTechStack(tn, t) {
+  const W = 920;
+  const H = 192;
+  const padX = 16;
+  const cW = W - padX * 2;
+  const rows = [
+    { label: 'BACKEND & AUTH', accent: t.goldBright, txt: t.pillGold, items: ['Java 21', 'Spring Boot 3', 'Spring Security 6', 'JPA / Hibernate', 'JWT', 'REST APIs', 'Node.js'] },
+    { label: 'FRONTEND', accent: t.cyanBright, txt: t.pillCyan, items: ['React 18', 'TypeScript', 'Vite', 'Tailwind CSS', 'TanStack Query', 'Axios', 'JavaScript'] },
+    { label: 'DATA & DEVOPS', accent: t.redBright, txt: t.pillRed, items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Flyway', 'Docker', 'Compose', 'Maven', 'Git', 'Postman'] },
+    { label: 'TESTING & CORE', accent: t.pearlPure, txt: t.pillPearl, items: ['JUnit 5', 'Mockito', 'MockMvc', 'DSA', 'OOP', 'DBMS', 'Operating Systems', 'Networks'] },
+  ];
+
+  const rowsSvg = rows
+    .map((row, rIdx) => {
+      const ry = 54 + rIdx * 32;
+      let cx = padX + 148;
+      const tags = row.items
+        .map((item) => {
+          const w = item.length * 6.0 + 22;
+          const tag = spiderTag(cx, ry - 11, w, 22, item, row.accent, row.txt, t, { fill: t.inset, fillOp: '0.92', strokeOp: '0.45', fontSize: 8.6, fontWeight: 600 });
+          cx += w + 8;
+          return tag;
+        })
+        .join('');
+      return `
+      <line x1="${padX + 20}" y1="${ry}" x2="${padX + 26}" y2="${ry}" stroke="${row.accent}" stroke-width="2" />
+      <text x="${padX + 32}" y="${ry + 3.5}" font-family="${FONT_MONO}" font-size="9" font-weight="700" letter-spacing="0.07em" fill="${row.accent}">${esc(row.label)}</text>
+      ${tags}`;
+    })
+    .join('\n');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="ts-t ts-d">
+  <title id="ts-t">Technical Stack Matrix</title>
+  <desc id="ts-d">Full backend, frontend, database, DevOps, testing, and CS fundamentals stack rendered as Spider-Tech HUD tags.</desc>
+  <defs>${svDefs(tn, t)}</defs>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.canvas}" stroke="${t.border}" />
+  ${cardFrame(padX, 12, cW, H - 24, 16, tn, t, `
+    <rect x="${padX}" y="12" width="${cW}" height="${H - 24}" fill="url(#ffHex-${tn})" opacity="0.55" />
+    ${radialWeb(padX + cW, 12, 110, t.silk, tn === 'dark' ? '0.13' : '0.14', 'tr')}
+    <rect x="${padX}" y="12" width="${cW}" height="3" fill="url(#classicGrad-${tn})" />
+  `)}
+  <text x="${padX + 22}" y="35" font-family="${FONT_MONO}" font-size="10" font-weight="700" letter-spacing="0.11em" fill="${t.text}">TECHNICAL ARSENAL</text>
+  <text x="${padX + cW - 22}" y="35" text-anchor="end" font-family="${FONT_MONO}" font-size="8.8" fill="${t.subtle}">ZERO EXTERNAL ICON CDN · ALWAYS SHARP</text>
+  ${rowsSvg}
+</svg>`;
+}
+
+// ---------------------------------------------------------------------------
+// 9. SPIDER-VERSE FOOTER BAR (920 x 72 — replaces raw markdown <sub> asterisks!)
+// ---------------------------------------------------------------------------
+function renderFooter(tn, t, model) {
+  const W = 920;
+  const H = 72;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="ft-t ft-d">
+  <title id="ft-t">Profile Footer — Auto-Sync Status</title>
+  <desc id="ft-d">Auto-synced from GitHub GraphQL. Theme: Spider-Verse Edition. Last updated ${esc(model.updatedLabel)} UTC.</desc>
+  <defs>${svDefs(tn, t)}</defs>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="${t.canvas}" stroke="${t.border}" />
+  <line x1="28" y1="22" x2="${W - 28}" y2="22" stroke="url(#classicGrad-${tn})" stroke-width="1.8" stroke-opacity="0.7" />
+  <g transform="translate(${W / 2}, 22)">
+    <circle cx="0" cy="0" r="10" fill="${t.canvas}" stroke="${t.goldBright}" stroke-opacity="0.55" stroke-width="1" />
+    ${spiderSprite(t, 0.56)}
+  </g>
+  <text x="32" y="50" font-family="${FONT_MONO}" font-size="9.5" fill="${t.muted}">AUTO-SYNCED VIA <tspan fill="${t.text}" font-weight="700">GITHUB GRAPHQL</tspan> · EVERY 6H</text>
+  <text x="${W / 2}" y="50" text-anchor="middle" font-family="${FONT_SANS}" font-size="10.5" font-style="italic" fill="${t.subtle}">“Anyone can wear the mask.”</text>
+  <text x="${W - 32}" y="50" text-anchor="end" font-family="${FONT_MONO}" font-size="9.5" fill="${t.muted}">UPDATED <tspan fill="${t.goldBright}" font-weight="700">${esc(model.updatedLabel.toUpperCase())} UTC</tspan></text>
+</svg>`;
+}
+
 export function renderSpiderVerseTheme(model) {
+  const cp = model.competitive;
+  const actionButtons = [
+    { id: 'linkedin', title: 'LinkedIn', sub: 'CONNECT', icon: 'globe', accent: '#3B82F6', pillColor: '#93C5FD' },
+    { id: 'github', title: 'Repositories', sub: `${model.publicRepoCount} PUBLIC`, icon: 'code', accent: '#E2E8F0', pillColor: '#CBD5E1' },
+    { id: 'leetcode', title: 'LeetCode', sub: `${cp.leetcode.rating} RATING`, icon: 'award', accent: '#F59E0B', pillColor: '#FDE68A' },
+    { id: 'agiletrack', title: 'AgileTrack', sub: 'LIVE DEMO ↗', icon: 'layers', accent: '#EF4444', pillColor: '#FCA5A5' },
+    { id: 'medvault', title: 'MedVault', sub: 'LIVE DEMO ↗', icon: 'shield', accent: '#22D3EE', pillColor: '#67E8F9' },
+  ];
+  const lightButtons = [
+    { ...actionButtons[0], accent: '#1D4ED8', pillColor: '#1E40AF' },
+    { ...actionButtons[1], accent: '#0F172A', pillColor: '#334155' },
+    { ...actionButtons[2], accent: '#D97706', pillColor: '#92400E' },
+    { ...actionButtons[3], accent: '#DC2626', pillColor: '#991B1B' },
+    { ...actionButtons[4], accent: '#0284C7', pillColor: '#075985' },
+  ];
+
   const files = {};
   for (const tn of ['dark', 'light']) {
     const t = SV_THEMES[tn];
@@ -1296,6 +1415,12 @@ export function renderSpiderVerseTheme(model) {
     files[`deep-dive-${tn}.svg`] = renderDeepDive(tn, t);
     files[`projects-bento-${tn}.svg`] = renderProjects(tn, t, model);
     files[`experience-bento-${tn}.svg`] = renderExperience(tn, t, model);
+    files[`tech-stack-${tn}.svg`] = renderTechStack(tn, t);
+    files[`footer-${tn}.svg`] = renderFooter(tn, t, model);
+    const btns = tn === 'dark' ? actionButtons : lightButtons;
+    for (const btn of btns) {
+      files[`btn-${btn.id}-${tn}.svg`] = renderActionButton(tn, t, btn);
+    }
   }
   return files;
 }
