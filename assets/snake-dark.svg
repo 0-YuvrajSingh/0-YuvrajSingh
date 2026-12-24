@@ -87,7 +87,7 @@
 
   <g transform="translate(36 27) scale(0.6667)" fill="none" stroke="#FB7185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></g>
   <text x="58" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="#F8FAFC">CONTRIBUTION WEB</text>
-  <text x="206" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">·  392 CONTRIBUTIONS  ·  CAPTURE → CONSUME → RESPAWN</text>
+  <text x="206" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">·  387 CONTRIBUTIONS  ·  CAPTURE → CONSUME → RESPAWN</text>
 
   <text x="762" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">Less</text>
   <rect x="770" y="30" width="10" height="10" rx="2.5" fill="#121622" /><rect x="783" y="30" width="10" height="10" rx="2.5" fill="#3B1520" /><rect x="796" y="30" width="10" height="10" rx="2.5" fill="#991B1B" /><rect x="809" y="30" width="10" height="10" rx="2.5" fill="#EF4444" /><rect x="822" y="30" width="10" height="10" rx="2.5" fill="#FCD34D" />
@@ -476,7 +476,6 @@
   <rect x="875.6" y="102.6" width="11.4" height="11.4" rx="3" fill="#121622" stroke="#1D2436" stroke-width="0.6" />
   <rect x="875.6" y="116.9" width="11.4" height="11.4" rx="3" fill="#121622" stroke="#1D2436" stroke-width="0.6" />
   <rect x="875.6" y="131.2" width="11.4" height="11.4" rx="3" fill="#121622" stroke="#1D2436" stroke-width="0.6" />
-  <rect x="875.6" y="145.5" width="11.4" height="11.4" rx="3" fill="#991B1B" stroke="#1D2436" stroke-width="0.6" />
 
   <g class="hunt-anim">
     
