@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { renderMarvelTheme } from './render-marvel.mjs';
+import { renderSpiderVerseTheme } from './render-spiderverse.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -1167,7 +1168,12 @@ async function main() {
 
   fs.mkdirSync(ASSETS_DIR, { recursive: true });
   const activeTheme = (config.theme || 'bento').toLowerCase();
-  if (activeTheme === 'marvel') {
+  if (activeTheme === 'spiderverse') {
+    const svFiles = renderSpiderVerseTheme(model);
+    for (const [name, svg] of Object.entries(svFiles)) {
+      fs.writeFileSync(path.join(ASSETS_DIR, name), svg, 'utf8');
+    }
+  } else if (activeTheme === 'marvel') {
     const marvelFiles = renderMarvelTheme(model);
     for (const [name, svg] of Object.entries(marvelFiles)) {
       fs.writeFileSync(path.join(ASSETS_DIR, name), svg, 'utf8');
@@ -1186,7 +1192,12 @@ async function main() {
     let readme = fs.readFileSync(README_PATH, 'utf8');
     readme = replaceBlock(readme, 'PROJECTS', buildAutoProjectLinks(model));
     readme = replaceBlock(readme, 'REPOS', buildAutoRepoTable(model));
-    const themeLabel = activeTheme === 'marvel' ? 'Stark × Chaos × Web × Storm' : 'Linear / Apple Bento';
+    const themeLabel =
+      activeTheme === 'spiderverse'
+        ? 'Spider-Verse Suit Edition'
+        : activeTheme === 'marvel'
+          ? 'Stark × Chaos × Web × Storm'
+          : 'Linear / Apple Bento';
     readme = replaceBlock(
       readme,
       'UPDATED',

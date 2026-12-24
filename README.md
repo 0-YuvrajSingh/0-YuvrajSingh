@@ -3,35 +3,39 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/bento-hero-light.svg" />
-  <img alt="Yuvraj Singh — Bento developer dashboard with activity ring, stack mix donut, commit velocity sparkline, and problem-solving scorecard" src="./assets/bento-hero-dark.svg" width="100%" />
+  <img alt="Yuvraj Singh — Spider-Verse Suit Edition developer dashboard (Classic, Iron Spider, Future Foundation, Amazing, 2099)" src="./assets/bento-hero-dark.svg" width="100%" />
 </picture>
 
-<br />
+<a href="https://linkedin.com/in/yuvraj-singh1008"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a>&nbsp;
+<a href="https://github.com/0-YuvrajSingh?tab=repositories"><img src="https://img.shields.io/badge/GitHub_Repos-0F172A?style=for-the-badge&logo=github&logoColor=white" height="26" alt="GitHub Repositories" /></a>&nbsp;
+<a href="https://leetcode.com/u/0-YuvrajSingh/"><img src="https://img.shields.io/badge/LeetCode-D97706?style=for-the-badge&logo=leetcode&logoColor=white" height="26" alt="LeetCode" /></a>&nbsp;
+<a href="https://agile-track-ivory.vercel.app"><img src="https://img.shields.io/badge/AgileTrack_Live-DC2626?style=for-the-badge&logo=vercel&logoColor=white" height="26" alt="AgileTrack Live Demo" /></a>&nbsp;
+<a href="https://med-vault-topaz.vercel.app"><img src="https://img.shields.io/badge/MedVault_Live-0284C7?style=for-the-badge&logo=vercel&logoColor=white" height="26" alt="MedVault Live Demo" /></a>
 
-<a href="https://linkedin.com/in/yuvraj-singh1008"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>&nbsp;
-<a href="https://github.com/0-YuvrajSingh?tab=repositories"><img src="https://img.shields.io/badge/GitHub_Repos-0F172A?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub Repositories" /></a>&nbsp;
-<a href="https://leetcode.com/u/0-YuvrajSingh/"><img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=black" height="28" alt="LeetCode" /></a>&nbsp;
-<a href="https://agile-track-ivory.vercel.app"><img src="https://img.shields.io/badge/AgileTrack_Live-059669?style=for-the-badge&logo=vercel&logoColor=white" height="28" alt="AgileTrack Live Demo" /></a>&nbsp;
-<a href="https://med-vault-topaz.vercel.app"><img src="https://img.shields.io/badge/MedVault_Live-0284C7?style=for-the-badge&logo=vercel&logoColor=white" height="28" alt="MedVault Live Demo" /></a>
+<br /><br />
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+  <img alt="Animated spider shooting silk webs to capture and drag real GitHub contributions like prey" src="./assets/snake-dark.svg" width="100%" />
+</picture>
 
 <br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/arch-showcase-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/arch-showcase-light.svg" />
-  <img alt="Animated system architecture flow diagrams for AgileTrack and MedVault" src="./assets/arch-showcase-dark.svg" width="100%" />
+  <img alt="Animated system architecture flow diagrams for AgileTrack (Iron Spider) and MedVault (Future Foundation x 2099)" src="./assets/arch-showcase-dark.svg" width="100%" />
 </picture>
 
-<div align="center">
 <!-- AUTO:PROJECTS:START -->
 `Java` [AgileTrack](https://github.com/0-YuvrajSingh/AgileTrack) · [Live Demo ↗](https://agile-track-ivory.vercel.app) &nbsp;|&nbsp; `Java` [MedVault](https://github.com/0-YuvrajSingh/MedVault) · [Live Demo ↗](https://med-vault-topaz.vercel.app)
 <!-- AUTO:PROJECTS:END -->
+
 </div>
 
 <details>
-<summary><b>Explore engineering deep dive &mdash; AgileTrack &amp; MedVault</b></summary>
+<summary><b>Engineering deep dive &mdash; AgileTrack &amp; MedVault</b></summary>
 <br />
 
 #### [AgileTrack](https://github.com/0-YuvrajSingh/AgileTrack) · [Live Demo ↗](https://agile-track-ivory.vercel.app)
@@ -53,14 +57,6 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
-  <img alt="Animated GitHub contribution snake moving across Yuvraj Singh's real 52-week contribution heatmap" src="./assets/snake-dark.svg" width="100%" />
-</picture>
-
-<br />
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-bento-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/projects-bento-light.svg" />
   <img alt="Auto-synced bento cards of pinned and featured public GitHub repositories" src="./assets/projects-bento-dark.svg" width="100%" />
@@ -71,7 +67,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-bento-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/experience-bento-light.svg" />
-  <img alt="Experience timeline covering Infosys Springboard and IBM SkillsBuild alongside engineering pillars" src="./assets/experience-bento-dark.svg" width="100%" />
+  <img alt="Experience timeline and Spider-Verse engineering pillars" src="./assets/experience-bento-dark.svg" width="100%" />
 </picture>
 
 <br />
@@ -80,11 +76,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=dark" height="46" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, MongoDB, TypeScript, React, JavaScript, Tailwind CSS, Docker, Git, Maven, Postman" />
+    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,ts,react,js,tailwind,docker,git,maven,postman&theme=dark" height="44" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, MongoDB, TypeScript, React, JavaScript, Tailwind CSS, Docker, Git, Maven, Postman" />
   </picture>
 </div>
-
-<br />
 
 <details>
 <summary><b>All public projects table (auto-synced)</b></summary>
@@ -103,6 +97,6 @@
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-synced directly from GitHub GraphQL · Theme: **Stark × Chaos × Web × Storm** · Last updated **24 Dec 2026 UTC**</sub>
+<sub>Auto-synced directly from GitHub GraphQL · Theme: **Spider-Verse Suit Edition** · Last updated **24 Dec 2026 UTC**</sub>
 <!-- AUTO:UPDATED:END -->
 </div>
