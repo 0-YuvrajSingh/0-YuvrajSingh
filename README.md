@@ -103,6 +103,6 @@
 
 <div align="center">
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-synced directly from GitHub GraphQL · Last updated **24 Dec 2026 UTC** · Dual-theme SVG Bento &amp; Contribution Snake</sub>
+<sub>Auto-synced directly from GitHub GraphQL · Theme: **Stark × Chaos × Web × Storm** · Last updated **24 Dec 2026 UTC**</sub>
 <!-- AUTO:UPDATED:END -->
 </div>

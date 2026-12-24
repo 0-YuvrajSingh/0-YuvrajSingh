@@ -9,6 +9,7 @@ on:
     paths:
       - 'data/profile.json'
       - 'scripts/generate-profile.mjs'
+      - 'scripts/render-marvel.mjs'
       - '.github/workflows/update-profile.yml'
   workflow_dispatch:
 

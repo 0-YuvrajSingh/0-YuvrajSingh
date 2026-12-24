@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { renderMarvelTheme } from './render-marvel.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -1165,28 +1166,37 @@ async function main() {
   };
 
   fs.mkdirSync(ASSETS_DIR, { recursive: true });
-  for (const themeName of ['dark', 'light']) {
-    fs.writeFileSync(path.join(ASSETS_DIR, `bento-hero-${themeName}.svg`), buildBentoHeroSvg(themeName, model), 'utf8');
-    fs.writeFileSync(path.join(ASSETS_DIR, `snake-${themeName}.svg`), buildSnakeSvg(themeName, model), 'utf8');
-    fs.writeFileSync(path.join(ASSETS_DIR, `arch-showcase-${themeName}.svg`), buildArchShowcaseSvg(themeName, model), 'utf8');
-    fs.writeFileSync(path.join(ASSETS_DIR, `projects-bento-${themeName}.svg`), buildProjectsBentoSvg(themeName, model), 'utf8');
-    fs.writeFileSync(path.join(ASSETS_DIR, `experience-bento-${themeName}.svg`), buildExperienceBentoSvg(themeName), 'utf8');
+  const activeTheme = (config.theme || 'bento').toLowerCase();
+  if (activeTheme === 'marvel') {
+    const marvelFiles = renderMarvelTheme(model);
+    for (const [name, svg] of Object.entries(marvelFiles)) {
+      fs.writeFileSync(path.join(ASSETS_DIR, name), svg, 'utf8');
+    }
+  } else {
+    for (const themeName of ['dark', 'light']) {
+      fs.writeFileSync(path.join(ASSETS_DIR, `bento-hero-${themeName}.svg`), buildBentoHeroSvg(themeName, model), 'utf8');
+      fs.writeFileSync(path.join(ASSETS_DIR, `snake-${themeName}.svg`), buildSnakeSvg(themeName, model), 'utf8');
+      fs.writeFileSync(path.join(ASSETS_DIR, `arch-showcase-${themeName}.svg`), buildArchShowcaseSvg(themeName, model), 'utf8');
+      fs.writeFileSync(path.join(ASSETS_DIR, `projects-bento-${themeName}.svg`), buildProjectsBentoSvg(themeName, model), 'utf8');
+      fs.writeFileSync(path.join(ASSETS_DIR, `experience-bento-${themeName}.svg`), buildExperienceBentoSvg(themeName), 'utf8');
+    }
   }
 
   if (fs.existsSync(README_PATH)) {
     let readme = fs.readFileSync(README_PATH, 'utf8');
     readme = replaceBlock(readme, 'PROJECTS', buildAutoProjectLinks(model));
     readme = replaceBlock(readme, 'REPOS', buildAutoRepoTable(model));
+    const themeLabel = activeTheme === 'marvel' ? 'Stark × Chaos × Web × Storm' : 'Linear / Apple Bento';
     readme = replaceBlock(
       readme,
       'UPDATED',
-      `<sub>Auto-synced directly from GitHub GraphQL · Last updated **${model.updatedLabel} UTC** · Dual-theme SVG Bento &amp; Contribution Snake</sub>`
+      `<sub>Auto-synced directly from GitHub GraphQL · Theme: **${themeLabel}** · Last updated **${model.updatedLabel} UTC**</sub>`
     );
     fs.writeFileSync(README_PATH, readme, 'utf8');
   }
 
   console.log(
-    `Generated 10 Bento SVGs (${model.featuredRepos.length} featured repos, ${model.publicRepoCount} public repos, ${model.totalContributions} contributions).`
+    `Generated 10 SVGs [theme=${activeTheme}] (${model.featuredRepos.length} featured repos, ${model.publicRepoCount} public repos, ${model.totalContributions} contributions).`
   );
 }
 
