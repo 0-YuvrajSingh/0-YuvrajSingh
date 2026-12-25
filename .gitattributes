@@ -1,0 +1,2 @@
+scripts/*.mjs linguist-detectable=false
+assets/*.svg linguist-vendored

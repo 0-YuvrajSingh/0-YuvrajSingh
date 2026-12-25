@@ -9,7 +9,6 @@ on:
     paths:
       - 'data/profile.json'
       - 'scripts/generate-profile.mjs'
-      - 'scripts/render-marvel.mjs'
       - 'scripts/render-spiderverse.mjs'
       - '.github/workflows/update-profile.yml'
   workflow_dispatch:
@@ -19,7 +18,7 @@ permissions:
 
 concurrency:
   group: profile-readme-update
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:

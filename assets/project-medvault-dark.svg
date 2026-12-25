@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="296" viewBox="0 0 920 296" role="img" aria-labelledby="pc-medvault-t pc-medvault-d">
   <title id="pc-medvault-t">MedVault</title>
-  <desc id="pc-medvault-d">Role-based clinical records, live JWT revocation &amp; audit trail.</desc>
+  <desc id="pc-medvault-d">Role-based clinical records platform.</desc>
   <style>@media (prefers-reduced-motion: reduce) { .pkt { display: none; } }</style>
   <defs>
     <linearGradient id="accentRail-dark" x1="0" y1="0" x2="1" y2="0">
@@ -19,15 +19,13 @@
   <clipPath id="cl-0-0-920-296-dark"><rect x="0" y="0" width="920" height="296" rx="16" /></clipPath>
   <g clip-path="url(#cl-0-0-920-296-dark)">
     <rect x="0" y="0" width="920" height="296" fill="#11161F" />
-    
     <rect x="0" y="0" width="920" height="3.5" fill="#EF4444" />
     <rect x="0" y="0" width="920" height="296" fill="url(#glowRed-dark)" opacity="0.7" />
-  
   </g>
   <rect x="0.5" y="0.5" width="919" height="295" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
 
   <text x="28" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#F1F5F9">MedVault</text>
-  <text x="152" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Role-based clinical records, live JWT revocation &amp; audit trail</text>
+  <text x="152" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Role-based clinical records platform</text>
   <polygon points="781.0,20.0 883.0,20.0 892.0,33.0 883.0,46.0 781.0,46.0 772.0,33.0" fill="#EF4444" fill-opacity="0.14" stroke="#EF4444" stroke-opacity="0.52" stroke-width="1.1" /><circle cx="787.0" cy="33.0" r="3" fill="#EF4444" class="" /><text x="802.0" y="36.7" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#F87171">LIVE DEMO</text>
 
   <rect x="28" y="86" width="204" height="68" rx="12" fill="#0B0F17" stroke="#252F3F" stroke-width="1" />
@@ -57,12 +55,12 @@
     <text x="728" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">PostgreSQL 15</text>
     <text x="702" y="139" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Flyway 10 · Audit log</text>
     
-  <circle cx="32" cy="182" r="3.5" fill="#F87171" />
-    <text x="46" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">Live JWT Revoke:</tspan> <tspan fill="#94A3B8">Deactivated users lose access immediately</tspan></text>
+  <circle cx="28" cy="182" r="3.5" fill="#F87171" />
+    <text x="42" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">Live JWT Revoke:</tspan> <tspan fill="#94A3B8">Deactivated users lose access immediately</tspan></text>
 <circle cx="474" cy="182" r="3.5" fill="#F87171" />
     <text x="488" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">IDOR Isolation:</tspan> <tspan fill="#94A3B8">Ownership checks; Admin barred</tspan></text>
-<circle cx="32" cy="220" r="3.5" fill="#F87171" />
-    <text x="46" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">Atomic Audits:</tspan> <tspan fill="#94A3B8">Record, snapshot &amp; notify in one @Transactional</tspan></text>
+<circle cx="28" cy="220" r="3.5" fill="#F87171" />
+    <text x="42" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">Atomic Audits:</tspan> <tspan fill="#94A3B8">Record, snapshot &amp; notify in one @Transactional</tspan></text>
 <circle cx="474" cy="220" r="3.5" fill="#F87171" />
     <text x="488" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">Modern Stack:</tspan> <tspan fill="#94A3B8">Java 21 · Spring Boot 3.2.5 · TanStack Query</tspan></text>
 

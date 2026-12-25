@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="50" viewBox="0 0 280 50" role="img" aria-label="Live Demo">
-  <polygon points="10,1 270,1 279,25 270,49 10,49 1,25" fill="#11161F" stroke="#F59E0B" stroke-opacity="0.68" stroke-width="1.3" />
-  <circle cx="1" cy="25" r="1.8" fill="#F59E0B" /><circle cx="279" cy="25" r="1.8" fill="#F59E0B" />
-  <g transform="translate(24 15) scale(0.8333)" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" /><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" /></g>
-  <text x="56" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#F1F5F9">Live Demo</text>
-  <text x="56" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.04em" fill="#FBBF24">OPEN APP ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="62" viewBox="0 0 452 62" role="img" aria-label="Live Demo — OPEN APP ↗">
+  <polygon points="12,6 440,6 452,31 440,56 12,56 0,31" fill="#11161F" stroke="#F59E0B" stroke-opacity="0.68" stroke-width="1.3" />
+  <circle cx="3.5" cy="31" r="1.8" fill="#F59E0B" />
+  <circle cx="448.5" cy="31" r="1.8" fill="#F59E0B" />
+  <g transform="translate(174.9 17) scale(0.8750)" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" /><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" /></g>
+    <text x="205.9" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#F1F5F9">Live Demo</text>
+    <text x="226" y="44" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.04em" fill="#FBBF24">OPEN APP ↗</text>
 </svg>

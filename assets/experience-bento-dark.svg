@@ -19,14 +19,12 @@
   <clipPath id="cl-0-0-920-196-dark"><rect x="0" y="0" width="920" height="196" rx="16" /></clipPath>
   <g clip-path="url(#cl-0-0-920-196-dark)">
     <rect x="0" y="0" width="920" height="196" fill="#11161F" />
-    
     <line x1="52" y1="0" x2="62.3" y2="-73.3" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="89.0" y2="-64.1" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="110.3" y2="-45.6" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="123.1" y2="-20.4" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><path d="M 54.9 -20.5 Q 57.8 -16.8 62.4 -17.9 Q 63.7 -13.4 68.3 -12.8 Q 67.9 -8.1 71.9 -5.7" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" /><path d="M 57.8 -41.0 Q 63.6 -33.7 72.7 -35.9 Q 75.4 -26.9 84.7 -25.5 Q 83.8 -16.2 91.8 -11.4" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" /><path d="M 60.7 -61.6 Q 69.4 -50.5 83.1 -53.8 Q 87.1 -40.3 101.0 -38.3 Q 99.6 -24.3 111.8 -17.1" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" />
     <line x1="52" y1="0" x2="-19.1" y2="-20.4" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="-6.3" y2="-45.6" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="15.0" y2="-64.1" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="41.7" y2="-73.3" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><path d="M 32.1 -5.7 Q 36.1 -8.1 35.7 -12.8 Q 40.3 -13.4 41.6 -17.9 Q 46.2 -16.8 49.1 -20.5" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" /><path d="M 12.2 -11.4 Q 20.2 -16.2 19.3 -25.5 Q 28.6 -26.9 31.3 -35.9 Q 40.4 -33.7 46.2 -41.0" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" /><path d="M -7.8 -17.1 Q 4.4 -24.3 3.0 -38.3 Q 16.9 -40.3 20.9 -53.8 Q 34.6 -50.5 43.3 -61.6" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" />
     <rect x="0" y="0" width="920" height="3" fill="url(#accentRail-dark)" />
-  
   </g>
   <rect x="0.5" y="0.5" width="919" height="195" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
-  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#F87171">EXPERIENCE</text>
+  <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#F87171">EXPERIENCE</text>
 
   <!-- Thick sticky braided white silk strand -->
   <line x1="52" y1="44" x2="52" y2="170" stroke="#E2E8F0" stroke-width="9" stroke-opacity="0.16" stroke-linecap="round" />
@@ -39,7 +37,7 @@
   <line x1="52" y1="78" x2="78" y2="78" stroke="#F59E0B" stroke-width="1.8" />
   <circle cx="52" cy="78" r="7" fill="#11161F" stroke="#F59E0B" stroke-width="2.4" />
   <text x="90" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F1F5F9">Infosys Springboard</text>
-  <text x="892" y="76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FBBF24">OCT – DEC 2025</text>
+  <text x="896" y="76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FBBF24">OCT – DEC 2025</text>
   <text x="90" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">Backend Developer Trainee</text>
   <text x="90" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">JWT-secured Spring Boot APIs, RBAC, @ControllerAdvice &amp; agile sprints.</text>
 
@@ -47,7 +45,7 @@
   <line x1="52" y1="146" x2="78" y2="146" stroke="#EF4444" stroke-width="1.8" />
   <circle cx="52" cy="146" r="7" fill="#11161F" stroke="#EF4444" stroke-width="2.4" />
   <text x="90" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F1F5F9">IBM SkillsBuild (WBCEP)</text>
-  <text x="892" y="144" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F87171">JUL – AUG 2025</text>
+  <text x="896" y="144" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F87171">JUL – AUG 2025</text>
   <text x="90" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">Virtual Web Development Intern</text>
   <text x="90" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">MERN ordering app, MongoDB validation, Postman contracts &amp; Git flow.</text>
 

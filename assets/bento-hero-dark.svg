@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="216" viewBox="0 0 920 216" role="img" aria-labelledby="eh-t eh-d">
   <title id="eh-t">Yuvraj Singh — Backend Developer</title>
-  <desc id="eh-d">With great power comes great responsibility. 396 contributions in the last year, 22-day longest streak.</desc>
+  <desc id="eh-d">With great power comes great responsibility. 396 contributions in the last year, a 22-day longest streak, and 45 active days.</desc>
   <style>
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
     .pulse { animation: pulse 2s ease-in-out infinite; }
@@ -20,40 +20,36 @@
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
     </radialGradient></defs>
 
-  <!-- LEFT: HERO IDENTITY (no double border!) -->
+  <!-- LEFT: HERO IDENTITY -->
   <clipPath id="cl-0-0-588-216-dark"><rect x="0" y="0" width="588" height="216" rx="16" /></clipPath>
   <g clip-path="url(#cl-0-0-588-216-dark)">
     <rect x="0" y="0" width="588" height="216" fill="#11161F" />
-    
     <rect x="0" y="0" width="588" height="216" fill="url(#glowRed-dark)" />
     <line x1="588" y1="0" x2="569.2" y2="179.0" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.26" stroke-linecap="round" /><line x1="588" y1="0" x2="503.5" y2="158.9" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.26" stroke-linecap="round" /><line x1="588" y1="0" x2="450.1" y2="115.7" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.26" stroke-linecap="round" /><line x1="588" y1="0" x2="416.8" y2="55.6" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.26" stroke-linecap="round" /><path d="M 582.7 50.1 Q 575.3 41.5 564.3 44.5 Q 560.7 33.7 549.4 32.4 Q 550.1 21.0 540.1 15.6" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.21" stroke-linecap="round" /><path d="M 577.5 100.2 Q 562.7 82.9 540.7 89.0 Q 533.4 67.4 510.8 64.8 Q 512.2 42.0 492.1 31.1" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.21" stroke-linecap="round" /><path d="M 572.2 150.4 Q 550.0 124.4 517.0 133.5 Q 506.2 101.1 472.2 97.2 Q 474.3 63.0 444.2 46.7" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.21" stroke-linecap="round" />
     <rect x="0" y="0" width="588" height="3.5" fill="url(#accentRail-dark)" />
-  
   </g>
   <rect x="0.5" y="0.5" width="587" height="215" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
 
-  <text x="32" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#F87171">@0-YUVRAJSINGH</text>
-  <polygon points="415.0,20.0 549.0,20.0 558.0,33.0 549.0,46.0 415.0,46.0 406.0,33.0" fill="#EF4444" fill-opacity="0.14" stroke="#EF4444" stroke-opacity="0.52" stroke-width="1.1" /><circle cx="421.0" cy="33.0" r="3" fill="#FBBF24" class="pulse" /><text x="437.0" y="36.7" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#F87171">OPEN TO ROLES</text>
+  <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#F87171">@0-YUVRAJSINGH</text>
+  <polygon points="421.0,20.0 555.0,20.0 564.0,33.0 555.0,46.0 421.0,46.0 412.0,33.0" fill="#EF4444" fill-opacity="0.14" stroke="#EF4444" stroke-opacity="0.52" stroke-width="1.1" /><circle cx="427.0" cy="33.0" r="3" fill="#FBBF24" class="pulse" /><text x="443.0" y="36.7" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#F87171">OPEN TO ROLES</text>
 
-  <text x="30" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.03em" fill="#F1F5F9">Yuvraj Singh</text>
-  <text x="32" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBD5E1">Backend Developer  ·  Java, Spring Boot &amp; PostgreSQL</text>
-  <line x1="32" y1="142" x2="35" y2="158" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round" />
-  <text x="44" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-style="italic" fill="#94A3B8">“With great power comes great responsibility.”</text>
+  <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.03em" fill="#F1F5F9">Yuvraj Singh</text>
+  <text x="24" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBD5E1">Backend Developer  ·  Java · Spring Boot · PostgreSQL · React</text>
+  <line x1="24" y1="142" x2="27" y2="158" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round" />
+  <text x="36" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-style="italic" fill="#94A3B8">“With great power comes great responsibility.”</text>
 
-  <text x="32" y="190" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" fill="#94A3B8">Ghaziabad, IN   ·   AKGEC CS   ·   <tspan fill="#FBBF24" font-weight="700">GATE 2026 Qualified</tspan></text>
+  <text x="24" y="190" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" fill="#94A3B8">Ghaziabad, IN   ·   <tspan fill="#FBBF24" font-weight="700">CS Undergrad, AKGEC</tspan></text>
 
-  <!-- RIGHT: 3-RING COUNTER-ROTATING ACTIVITY CORE -->
+  <!-- RIGHT: 3-RING COUNTER-ROTATING ACTIVITY CORE (outer CW 16s, middle CCW 11s, inner CW 7.5s) -->
   <clipPath id="cl-604-0-316-216-dark"><rect x="604" y="0" width="316" height="216" rx="16" /></clipPath>
   <g clip-path="url(#cl-604-0-316-216-dark)">
     <rect x="604" y="0" width="316" height="216" fill="#11161F" />
-    
     <rect x="604" y="0" width="316" height="216" fill="url(#glowGold-dark)" />
     <rect x="604" y="0" width="316" height="3.5" fill="url(#accentRail-dark)" />
-  
   </g>
   <rect x="604.5" y="0.5" width="315" height="215" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
   <text x="628" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#FBBF24">ACTIVITY CORE</text>
-  <text x="898" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">12 MO</text>
+  <text x="896" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">12 MO</text>
 
   <g transform="translate(698, 118)">
     <!-- Outer segmented ring: CLOCKWISE (16s) -->
