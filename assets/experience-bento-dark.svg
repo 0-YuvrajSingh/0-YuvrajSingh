@@ -1,202 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="512" viewBox="0 0 920 512" role="img" aria-labelledby="sve-t sve-d">
-  <title id="sve-t">Web Timeline and Engineering Strengths</title>
-  <desc id="sve-d">Downward silk-web timeline connecting shipped projects and internships, plus four clearly mapped engineering strengths.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350" role="img" aria-labelledby="ex-t ex-d">
+  <title id="ex-t">Experience Timeline and Engineering Strengths</title>
+  <desc id="ex-d">Single downward sticky white silk thread connecting Infosys Springboard and IBM SkillsBuild, plus four matched engineering strengths.</desc>
   <defs>
-    <linearGradient id="glass-dark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.19" />
-      <stop offset="45%" stop-color="#1E2538" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03" />
-    </linearGradient>
-    <linearGradient id="sheen-dark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#121826" />
-      <stop offset="100%" stop-color="#0C1018" />
-    </linearGradient>
-    <linearGradient id="classicGrad-dark" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="accentRail-dark" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#EF4444" />
-      <stop offset="55%" stop-color="#60A5FA" />
-      <stop offset="100%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#F59E0B" />
     </linearGradient>
-    <linearGradient id="ironGrad-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#EF4444" />
-      <stop offset="60%" stop-color="#F59E0B" />
-      <stop offset="100%" stop-color="#FCD34D" />
-    </linearGradient>
-    <linearGradient id="ffGrad-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#E2E8F0" />
-      <stop offset="60%" stop-color="#22D3EE" />
-      <stop offset="100%" stop-color="#60A5FA" />
-    </linearGradient>
-    <linearGradient id="s2099Grad-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22D3EE" />
-      <stop offset="50%" stop-color="#60A5FA" />
-      <stop offset="100%" stop-color="#FB7185" />
-    </linearGradient>
-    <linearGradient id="silkRail-dark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FB7185" />
-      <stop offset="35%" stop-color="#FCD34D" />
-      <stop offset="70%" stop-color="#22D3EE" />
-      <stop offset="100%" stop-color="#60A5FA" />
-    </linearGradient>
-    <radialGradient id="meshRed-dark" cx="12%" cy="18%" r="65%">
-      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.28" />
+    <radialGradient id="glowRed-dark" cx="85%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#EF4444" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="meshBlue-dark" cx="85%" cy="15%" r="62%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.26" />
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="meshGold-dark" cx="80%" cy="80%" r="60%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22" />
+    <radialGradient id="glowGold-dark" cx="15%" cy="85%" r="60%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.11" />
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="meshCyan-dark" cx="50%" cy="12%" r="62%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="ffHex-dark" width="28" height="24.2" patternUnits="userSpaceOnUse">
-      <path d="M14 0 L28 7 L28 17 L14 24 L0 17 L0 7 Z" fill="none" stroke="#E2E8F0" stroke-width="0.6" stroke-opacity="0.10" />
-    </pattern></defs>
-  <rect x="0.5" y="0.5" width="919" height="511" rx="20" fill="#06070C" stroke="#1E2538" />
+    </radialGradient></defs>
 
-  <!-- CARD 1: SINGLE DOWNWARD SILK-WEB TIMELINE -->
-  
-  <clipPath id="sc-16-16-888-316-dark"><rect x="16" y="16" width="888" height="316" rx="16" /></clipPath>
-  <g clip-path="url(#sc-16-16-888-316-dark)">
-    <rect x="16" y="16" width="888" height="316" fill="url(#sheen-dark)" />
+  <!-- SINGLE DOWNWARD STICKY WHITE SILK TIMELINE -->
+  <clipPath id="cl-0-0-920-196-dark"><rect x="0" y="0" width="920" height="196" rx="16" /></clipPath>
+  <g clip-path="url(#cl-0-0-920-196-dark)">
+    <rect x="0" y="0" width="920" height="196" fill="#11161F" />
     
-    <rect x="16" y="16" width="888" height="316" fill="url(#meshRed-dark)" opacity="0.32" />
-    <line x1="62" y1="16" x2="68.8" y2="-61.7" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><line x1="62" y1="16" x2="93.7" y2="-55.3" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><line x1="62" y1="16" x2="115.2" y2="-41.0" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><line x1="62" y1="16" x2="130.9" y2="-20.6" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><line x1="62" y1="16" x2="139.0" y2="3.8" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><path d="M 63.6 -2.6 Q 66.0 0.6 69.6 -1.1 Q 70.8 2.7 74.8 2.3 Q 74.6 6.3 78.5 7.2 Q 77.1 11.0 80.5 13.1" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.52" stroke-linecap="round" /><path d="M 65.1 -19.7 Q 69.6 -13.5 76.6 -16.8 Q 78.8 -9.4 86.5 -10.2 Q 86.2 -2.6 93.7 -0.8 Q 90.9 6.3 97.4 10.4" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.52" stroke-linecap="round" /><path d="M 66.6 -36.8 Q 73.3 -27.6 83.6 -32.5 Q 86.9 -21.6 98.2 -22.8 Q 97.8 -11.4 108.8 -8.9 Q 104.8 1.7 114.4 7.7" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.52" stroke-linecap="round" /><path d="M 68.3 -55.5 Q 77.3 -43.1 91.2 -49.6 Q 95.7 -34.9 110.9 -36.5 Q 110.4 -21.1 125.4 -17.7 Q 119.8 -3.4 132.9 4.8" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.52" stroke-linecap="round" />
-    <line x1="62" y1="16" x2="-15.7" y2="9.2" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><line x1="62" y1="16" x2="-9.3" y2="-15.7" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><line x1="62" y1="16" x2="5.0" y2="-37.2" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><line x1="62" y1="16" x2="25.4" y2="-52.9" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><line x1="62" y1="16" x2="49.8" y2="-61.0" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.63" stroke-linecap="round" /><path d="M 43.4 14.4 Q 46.6 12.0 44.9 8.4 Q 48.7 7.2 48.3 3.2 Q 52.3 3.4 53.2 -0.5 Q 57.0 0.9 59.1 -2.5" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.52" stroke-linecap="round" /><path d="M 26.3 12.9 Q 32.5 8.4 29.2 1.4 Q 36.6 -0.8 35.8 -8.5 Q 43.4 -8.2 45.2 -15.7 Q 52.3 -12.9 56.4 -19.4" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.52" stroke-linecap="round" /><path d="M 9.2 11.4 Q 18.4 4.7 13.5 -5.6 Q 24.4 -8.9 23.2 -20.2 Q 34.6 -19.8 37.1 -30.8 Q 47.7 -26.8 53.7 -36.4" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.52" stroke-linecap="round" /><path d="M -9.5 9.7 Q 2.9 0.7 -3.6 -13.2 Q 11.1 -17.7 9.5 -32.9 Q 24.9 -32.4 28.3 -47.4 Q 42.6 -41.8 50.8 -54.9" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.52" stroke-linecap="round" />
-    <line x1="904" y1="16" x2="893.7" y2="133.6" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><line x1="904" y1="16" x2="856.0" y2="123.8" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><line x1="904" y1="16" x2="823.5" y2="102.3" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><line x1="904" y1="16" x2="799.8" y2="71.4" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><line x1="904" y1="16" x2="787.5" y2="34.5" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><path d="M 901.5 44.2 Q 898.0 39.3 892.5 41.9 Q 890.7 36.1 884.7 36.7 Q 884.9 30.7 879.0 29.3 Q 881.2 23.6 876.0 20.4" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.33" stroke-linecap="round" /><path d="M 899.3 70.1 Q 892.4 60.7 881.9 65.6 Q 878.5 54.5 867.0 55.7 Q 867.4 44.1 856.1 41.5 Q 860.2 30.6 850.4 24.5" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.33" stroke-linecap="round" /><path d="M 897.0 95.9 Q 886.9 82.0 871.4 89.3 Q 866.4 72.9 849.3 74.7 Q 849.9 57.5 833.2 53.7 Q 839.3 37.6 824.7 28.6" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.33" stroke-linecap="round" /><path d="M 894.5 124.1 Q 880.9 105.3 859.8 115.2 Q 853.1 92.9 830.0 95.4 Q 830.8 72.2 808.1 67.0 Q 816.5 45.3 796.8 33.0" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.33" stroke-linecap="round" />
-    <line x1="904" y1="332" x2="812.4" y2="324.0" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><line x1="904" y1="332" x2="820.0" y2="294.6" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><line x1="904" y1="332" x2="836.7" y2="269.3" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><line x1="904" y1="332" x2="860.8" y2="250.8" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><line x1="904" y1="332" x2="889.6" y2="241.1" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><path d="M 882.0 330.1 Q 885.8 327.3 883.8 323.0 Q 888.3 321.6 887.9 316.9 Q 892.6 317.1 893.6 312.5 Q 898.0 314.2 900.5 310.2" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.27" stroke-linecap="round" /><path d="M 861.8 328.3 Q 869.2 323.0 865.3 314.8 Q 874.0 312.1 873.0 303.1 Q 882.1 303.5 884.1 294.6 Q 892.6 297.9 897.4 290.2" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.27" stroke-linecap="round" /><path d="M 841.7 326.5 Q 852.5 318.7 846.8 306.6 Q 859.7 302.7 858.2 289.3 Q 871.6 289.8 874.6 276.8 Q 887.1 281.6 894.2 270.2" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.27" stroke-linecap="round" /><path d="M 819.7 324.6 Q 834.3 314.0 826.7 297.6 Q 844.0 292.3 842.1 274.3 Q 860.2 274.9 864.3 257.3 Q 881.2 263.8 890.8 248.4" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.27" stroke-linecap="round" />
-    <rect x="16" y="16" width="888" height="3" fill="url(#classicGrad-dark)" />
+    <line x1="52" y1="0" x2="62.3" y2="-73.3" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="89.0" y2="-64.1" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="110.3" y2="-45.6" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="123.1" y2="-20.4" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><path d="M 54.9 -20.5 Q 57.8 -16.8 62.4 -17.9 Q 63.7 -13.4 68.3 -12.8 Q 67.9 -8.1 71.9 -5.7" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" /><path d="M 57.8 -41.0 Q 63.6 -33.7 72.7 -35.9 Q 75.4 -26.9 84.7 -25.5 Q 83.8 -16.2 91.8 -11.4" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" /><path d="M 60.7 -61.6 Q 69.4 -50.5 83.1 -53.8 Q 87.1 -40.3 101.0 -38.3 Q 99.6 -24.3 111.8 -17.1" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" />
+    <line x1="52" y1="0" x2="-19.1" y2="-20.4" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="-6.3" y2="-45.6" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="15.0" y2="-64.1" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><line x1="52" y1="0" x2="41.7" y2="-73.3" stroke="#E2E8F0" stroke-width="1.25" stroke-opacity="0.32" stroke-linecap="round" /><path d="M 32.1 -5.7 Q 36.1 -8.1 35.7 -12.8 Q 40.3 -13.4 41.6 -17.9 Q 46.2 -16.8 49.1 -20.5" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" /><path d="M 12.2 -11.4 Q 20.2 -16.2 19.3 -25.5 Q 28.6 -26.9 31.3 -35.9 Q 40.4 -33.7 46.2 -41.0" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" /><path d="M -7.8 -17.1 Q 4.4 -24.3 3.0 -38.3 Q 16.9 -40.3 20.9 -53.8 Q 34.6 -50.5 43.3 -61.6" fill="none" stroke="#E2E8F0" stroke-width="1.05" stroke-opacity="0.26" stroke-linecap="round" />
+    <rect x="0" y="0" width="920" height="3" fill="url(#accentRail-dark)" />
   
   </g>
-  <rect x="16.5" y="16.5" width="887" height="315" rx="16" fill="none" stroke="url(#glass-dark)" stroke-width="1" />
-  <text x="40" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="#FB7185">EXPERIENCE &amp; PROJECT TIMELINE</text>
-  <text x="880" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">SINGLE SILK THREAD · AUTO-UPDATES WITH NEW REPOS</text>
+  <rect x="0.5" y="0.5" width="919" height="195" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#F87171">EXPERIENCE</text>
 
-  <!-- Single sticky braided WHITE downward web strand (zero vertical-gradient bug!) -->
-  <line x1="62" y1="56" x2="62" y2="304" stroke="#E2E8F0" stroke-width="9" stroke-opacity="0.16" stroke-linecap="round" />
-  <line x1="62" y1="56" x2="62" y2="304" stroke="#E2E8F0" stroke-width="3.8" stroke-opacity="0.94" stroke-linecap="round" />
-  <line x1="62" y1="56" x2="62" y2="304" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="6 5" stroke-opacity="0.85" />
-  <!-- Sticky silk anchor knots & top anchor -->
-  <circle cx="62" cy="56" r="5.5" fill="#E2E8F0" fill-opacity="0.95" />
-  <circle cx="62" cy="56" r="10" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="0.45" />
-  <polygon points="56.5,302 67.5,302 62,313" fill="#E2E8F0" />
-  
-      <!-- Horizontal silk tether connecting milestone to downward web thread -->
-      <line x1="62" y1="92" x2="90" y2="92" stroke="#FCD34D" stroke-width="1.5" stroke-opacity="0.7" />
-      <circle cx="62" cy="92" r="7" fill="#0C1018" stroke="#FCD34D" stroke-width="2.2" />
-      <circle cx="62" cy="92" r="2.8" fill="#FCD34D" />
-      <text x="100" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">AgileTrack</text>
-      <text x="100" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FCD34D">Shipped Full-Stack · Live Demo</text>
-      <text x="100" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Multi-tenant delivery &amp; release management</text>
-      <g>
-    
-    <line x1="803.0" y1="86.0" x2="806.0" y2="86.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="880.0" y1="86.0" x2="883.0" y2="86.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="806.0" cy="86.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <circle cx="880.0" cy="86.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <polygon points="814.8,76.0 871.2,76.0 880.0,86.0 871.2,96.0 814.8,96.0 806.0,86.0" fill="#FCD34D" fill-opacity="0.17" stroke="#FCD34D" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="843.0" y="88.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.06em" fill="#FCD34D">PROJECT</text>
-  </g>
-      <text x="880" y="112" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" fill="#64748B">OCT 2026</text>
+  <!-- Thick sticky braided white silk strand -->
+  <line x1="52" y1="44" x2="52" y2="170" stroke="#E2E8F0" stroke-width="9" stroke-opacity="0.16" stroke-linecap="round" />
+  <line x1="52" y1="44" x2="52" y2="170" stroke="#E2E8F0" stroke-width="3.6" stroke-opacity="0.94" stroke-linecap="round" />
+  <line x1="52" y1="44" x2="52" y2="170" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="5 5" />
+  <circle cx="52" cy="44" r="5" fill="#E2E8F0" />
+  <polygon points="47,167 57,167 52,178" fill="#E2E8F0" />
 
-      <!-- Horizontal silk tether connecting milestone to downward web thread -->
-      <line x1="62" y1="154" x2="90" y2="154" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.7" />
-      <circle cx="62" cy="154" r="7" fill="#0C1018" stroke="#22D3EE" stroke-width="2.2" />
-      <circle cx="62" cy="154" r="2.8" fill="#22D3EE" />
-      <text x="100" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">MedVault</text>
-      <text x="100" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#22D3EE">Shipped Full-Stack · Live Demo</text>
-      <text x="100" y="183" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Role-based clinical records platform</text>
-      <g>
-    
-    <line x1="803.0" y1="148.0" x2="806.0" y2="148.0" stroke="#22D3EE" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="880.0" y1="148.0" x2="883.0" y2="148.0" stroke="#22D3EE" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="806.0" cy="148.0" r="1.4" fill="#22D3EE" opacity="0.9" />
-    <circle cx="880.0" cy="148.0" r="1.4" fill="#22D3EE" opacity="0.9" />
-    <polygon points="814.8,138.0 871.2,138.0 880.0,148.0 871.2,158.0 814.8,158.0 806.0,148.0" fill="#22D3EE" fill-opacity="0.17" stroke="#22D3EE" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="843.0" y="150.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.06em" fill="#22D3EE">PROJECT</text>
-  </g>
-      <text x="880" y="174" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" fill="#64748B">OCT 2026</text>
+  <!-- Infosys Springboard -->
+  <line x1="52" y1="78" x2="78" y2="78" stroke="#F59E0B" stroke-width="1.8" />
+  <circle cx="52" cy="78" r="7" fill="#11161F" stroke="#F59E0B" stroke-width="2.4" />
+  <text x="90" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F1F5F9">Infosys Springboard</text>
+  <text x="892" y="76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FBBF24">OCT – DEC 2025</text>
+  <text x="90" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">Backend Developer Trainee</text>
+  <text x="90" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">JWT-secured Spring Boot APIs, RBAC, @ControllerAdvice &amp; agile sprints.</text>
 
-      <!-- Horizontal silk tether connecting milestone to downward web thread -->
-      <line x1="62" y1="216" x2="90" y2="216" stroke="#FB7185" stroke-width="1.5" stroke-opacity="0.7" />
-      <circle cx="62" cy="216" r="7" fill="#0C1018" stroke="#FB7185" stroke-width="2.2" />
-      <circle cx="62" cy="216" r="2.8" fill="#FB7185" />
-      <text x="100" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">Infosys Springboard</text>
-      <text x="100" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FB7185">Backend Developer Trainee</text>
-      <text x="100" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Built JWT-secured Spring Boot REST APIs with RBAC, @ControllerAdvice error handling, and agile sprint delivery.</text>
-      <g>
-    
-    <line x1="787.0" y1="210.0" x2="790.0" y2="210.0" stroke="#FB7185" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="880.0" y1="210.0" x2="883.0" y2="210.0" stroke="#FB7185" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="790.0" cy="210.0" r="1.4" fill="#FB7185" opacity="0.9" />
-    <circle cx="880.0" cy="210.0" r="1.4" fill="#FB7185" opacity="0.9" />
-    <polygon points="798.8,200.0 871.2,200.0 880.0,210.0 871.2,220.0 798.8,220.0 790.0,210.0" fill="#FB7185" fill-opacity="0.17" stroke="#FB7185" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="835.0" y="212.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.06em" fill="#FB7185">EXPERIENCE</text>
-  </g>
-      <text x="880" y="236" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" fill="#64748B">OCT – DEC 2025</text>
+  <!-- IBM SkillsBuild -->
+  <line x1="52" y1="146" x2="78" y2="146" stroke="#EF4444" stroke-width="1.8" />
+  <circle cx="52" cy="146" r="7" fill="#11161F" stroke="#EF4444" stroke-width="2.4" />
+  <text x="90" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#F1F5F9">IBM SkillsBuild (WBCEP)</text>
+  <text x="892" y="144" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F87171">JUL – AUG 2025</text>
+  <text x="90" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">Virtual Web Development Intern</text>
+  <text x="90" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">MERN ordering app, MongoDB validation, Postman contracts &amp; Git flow.</text>
 
-      <!-- Horizontal silk tether connecting milestone to downward web thread -->
-      <line x1="62" y1="278" x2="90" y2="278" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.7" />
-      <circle cx="62" cy="278" r="7" fill="#0C1018" stroke="#60A5FA" stroke-width="2.2" />
-      <circle cx="62" cy="278" r="2.8" fill="#60A5FA" />
-      <text x="100" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">IBM SkillsBuild (WBCEP)</text>
-      <text x="100" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#60A5FA">Virtual Web Development Intern</text>
-      <text x="100" y="307" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Delivered a MERN food-ordering app with MongoDB schema validation, Postman API contracts, and Git branch flow.</text>
-      <g>
-    
-    <line x1="787.0" y1="272.0" x2="790.0" y2="272.0" stroke="#60A5FA" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="880.0" y1="272.0" x2="883.0" y2="272.0" stroke="#60A5FA" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="790.0" cy="272.0" r="1.4" fill="#60A5FA" opacity="0.9" />
-    <circle cx="880.0" cy="272.0" r="1.4" fill="#60A5FA" opacity="0.9" />
-    <polygon points="798.8,262.0 871.2,262.0 880.0,272.0 871.2,282.0 798.8,282.0 790.0,272.0" fill="#60A5FA" fill-opacity="0.17" stroke="#60A5FA" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="835.0" y="274.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.06em" fill="#60A5FA">EXPERIENCE</text>
+  <!-- CLEAN EDITORIAL STRENGTHS (no inner boxes!) -->
+  <clipPath id="cl-0-212-920-138-dark"><rect x="0" y="212" width="920" height="138" rx="16" /></clipPath>
+  <g clip-path="url(#cl-0-212-920-138-dark)">
+    <rect x="0" y="212" width="920" height="138" fill="#11161F" />
+    <rect x="0" y="212" width="920" height="3" fill="#F59E0B" />
   </g>
-      <text x="880" y="298" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" fill="#64748B">JUL – AUG 2025</text>
-
-  <!-- CARD 2: SPACIOUS ENGINEERING STRENGTHS -->
-  
-  <clipPath id="sc-16-348-888-148-dark"><rect x="16" y="348" width="888" height="148" rx="16" /></clipPath>
-  <g clip-path="url(#sc-16-348-888-148-dark)">
-    <rect x="16" y="348" width="888" height="148" fill="url(#sheen-dark)" />
-    
-    <rect x="16" y="348" width="888" height="148" fill="url(#ffHex-dark)" opacity="0.55" />
-    <line x1="904" y1="348" x2="896.0" y2="439.6" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><line x1="904" y1="348" x2="866.6" y2="432.0" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><line x1="904" y1="348" x2="841.3" y2="415.3" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><line x1="904" y1="348" x2="822.8" y2="391.2" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><line x1="904" y1="348" x2="813.1" y2="362.4" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.33" stroke-linecap="round" /><path d="M 902.1 370.0 Q 899.3 366.2 895.0 368.2 Q 893.6 363.7 888.9 364.1 Q 889.1 359.4 884.5 358.4 Q 886.2 354.0 882.2 351.5" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.27" stroke-linecap="round" /><path d="M 900.3 390.2 Q 895.0 382.8 886.8 386.7 Q 884.1 378.0 875.1 379.0 Q 875.5 369.9 866.6 367.9 Q 869.9 359.4 862.2 354.6" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.27" stroke-linecap="round" /><path d="M 898.5 410.3 Q 890.7 399.5 878.6 405.2 Q 874.7 392.3 861.3 393.8 Q 861.8 380.4 848.8 377.4 Q 853.6 364.9 842.2 357.8" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.27" stroke-linecap="round" /><path d="M 896.6 432.3 Q 886.0 417.7 869.6 425.3 Q 864.3 408.0 846.3 409.9 Q 846.9 391.8 829.3 387.7 Q 835.8 370.8 820.4 361.2" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.27" stroke-linecap="round" />
-    <rect x="16" y="348" width="888" height="3" fill="url(#ffGrad-dark)" />
-  
-  </g>
-  <rect x="16.5" y="348.5" width="887" height="147" rx="16" fill="none" stroke="url(#glass-dark)" stroke-width="1" />
-  <text x="40" y="378" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="#F8FAFC">ENGINEERING STRENGTHS</text>
-  <text x="880" y="378" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">ABILITY  →  MATCHED REAL TECH</text>
-  <rect x="36.0" y="398" width="201.5" height="78" rx="12" fill="#080A12" stroke="#FCD34D" stroke-opacity="0.34" />
-      <rect x="36.0" y="398" width="201.5" height="2.5" rx="1.25" fill="#FCD34D" opacity="0.85" />
-      <g transform="translate(50 412) scale(0.8333)" fill="none" stroke="#FCD34D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></g>
-      <text x="78" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC">Iron Armor</text>
-      <text x="50" y="446" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#FCD34D">Protection &amp; Access</text>
-      <text x="50" y="462" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#94A3B8">JWT · RBAC · IDOR</text>
-<rect x="251.5" y="398" width="201.5" height="78" rx="12" fill="#080A12" stroke="#FB7185" stroke-opacity="0.34" />
-      <rect x="251.5" y="398" width="201.5" height="2.5" rx="1.25" fill="#FB7185" opacity="0.85" />
-      <g transform="translate(265.5 412) scale(0.8333)" fill="none" stroke="#FB7185" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></g>
-      <text x="293.5" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC">Web Schema</text>
-      <text x="265.5" y="446" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#FB7185">Connected Data</text>
-      <text x="265.5" y="462" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#94A3B8">PostgreSQL · JPA · Flyway</text>
-<rect x="467.0" y="398" width="201.5" height="78" rx="12" fill="#080A12" stroke="#22D3EE" stroke-opacity="0.34" />
-      <rect x="467.0" y="398" width="201.5" height="2.5" rx="1.25" fill="#22D3EE" opacity="0.85" />
-      <g transform="translate(481 412) scale(0.8333)" fill="none" stroke="#22D3EE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 0 1 15 0" /><path d="M7.5 12a4.5 4.5 0 0 1 9 0" /><circle cx="12" cy="12" r="1.4" /></g>
-      <text x="509" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC">Spider-Sense</text>
-      <text x="481" y="446" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#22D3EE">Conflict Detection</text>
-      <text x="481" y="462" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#94A3B8">Optimistic Lock · Audit Log</text>
-<rect x="682.5" y="398" width="201.5" height="78" rx="12" fill="#080A12" stroke="#F8FAFC" stroke-opacity="0.34" />
-      <rect x="682.5" y="398" width="201.5" height="2.5" rx="1.25" fill="#F8FAFC" opacity="0.85" />
-      <g transform="translate(696.5 412) scale(0.8333)" fill="none" stroke="#F8FAFC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" /></g>
-      <text x="724.5" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC">Web Slinging</text>
-      <text x="696.5" y="446" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#F8FAFC">Fast Full-Stack Ship</text>
-      <text x="696.5" y="462" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#94A3B8">React 18 · TS · Docker</text>
+  <rect x="0.5" y="212.5" width="919" height="137" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
+  <text x="24" y="244" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#FBBF24">ENGINEERING STRENGTHS</text>
+  <g transform="translate(24 266) scale(0.8333)" fill="none" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></g>
+    <text x="54" y="281" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#F1F5F9">Iron Armor</text>
+    <text x="24" y="307" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#FBBF24">Access &amp; Security</text>
+    <text x="24" y="327" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">JWT · RBAC · IDOR</text>
+<g transform="translate(246 266) scale(0.8333)" fill="none" stroke="#F87171" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></g>
+    <text x="276" y="281" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#F1F5F9">Web Schema</text>
+    <text x="246" y="307" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F87171">Relational Data</text>
+    <text x="246" y="327" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">PostgreSQL · Flyway</text>
+<g transform="translate(468 266) scale(0.8333)" fill="none" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 0 1 15 0" /><path d="M7.5 12a4.5 4.5 0 0 1 9 0" /><circle cx="12" cy="12" r="1.4" /></g>
+    <text x="498" y="281" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#F1F5F9">Spider-Sense</text>
+    <text x="468" y="307" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#FBBF24">Conflict Safety</text>
+    <text x="468" y="327" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Locks · Audit Logs</text>
+<g transform="translate(690 266) scale(0.8333)" fill="none" stroke="#F87171" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" /></g>
+    <text x="720" y="281" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#F1F5F9">Web Slinging</text>
+    <text x="690" y="307" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F87171">End-to-End Ship</text>
+    <text x="690" y="327" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">React 18 · Docker</text>
 </svg>

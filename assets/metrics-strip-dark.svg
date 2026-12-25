@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="192" viewBox="0 0 920 192" role="img" aria-labelledby="ms-t ms-d">
+  <title id="ms-t">Languages, Velocity, and Problem Solving</title>
+  <desc id="ms-d">Top languages, 26-week commit velocity, and 655+ competitive programming problems solved.</desc>
+  <defs>
+    
+    <linearGradient id="accentRail-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <radialGradient id="glowRed-dark" cx="85%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowGold-dark" cx="15%" cy="85%" r="60%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="area-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0.01" />
+    </linearGradient>
+  </defs>
+
+  <!-- CARD 1: STACK -->
+  <clipPath id="cl-0-0-296-192-dark"><rect x="0" y="0" width="296" height="192" rx="16" /></clipPath>
+  <g clip-path="url(#cl-0-0-296-192-dark)">
+    <rect x="0" y="0" width="296" height="192" fill="#11161F" />
+    
+  </g>
+  <rect x="0.5" y="0.5" width="295" height="191" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
+  <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#FBBF24">STACK</text>
+  <text x="274" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">TOP 3</text>
+  <circle cx="70" cy="112" r="44" fill="none" stroke="#0B0F17" stroke-width="11" />
+  <path d="M 72.30 68.06 A 44 44 0 1 1 56.61 153.91" fill="none" stroke="#F59E0B" stroke-width="11" stroke-linecap="round" /><path d="M 52.30 152.28 A 44 44 0 0 1 65.44 68.24" fill="none" stroke="#EF4444" stroke-width="11" stroke-linecap="round" /><path d="M 70.04 68.00 A 44 44 0 0 1 76.17 68.43" fill="none" stroke="#E2E8F0" stroke-width="11" stroke-linecap="round" />
+  <text x="70" y="116" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F1F5F9">55%</text>
+  <text x="70" y="132" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Java</text>
+  <circle cx="136" cy="80" r="4.5" fill="#F59E0B" />
+      <text x="148" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">Java</text>
+      <text x="274" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">55%</text><circle cx="136" cy="112" r="4.5" fill="#EF4444" />
+      <text x="148" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">TypeScript</text>
+      <text x="274" y="116" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">43%</text><circle cx="136" cy="144" r="4.5" fill="#E2E8F0" />
+      <text x="148" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">JavaScript</text>
+      <text x="274" y="148" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">1%</text>
+
+  <!-- CARD 2: COMMIT VELOCITY -->
+  <clipPath id="cl-312-0-296-192-dark"><rect x="312" y="0" width="296" height="192" rx="16" /></clipPath>
+  <g clip-path="url(#cl-312-0-296-192-dark)">
+    <rect x="312" y="0" width="296" height="192" fill="#11161F" />
+    
+  </g>
+  <rect x="312.5" y="0.5" width="295" height="191" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
+  <text x="334" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#F87171">VELOCITY</text>
+  <text x="586" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9">Peak 58/wk</text>
+  <line x1="334" y1="138" x2="586" y2="138" stroke="#252F3F" />
+  <path d="M 334.0 113.4 C 339.0 113.4, 339.0 138.0, 344.1 138.0 C 349.1 138.0, 349.1 138.0, 354.2 138.0 C 359.2 138.0, 359.2 76.0, 364.2 76.0 C 369.3 76.0, 369.3 138.0, 374.3 138.0 C 379.4 138.0, 379.4 138.0, 384.4 138.0 C 389.4 138.0, 389.4 138.0, 394.5 138.0 C 399.5 138.0, 399.5 138.0, 404.6 138.0 C 409.6 138.0, 409.6 138.0, 414.6 138.0 C 419.7 138.0, 419.7 138.0, 424.7 138.0 C 429.8 138.0, 429.8 138.0, 434.8 138.0 C 439.8 138.0, 439.8 138.0, 444.9 138.0 C 449.9 138.0, 449.9 138.0, 455.0 138.0 C 460.0 138.0, 460.0 138.0, 465.0 138.0 C 470.1 138.0, 470.1 138.0, 475.1 138.0 C 480.2 138.0, 480.2 136.9, 485.2 136.9 C 490.2 136.9, 490.2 138.0, 495.3 138.0 C 500.3 138.0, 500.3 138.0, 505.4 138.0 C 510.4 138.0, 510.4 138.0, 515.4 138.0 C 520.5 138.0, 520.5 138.0, 525.5 138.0 C 530.6 138.0, 530.6 138.0, 535.6 138.0 C 540.6 138.0, 540.6 138.0, 545.7 138.0 C 550.7 138.0, 550.7 138.0, 555.8 138.0 C 560.8 138.0, 560.8 138.0, 565.8 138.0 C 570.9 138.0, 570.9 135.9, 575.9 135.9 C 581.0 135.9, 581.0 128.4, 586.0 128.4 L 586.0 138.0 L 334.0 138.0 Z" fill="url(#area-dark)" />
+  <path d="M 334.0 113.4 C 339.0 113.4, 339.0 138.0, 344.1 138.0 C 349.1 138.0, 349.1 138.0, 354.2 138.0 C 359.2 138.0, 359.2 76.0, 364.2 76.0 C 369.3 76.0, 369.3 138.0, 374.3 138.0 C 379.4 138.0, 379.4 138.0, 384.4 138.0 C 389.4 138.0, 389.4 138.0, 394.5 138.0 C 399.5 138.0, 399.5 138.0, 404.6 138.0 C 409.6 138.0, 409.6 138.0, 414.6 138.0 C 419.7 138.0, 419.7 138.0, 424.7 138.0 C 429.8 138.0, 429.8 138.0, 434.8 138.0 C 439.8 138.0, 439.8 138.0, 444.9 138.0 C 449.9 138.0, 449.9 138.0, 455.0 138.0 C 460.0 138.0, 460.0 138.0, 465.0 138.0 C 470.1 138.0, 470.1 138.0, 475.1 138.0 C 480.2 138.0, 480.2 136.9, 485.2 136.9 C 490.2 136.9, 490.2 138.0, 495.3 138.0 C 500.3 138.0, 500.3 138.0, 505.4 138.0 C 510.4 138.0, 510.4 138.0, 515.4 138.0 C 520.5 138.0, 520.5 138.0, 525.5 138.0 C 530.6 138.0, 530.6 138.0, 535.6 138.0 C 540.6 138.0, 540.6 138.0, 545.7 138.0 C 550.7 138.0, 550.7 138.0, 555.8 138.0 C 560.8 138.0, 560.8 138.0, 565.8 138.0 C 570.9 138.0, 570.9 135.9, 575.9 135.9 C 581.0 135.9, 581.0 128.4, 586.0 128.4" fill="none" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="364.2" cy="76.0" r="4.2" fill="#FBBF24" stroke="#11161F" stroke-width="1.5" />
+  <text x="334" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">361 <tspan font-weight="400" fill="#94A3B8">commits</tspan></text>
+  <text x="586" y="168" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">22 <tspan font-weight="400" fill="#94A3B8">PRs</tspan></text>
+
+  <!-- CARD 3: PROBLEM SOLVING -->
+  <clipPath id="cl-624-0-296-192-dark"><rect x="624" y="0" width="296" height="192" rx="16" /></clipPath>
+  <g clip-path="url(#cl-624-0-296-192-dark)">
+    <rect x="624" y="0" width="296" height="192" fill="#11161F" />
+    
+  </g>
+  <rect x="624.5" y="0.5" width="295" height="191" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
+  <text x="646" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#FBBF24">PROBLEM SOLVING</text>
+  <text x="898" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="800" fill="#F1F5F9">655+</text>
+
+  <text x="646" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">LeetCode</text>
+  <text x="898" y="76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#FBBF24">1666</text>
+  <rect x="646" y="86" width="252" height="7" rx="3.5" fill="#0B0F17" />
+  <rect x="646" y="86" width="190.8" height="7" rx="3.5" fill="#F59E0B" />
+  <text x="646" y="109" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#94A3B8">356+ solved · 16 contests</text>
+
+  <text x="646" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">CodeChef</text>
+  <text x="898" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F87171">1399</text>
+  <rect x="646" y="148" width="252" height="7" rx="3.5" fill="#0B0F17" />
+  <rect x="646" y="148" width="160.2" height="7" rx="3.5" fill="#EF4444" />
+  <text x="646" y="171" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#94A3B8">297+ solved · peak 1478</text>
+</svg>

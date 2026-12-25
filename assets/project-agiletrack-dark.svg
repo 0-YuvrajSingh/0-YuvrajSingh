@@ -1,213 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="372" viewBox="0 0 920 372" role="img" aria-labelledby="up-agiletrack-t up-agiletrack-d">
-  <title id="up-agiletrack-t">AgileTrack — Unified Project Hub</title>
-  <desc id="up-agiletrack-d">Multi-tenant workspace, dependency &amp; release-readiness platform. Includes live architecture flow and core engineering blueprints in one card.</desc>
-  <style>@media (prefers-reduced-motion: reduce) { .sv-pkt { display: none; } }</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="296" viewBox="0 0 920 296" role="img" aria-labelledby="pc-agiletrack-t pc-agiletrack-d">
+  <title id="pc-agiletrack-t">AgileTrack</title>
+  <desc id="pc-agiletrack-d">Multi-tenant delivery, dependency &amp; release-readiness platform.</desc>
+  <style>@media (prefers-reduced-motion: reduce) { .pkt { display: none; } }</style>
   <defs>
-    <linearGradient id="glass-dark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.19" />
-      <stop offset="45%" stop-color="#1E2538" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03" />
-    </linearGradient>
-    <linearGradient id="sheen-dark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#121826" />
-      <stop offset="100%" stop-color="#0C1018" />
-    </linearGradient>
-    <linearGradient id="classicGrad-dark" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="accentRail-dark" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#EF4444" />
-      <stop offset="55%" stop-color="#60A5FA" />
-      <stop offset="100%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#F59E0B" />
     </linearGradient>
-    <linearGradient id="ironGrad-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#EF4444" />
-      <stop offset="60%" stop-color="#F59E0B" />
-      <stop offset="100%" stop-color="#FCD34D" />
-    </linearGradient>
-    <linearGradient id="ffGrad-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#E2E8F0" />
-      <stop offset="60%" stop-color="#22D3EE" />
-      <stop offset="100%" stop-color="#60A5FA" />
-    </linearGradient>
-    <linearGradient id="s2099Grad-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22D3EE" />
-      <stop offset="50%" stop-color="#60A5FA" />
-      <stop offset="100%" stop-color="#FB7185" />
-    </linearGradient>
-    <linearGradient id="silkRail-dark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FB7185" />
-      <stop offset="35%" stop-color="#FCD34D" />
-      <stop offset="70%" stop-color="#22D3EE" />
-      <stop offset="100%" stop-color="#60A5FA" />
-    </linearGradient>
-    <radialGradient id="meshRed-dark" cx="12%" cy="18%" r="65%">
-      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.28" />
+    <radialGradient id="glowRed-dark" cx="85%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#EF4444" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="meshBlue-dark" cx="85%" cy="15%" r="62%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.26" />
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="meshGold-dark" cx="80%" cy="80%" r="60%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22" />
+    <radialGradient id="glowGold-dark" cx="15%" cy="85%" r="60%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.11" />
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="meshCyan-dark" cx="50%" cy="12%" r="62%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="ffHex-dark" width="28" height="24.2" patternUnits="userSpaceOnUse">
-      <path d="M14 0 L28 7 L28 17 L14 24 L0 17 L0 7 Z" fill="none" stroke="#E2E8F0" stroke-width="0.6" stroke-opacity="0.10" />
-    </pattern></defs>
-  <rect x="0.5" y="0.5" width="919" height="371" rx="20" fill="#06070C" stroke="#1E2538" />
-  
-  <clipPath id="sc-16-12-888-348-dark"><rect x="16" y="12" width="888" height="348" rx="16" /></clipPath>
-  <g clip-path="url(#sc-16-12-888-348-dark)">
-    <rect x="16" y="12" width="888" height="348" fill="url(#sheen-dark)" />
+    </radialGradient></defs>
+
+  <clipPath id="cl-0-0-920-296-dark"><rect x="0" y="0" width="920" height="296" rx="16" /></clipPath>
+  <g clip-path="url(#cl-0-0-920-296-dark)">
+    <rect x="0" y="0" width="920" height="296" fill="#11161F" />
     
-    <rect x="16" y="12" width="888" height="348" fill="url(#meshGold-dark)" opacity="0.50" />
-    
-    <line x1="904" y1="12" x2="892.0" y2="149.5" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><line x1="904" y1="12" x2="847.9" y2="138.1" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><line x1="904" y1="12" x2="809.9" y2="112.9" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><line x1="904" y1="12" x2="782.2" y2="76.8" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><line x1="904" y1="12" x2="767.7" y2="33.6" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.40" stroke-linecap="round" /><path d="M 901.1 45.0 Q 897.0 39.3 890.5 42.3 Q 888.5 35.5 881.4 36.2 Q 881.7 29.1 874.8 27.5 Q 877.3 20.9 871.3 17.2" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.33" stroke-linecap="round" /><path d="M 898.5 75.2 Q 890.5 64.2 878.2 70.0 Q 874.2 57.0 860.7 58.4 Q 861.2 44.8 848.0 41.8 Q 852.8 29.1 841.3 21.9" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.33" stroke-linecap="round" /><path d="M 895.8 105.5 Q 884.0 89.2 865.8 97.7 Q 860.0 78.5 840.0 80.6 Q 840.7 60.6 821.1 56.1 Q 828.4 37.3 811.3 26.7" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.33" stroke-linecap="round" /><path d="M 892.9 138.5 Q 877.0 116.5 852.4 128.0 Q 844.4 102.0 817.4 104.9 Q 818.4 77.7 791.9 71.6 Q 801.7 46.2 778.6 31.9" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.33" stroke-linecap="round" />
-    <line x1="16" y1="360" x2="23.5" y2="274.3" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.30" stroke-linecap="round" /><line x1="16" y1="360" x2="51.0" y2="281.4" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.30" stroke-linecap="round" /><line x1="16" y1="360" x2="74.7" y2="297.1" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.30" stroke-linecap="round" /><line x1="16" y1="360" x2="91.9" y2="319.6" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.30" stroke-linecap="round" /><line x1="16" y1="360" x2="100.9" y2="346.5" stroke="#E2E8F0" stroke-width="1.3" stroke-opacity="0.30" stroke-linecap="round" /><path d="M 17.8 339.4 Q 20.4 343.0 24.4 341.1 Q 25.7 345.4 30.1 344.9 Q 29.9 349.3 34.2 350.3 Q 32.6 354.4 36.4 356.8" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.25" stroke-linecap="round" /><path d="M 19.4 320.6 Q 24.4 327.4 32.1 323.9 Q 34.6 332.0 43.0 331.1 Q 42.7 339.5 50.9 341.4 Q 47.9 349.3 55.1 353.8" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.25" stroke-linecap="round" /><path d="M 21.1 301.7 Q 28.4 311.9 39.8 306.6 Q 43.4 318.5 55.9 317.2 Q 55.4 329.7 67.6 332.5 Q 63.1 344.2 73.8 350.9" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.25" stroke-linecap="round" /><path d="M 22.9 281.2 Q 32.8 294.9 48.2 287.7 Q 53.1 303.9 70.0 302.1 Q 69.4 319.1 85.9 322.9 Q 79.8 338.7 94.1 347.6" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-opacity="0.25" stroke-linecap="round" />
-    <rect x="16" y="12" width="888" height="3.5" fill="url(#ironGrad-dark)" />
+    <rect x="0" y="0" width="920" height="3.5" fill="#F59E0B" />
+    <rect x="0" y="0" width="920" height="296" fill="url(#glowGold-dark)" opacity="0.7" />
   
   </g>
-  <rect x="16.5" y="12.5" width="887" height="347" rx="16" fill="none" stroke="url(#glass-dark)" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="919" height="295" rx="16" fill="none" stroke="#252F3F" stroke-width="1" />
 
-  <text x="40" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">AgileTrack</text>
-  <text x="164" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8" fill="#94A3B8">Multi-tenant workspace, dependency &amp; release-readiness platform</text>
-  <g>
-    
-    <line x1="773.0" y1="39.0" x2="776.0" y2="39.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="880.0" y1="39.0" x2="883.0" y2="39.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="776.0" cy="39.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <circle cx="880.0" cy="39.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <polygon points="785.0,27.0 871.0,27.0 880.0,39.0 871.0,51.0 785.0,51.0 776.0,39.0" fill="#F59E0B" fill-opacity="0.17" stroke="#FCD34D" stroke-opacity="0.50" stroke-width="1" />
-    <circle cx="790.0" cy="39.0" r="3.1" fill="#FCD34D"  />
-       <circle cx="790.0" cy="39.0" r="2.6" fill="#FCD34D"  />
-    <text x="802.0" y="42.1" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.06em" fill="#FDE68A">LIVE DEMO</text>
-  </g>
+  <text x="28" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#F1F5F9">AgileTrack</text>
+  <text x="162" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Multi-tenant delivery, dependency &amp; release-readiness platform</text>
+  <polygon points="781.0,20.0 883.0,20.0 892.0,33.0 883.0,46.0 781.0,46.0 772.0,33.0" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.52" stroke-width="1.1" /><circle cx="787.0" cy="33.0" r="3" fill="#F59E0B" class="" /><text x="802.0" y="36.7" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#FBBF24">LIVE DEMO</text>
 
-  <!-- Architecture Pipeline Stage -->
-  <rect x="36" y="62" width="848" height="122" rx="12" fill="#080A12" stroke="#1E2538" />
-  <text x="52" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="0.09em" fill="#64748B">ARCHITECTURE FLOW</text>
-  <path d="M 238 107 L 262 107" fill="none" stroke="#FB7185" stroke-width="1.9" stroke-opacity="0.48" stroke-dasharray="5 4" />
-  <circle r="4.2" fill="#FB7185" class="sv-pkt"><animateMotion dur="1.25s" begin="0s" repeatCount="indefinite" path="M 238 107 L 262 107" /></circle>
-<path d="M 448 107 L 472 107" fill="none" stroke="#FCD34D" stroke-width="1.9" stroke-opacity="0.48" stroke-dasharray="5 4" />
-  <circle r="4.2" fill="#FCD34D" class="sv-pkt"><animateMotion dur="1.25s" begin="0.35s" repeatCount="indefinite" path="M 448 107 L 472 107" /></circle>
-<path d="M 658 107 L 682 107" fill="none" stroke="#22D3EE" stroke-width="1.9" stroke-opacity="0.48" stroke-dasharray="5 4" />
-  <circle r="4.2" fill="#22D3EE" class="sv-pkt"><animateMotion dur="1.25s" begin="0.7s" repeatCount="indefinite" path="M 658 107 L 682 107" /></circle>
-  <g>
-    <rect x="52" y="78" width="186" height="58" rx="12" fill="#111623" stroke="#FB7185" stroke-opacity="0.60" stroke-width="1.2" />
-    <rect x="52" y="78" width="186" height="3.5" rx="1.75" fill="#FB7185" opacity="0.92" />
-    <g transform="translate(66 94) scale(0.7083)" fill="none" stroke="#FB7185" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></g>
-    <text x="90" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#F8FAFC">React + TS</text>
-    <text x="66" y="127" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#94A3B8">Vite SPA · Protected UI</text>
-  </g>
-<g>
-    <rect x="262" y="78" width="186" height="58" rx="12" fill="#111623" stroke="#FCD34D" stroke-opacity="0.60" stroke-width="1.2" />
-    <rect x="262" y="78" width="186" height="3.5" rx="1.75" fill="#FCD34D" opacity="0.92" />
-    <g transform="translate(276 94) scale(0.7083)" fill="none" stroke="#FCD34D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2" /><rect x="3" y="14" width="18" height="6" rx="2" /><path d="M7 7h.01M7 17h.01" /></g>
-    <text x="300" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#F8FAFC">Spring Boot API</text>
-    <text x="276" y="127" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#94A3B8">Workspace-scoped RBAC</text>
-  </g>
-<g>
-    <rect x="472" y="78" width="186" height="58" rx="12" fill="#111623" stroke="#FCD34D" stroke-opacity="0.60" stroke-width="1.2" />
-    <rect x="472" y="78" width="186" height="3.5" rx="1.75" fill="#FCD34D" opacity="0.92" />
-    <g transform="translate(486 94) scale(0.7083)" fill="none" stroke="#FCD34D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" /><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" /></g>
-    <text x="510" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#F8FAFC">BFS &amp; Readiness</text>
-    <text x="486" y="127" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#94A3B8">Cycle check · Release gate</text>
-  </g>
-<g>
-    <rect x="682" y="78" width="186" height="58" rx="12" fill="#111623" stroke="#22D3EE" stroke-opacity="0.60" stroke-width="1.2" />
-    <rect x="682" y="78" width="186" height="3.5" rx="1.75" fill="#22D3EE" opacity="0.92" />
-    <g transform="translate(696 94) scale(0.7083)" fill="none" stroke="#22D3EE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.7" /><path d="M5 6v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7V6M5 12v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7v-6" /></g>
-    <text x="720" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#F8FAFC">PostgreSQL</text>
-    <text x="696" y="127" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#94A3B8">@Version → HTTP 409</text>
-  </g>
+  <rect x="28" y="86" width="204" height="68" rx="12" fill="#0B0F17" stroke="#252F3F" stroke-width="1" />
+    <rect x="28" y="86" width="204" height="3" rx="1.5" fill="#F59E0B" />
+    <g transform="translate(42 102) scale(0.7500)" fill="none" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></g>
+    <text x="68" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">React + TS</text>
+    <text x="42" y="139" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Protected Vite SPA</text>
+    <line x1="234" y1="120" x2="246" y2="120" stroke="#F59E0B" stroke-width="1.8" stroke-opacity="0.65" />
+         <circle r="3.8" fill="#FBBF24" class="pkt"><animateMotion dur="1.3s" begin="0s" repeatCount="indefinite" path="M 232 120 L 248 120" /></circle>
+<rect x="248" y="86" width="204" height="68" rx="12" fill="#0B0F17" stroke="#252F3F" stroke-width="1" />
+    <rect x="248" y="86" width="204" height="3" rx="1.5" fill="#F59E0B" />
+    <g transform="translate(262 102) scale(0.7500)" fill="none" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2" /><rect x="3" y="14" width="18" height="6" rx="2" /><path d="M7 7h.01M7 17h.01" /></g>
+    <text x="288" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">Spring Boot API</text>
+    <text x="262" y="139" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Workspace RBAC</text>
+    <line x1="454" y1="120" x2="466" y2="120" stroke="#F59E0B" stroke-width="1.8" stroke-opacity="0.65" />
+         <circle r="3.8" fill="#FBBF24" class="pkt"><animateMotion dur="1.3s" begin="0.32s" repeatCount="indefinite" path="M 452 120 L 468 120" /></circle>
+<rect x="468" y="86" width="204" height="68" rx="12" fill="#0B0F17" stroke="#252F3F" stroke-width="1" />
+    <rect x="468" y="86" width="204" height="3" rx="1.5" fill="#F59E0B" />
+    <g transform="translate(482 102) scale(0.7500)" fill="none" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" /><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" /></g>
+    <text x="508" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">BFS &amp; Readiness</text>
+    <text x="482" y="139" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Cycle &amp; release gate</text>
+    <line x1="674" y1="120" x2="686" y2="120" stroke="#F59E0B" stroke-width="1.8" stroke-opacity="0.65" />
+         <circle r="3.8" fill="#FBBF24" class="pkt"><animateMotion dur="1.3s" begin="0.64s" repeatCount="indefinite" path="M 672 120 L 688 120" /></circle>
+<rect x="688" y="86" width="204" height="68" rx="12" fill="#0B0F17" stroke="#252F3F" stroke-width="1" />
+    <rect x="688" y="86" width="204" height="3" rx="1.5" fill="#F59E0B" />
+    <g transform="translate(702 102) scale(0.7500)" fill="none" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.7" /><path d="M5 6v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7V6M5 12v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7v-6" /></g>
+    <text x="728" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">PostgreSQL</text>
+    <text x="702" y="139" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">@Version → HTTP 409</text>
+    
+  <circle cx="32" cy="182" r="3.5" fill="#FBBF24" />
+    <text x="46" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">Workspace RBAC:</tspan> <tspan fill="#94A3B8">Blocks cross-tenant reads &amp; VIEWER edits</tspan></text>
+<circle cx="474" cy="182" r="3.5" fill="#FBBF24" />
+    <text x="488" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">BFS Cycle Guard:</tspan> <tspan fill="#94A3B8">Prevents circular task dependencies</tspan></text>
+<circle cx="32" cy="220" r="3.5" fill="#FBBF24" />
+    <text x="46" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">Release Gate:</tspan> <tspan fill="#94A3B8">Rejects RELEASED unless verdict is READY</tspan></text>
+<circle cx="474" cy="220" r="3.5" fill="#FBBF24" />
+    <text x="488" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#F1F5F9"><tspan font-weight="700">Optimistic Lock:</tspan> <tspan fill="#94A3B8">Row-level @Version + Flyway migrations</tspan></text>
 
-  <!-- 4-Quadrant Blueprint Decisions (unified inside the same card!) -->
-  <rect x="36.0" y="202" width="203.0" height="92" rx="11" fill="#080A12" stroke="#FCD34D" stroke-opacity="0.30" />
-      <rect x="36.0" y="202" width="203.0" height="2.5" rx="1.25" fill="#FCD34D" opacity="0.85" />
-      <g transform="translate(49 216) scale(0.6667)" fill="none" stroke="#FCD34D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></g>
-      <text x="72" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Workspace RBAC</text>
-      <text x="49" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" fill="#94A3B8">Blocks cross-tenant reads &amp;</text><text x="49" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" fill="#94A3B8">VIEWER edits</text>
-<rect x="251.0" y="202" width="203.0" height="92" rx="11" fill="#080A12" stroke="#FCD34D" stroke-opacity="0.30" />
-      <rect x="251.0" y="202" width="203.0" height="2.5" rx="1.25" fill="#FCD34D" opacity="0.85" />
-      <g transform="translate(264 216) scale(0.6667)" fill="none" stroke="#FCD34D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" /><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" /></g>
-      <text x="287" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">BFS Cycle Guard</text>
-      <text x="264" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" fill="#94A3B8">Rejects circular task</text><text x="264" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" fill="#94A3B8">dependencies</text>
-<rect x="466.0" y="202" width="203.0" height="92" rx="11" fill="#080A12" stroke="#FCD34D" stroke-opacity="0.30" />
-      <rect x="466.0" y="202" width="203.0" height="2.5" rx="1.25" fill="#FCD34D" opacity="0.85" />
-      <g transform="translate(479 216) scale(0.6667)" fill="none" stroke="#FCD34D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="m8.5 12.2 2.3 2.3 4.7-4.8" /></g>
-      <text x="502" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Release Gate</text>
-      <text x="479" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" fill="#94A3B8">Blocks RELEASED unless READY</text>
-<rect x="681.0" y="202" width="203.0" height="92" rx="11" fill="#080A12" stroke="#FCD34D" stroke-opacity="0.30" />
-      <rect x="681.0" y="202" width="203.0" height="2.5" rx="1.25" fill="#FCD34D" opacity="0.85" />
-      <g transform="translate(694 216) scale(0.6667)" fill="none" stroke="#FCD34D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.7" /><path d="M5 6v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7V6M5 12v6c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7v-6" /></g>
-      <text x="717" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Optimistic Lock</text>
-      <text x="694" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" fill="#94A3B8">@Version → HTTP 409 + Flyway</text>
-
-  <!-- Footer Tags & Live Stats -->
-  <line x1="38" y1="304" x2="882" y2="304" stroke="#1E2538" opacity="0.7" />
-  <g>
-    
-    <line x1="35.0" y1="324.0" x2="38.0" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="133.5" y1="324.0" x2="136.5" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="38.0" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <circle cx="133.5" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <polygon points="47.0,313.0 124.5,313.0 133.5,324.0 124.5,335.0 47.0,335.0 38.0,324.0" fill="#FCD34D" fill-opacity="0.17" stroke="#FCD34D" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="85.8" y="327.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.7" font-weight="600" letter-spacing="0.06em" fill="#FDE68A">Spring Boot</text>
-  </g><g>
-    
-    <line x1="140.5" y1="324.0" x2="143.5" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="193.5" y1="324.0" x2="196.5" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="143.5" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <circle cx="193.5" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <polygon points="152.5,313.0 184.5,313.0 193.5,324.0 184.5,335.0 152.5,335.0 143.5,324.0" fill="#FCD34D" fill-opacity="0.17" stroke="#FCD34D" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="168.5" y="327.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.7" font-weight="600" letter-spacing="0.06em" fill="#FDE68A">RBAC</text>
-  </g><g>
-    
-    <line x1="200.5" y1="324.0" x2="203.5" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="286.0" y1="324.0" x2="289.0" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="203.5" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <circle cx="286.0" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <polygon points="212.5,313.0 277.0,313.0 286.0,324.0 277.0,335.0 212.5,335.0 203.5,324.0" fill="#FCD34D" fill-opacity="0.17" stroke="#FCD34D" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="244.8" y="327.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.7" font-weight="600" letter-spacing="0.06em" fill="#FDE68A">BFS Graph</text>
-  </g><g>
-    
-    <line x1="293.0" y1="324.0" x2="296.0" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="417.5" y1="324.0" x2="420.5" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="296.0" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <circle cx="417.5" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <polygon points="305.0,313.0 408.5,313.0 417.5,324.0 408.5,335.0 305.0,335.0 296.0,324.0" fill="#FCD34D" fill-opacity="0.17" stroke="#FCD34D" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="356.8" y="327.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.7" font-weight="600" letter-spacing="0.06em" fill="#FDE68A">Optimistic Lock</text>
-  </g><g>
-    
-    <line x1="424.5" y1="324.0" x2="427.5" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="490.5" y1="324.0" x2="493.5" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="427.5" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <circle cx="490.5" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <polygon points="436.5,313.0 481.5,313.0 490.5,324.0 481.5,335.0 436.5,335.0 427.5,324.0" fill="#FCD34D" fill-opacity="0.17" stroke="#FCD34D" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="459.0" y="327.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.7" font-weight="600" letter-spacing="0.06em" fill="#FDE68A">Flyway</text>
-  </g><g>
-    
-    <line x1="497.5" y1="324.0" x2="500.5" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <line x1="563.5" y1="324.0" x2="566.5" y2="324.0" stroke="#FCD34D" stroke-width="1.1" stroke-opacity="0.7" />
-    <circle cx="500.5" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <circle cx="563.5" cy="324.0" r="1.4" fill="#FCD34D" opacity="0.9" />
-    <polygon points="509.5,313.0 554.5,313.0 563.5,324.0 554.5,335.0 509.5,335.0 500.5,324.0" fill="#FCD34D" fill-opacity="0.17" stroke="#FCD34D" stroke-opacity="0.50" stroke-width="1" />
-    
-    <text x="532.0" y="327.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.7" font-weight="600" letter-spacing="0.06em" fill="#FDE68A">Docker</text>
-  </g>
-  <circle cx="680" cy="324" r="4.5" fill="#b07219" />
-  <text x="691" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.6" fill="#F8FAFC">Java</text>
-  <g transform="translate(734 317) scale(0.5417)" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6L12 16.8 6.6 19.6l1-6L3.3 9.4l6-.9L12 3Z" /></g>
-  <text x="750" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.6" fill="#94A3B8">1</text>
-  <g transform="translate(770 317) scale(0.5417)" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.3" /><circle cx="18" cy="6" r="2.3" /><circle cx="12" cy="18" r="2.3" /><path d="M6 8.3v1.2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V8.3M12 12.5v3.2" /></g>
-  <text x="786" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.6" fill="#94A3B8">1</text>
-  <text x="880" y="328" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748B">Updated Oct 2026</text>
+  <line x1="28" y1="252" x2="892" y2="252" stroke="#252F3F" />
+  <text x="28" y="276" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Spring Boot · Spring Security · PostgreSQL · Flyway · React · TypeScript · Docker</text>
+  <text x="892" y="276" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#F1F5F9">Java  ·  1★  ·  1 forks  ·  <tspan fill="#94A3B8">Oct 2026</tspan></text>
 </svg>

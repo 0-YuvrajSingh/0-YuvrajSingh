@@ -1201,6 +1201,12 @@ async function main() {
     let readme = fs.readFileSync(README_PATH, 'utf8');
     readme = replaceBlock(readme, 'PROJECTS', buildAutoProjectLinks(model));
     readme = replaceBlock(readme, 'REPOS', buildAutoRepoTable(model));
+    const showcased = new Set(['agiletrack', 'medvault']);
+    const hasExtra = model.featuredRepos.some((r) => !showcased.has(r.name.toLowerCase()));
+    const extraBlock = hasExtra
+      ? `<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-bento-dark.svg" />\n  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-bento-light.svg" />\n  <img alt="More public repositories automatically synced from GitHub" src="./assets/projects-bento-dark.svg" width="100%" />\n</picture>`
+      : '';
+    readme = replaceBlock(readme, 'EXTRA_PROJECTS', extraBlock);
     const themeLabel =
       activeTheme === 'spiderverse'
         ? 'Spider-Verse Edition'
