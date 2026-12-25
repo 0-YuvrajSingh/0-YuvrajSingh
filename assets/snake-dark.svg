@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="276" viewBox="0 0 920 276" role="img" aria-labelledby="sp-t sp-d">
   <title id="sp-t">Active Sprints Contribution Web</title>
-  <desc id="sp-d">14 active weeks with 396 contributions. A spider shoots silk, hollows the top contribution cells, drags them home, consumes them with energy crumbs, and lets each cell bloom back.</desc>
+  <desc id="sp-d">14 active weeks with 397 contributions. A spider shoots silk, hollows the top contribution cells, drags them home, consumes them with energy crumbs, and lets each cell bloom back.</desc>
   <style>
     @keyframes scurry { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.84); } }
     .spider-legs { transform-box: fill-box; transform-origin: center; animation: scurry 0.28s ease-in-out infinite; }
@@ -148,7 +148,7 @@
   <rect x="730.7" y="120.0" width="21.6" height="21.6" rx="4.8" fill="#161B24" stroke="#334155" stroke-width="1" />
   <rect x="730.7" y="147.0" width="21.6" height="21.6" rx="4.8" fill="#161B24" stroke="#334155" stroke-width="1" />
   <rect x="730.7" y="174.0" width="21.6" height="21.6" rx="4.8" fill="#161B24" stroke="#334155" stroke-width="1" />
-  <rect x="730.7" y="201.0" width="21.6" height="21.6" rx="4.8" fill="#DC2626" stroke="#334155" stroke-width="1" />
+  <rect x="730.7" y="201.0" width="21.6" height="21.6" rx="4.8" fill="#F59E0B" stroke="#334155" stroke-width="1" />
   <g class="hunt-anim">
     
     <rect x="595.7" y="174.0" width="21.6" height="21.6" rx="4.8" fill="#0B0F17" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="3 2" opacity="0">
