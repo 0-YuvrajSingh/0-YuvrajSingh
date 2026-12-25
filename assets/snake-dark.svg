@@ -88,7 +88,7 @@
 
   <g transform="translate(36 27) scale(0.6667)" fill="none" stroke="#FB7185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.8" /><circle cx="12" cy="12" r="1.4" /><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></g>
   <text x="58" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.1em" fill="#F8FAFC">CONTRIBUTION WEB</text>
-  <text x="206" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">·  387 CONTRIBUTIONS  ·  CAPTURE → CONSUME → RESPAWN</text>
+  <text x="206" y="39" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">·  395 CONTRIBUTIONS  ·  CAPTURE → CONSUME → RESPAWN</text>
 
   <text x="762" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">Less</text>
   <rect x="770" y="30" width="10" height="10" rx="2.5" fill="#121622" /><rect x="783" y="30" width="10" height="10" rx="2.5" fill="#3B1520" /><rect x="796" y="30" width="10" height="10" rx="2.5" fill="#991B1B" /><rect x="809" y="30" width="10" height="10" rx="2.5" fill="#EF4444" /><rect x="822" y="30" width="10" height="10" rx="2.5" fill="#FCD34D" />
@@ -477,6 +477,7 @@
   <rect x="875.6" y="102.6" width="11.4" height="11.4" rx="3" fill="#121622" stroke="#1D2436" stroke-width="0.6" />
   <rect x="875.6" y="116.9" width="11.4" height="11.4" rx="3" fill="#121622" stroke="#1D2436" stroke-width="0.6" />
   <rect x="875.6" y="131.2" width="11.4" height="11.4" rx="3" fill="#121622" stroke="#1D2436" stroke-width="0.6" />
+  <rect x="875.6" y="145.5" width="11.4" height="11.4" rx="3" fill="#EF4444" stroke="#1D2436" stroke-width="0.6" />
 
   <g class="hunt-anim">
     
@@ -600,27 +601,27 @@
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.5216;0.5648;0.5895;1" dur="16.200000000000003s" repeatCount="indefinite" />
       </text>
 
-      <rect x="475.2" y="145.5" width="11.4" height="11.4" rx="3" fill="#080A12" stroke="#FCD34D" stroke-width="0.9" stroke-dasharray="2 2" opacity="0">
+      <rect x="875.6" y="145.5" width="11.4" height="11.4" rx="3" fill="#080A12" stroke="#FCD34D" stroke-width="0.9" stroke-dasharray="2 2" opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;1;0;0" keyTimes="0;0.7438;0.7654;0.9228;0.9537;0.9907;1" dur="16.200000000000003s" repeatCount="indefinite" />
       </rect>
-      <circle cx="480.9" cy="151.2" r="5" fill="none" stroke="#22D3EE" stroke-width="1.4" opacity="0">
+      <circle cx="881.3" cy="151.2" r="5" fill="none" stroke="#22D3EE" stroke-width="1.4" opacity="0">
         <animate attributeName="r" values="5;5;15;15;5" keyTimes="0;0.9506;0.9907;0.9951;1" dur="16.200000000000003s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.9506;0.9907;0.9951;1" dur="16.200000000000003s" repeatCount="indefinite" />
       </circle>
       <!-- Silk dragline shooting out & reeling prey home -->
       <line x1="72" y1="120" x2="72" y2="120" stroke="#E2E8F0" stroke-width="1.45" stroke-dasharray="3 1" stroke-linecap="round">
-        <animate attributeName="x2" values="72;72;480.9;480.9;72;72;72" keyTimes="0;0.6673;0.6944;0.7654;0.8333;0.8549;1" dur="16.200000000000003s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="72;72;881.3;881.3;72;72;72" keyTimes="0;0.6673;0.6944;0.7654;0.8333;0.8549;1" dur="16.200000000000003s" repeatCount="indefinite" />
         <animate attributeName="y2" values="120;120;151.2;151.2;120;120;120" keyTimes="0;0.6673;0.6944;0.7654;0.8333;0.8549;1" dur="16.200000000000003s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0;0;0.9;0.95;0.9;0;0" keyTimes="0;0.6673;0.6944;0.7654;0.8333;0.8549;1" dur="16.200000000000003s" repeatCount="indefinite" />
       </line>
       <!-- Grab capture ring -->
-      <circle cx="480.9" cy="151.2" r="5" fill="none" stroke="#FCD34D" stroke-width="1.6" opacity="0">
+      <circle cx="881.3" cy="151.2" r="5" fill="none" stroke="#FCD34D" stroke-width="1.6" opacity="0">
         <animate attributeName="r" values="5;5;16;16;5" keyTimes="0;0.7438;0.7654;0.7932;1" dur="16.200000000000003s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="0;0.7438;0.7654;0.7932;1" dur="16.200000000000003s" repeatCount="indefinite" />
       </circle>
       <!-- Cocooned prey dragged back AND visibly shrinking as spider eats it! -->
       <g opacity="0">
-        <animateTransform attributeName="transform" type="translate" values="480.9 151.2;480.9 151.2;480.9 151.2;72 120;72 120;72 120" keyTimes="0;0.7438;0.7654;0.8333;0.9228;1" dur="16.200000000000003s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="881.3 151.2;881.3 151.2;881.3 151.2;72 120;72 120;72 120" keyTimes="0;0.7438;0.7654;0.8333;0.9228;1" dur="16.200000000000003s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.7438;0.7654;0.8981;0.9228;1" dur="16.200000000000003s" repeatCount="indefinite" />
         <g>
           <animateTransform attributeName="transform" type="scale" values="1;1;1;0.78;0.52;0.18;0;0" keyTimes="0;0.7654;0.8333;0.8549;0.8765;0.8981;0.9228;1" dur="16.200000000000003s" repeatCount="indefinite" />
@@ -660,9 +661,9 @@
         <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.8333;0.8549;0.8981;0.9228;1" dur="16.200000000000003s" repeatCount="indefinite" />
       </text>
     <g>
-      <animateTransform attributeName="transform" type="translate" values="72.0 120.0;72.0 120.0;72.0 120.0;566.7 136.9;566.7 136.9;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;280.7 94.0;280.7 94.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;480.9 151.2;480.9 151.2;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0" keyTimes="0;0.0006;0.0278;0.0772;0.0988;0.1667;0.1883;0.2099;0.2315;0.2562;0.3241;0.334;0.3611;0.4105;0.4321;0.5;0.5216;0.5432;0.5648;0.5895;0.6574;0.6673;0.6944;0.7438;0.7654;0.8333;0.8549;0.8765;0.8981;0.9228;0.9907;1" dur="16.200000000000003s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="72.0 120.0;72.0 120.0;72.0 120.0;566.7 136.9;566.7 136.9;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;280.7 94.0;280.7 94.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;881.3 151.2;881.3 151.2;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0;72.0 120.0" keyTimes="0;0.0006;0.0278;0.0772;0.0988;0.1667;0.1883;0.2099;0.2315;0.2562;0.3241;0.334;0.3611;0.4105;0.4321;0.5;0.5216;0.5432;0.5648;0.5895;0.6574;0.6673;0.6944;0.7438;0.7654;0.8333;0.8549;0.8765;0.8981;0.9228;0.9907;1" dur="16.200000000000003s" repeatCount="indefinite" />
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="92;92;92;92;272;92;92;92;92;92;92;82.9;82.9;82.9;262.9;82.9;82.9;82.9;82.9;82.9;82.9;94.4;94.4;94.4;274.4;94.4;94.4;94.4;94.4;94.4;94.4;94.4" keyTimes="0;0.0006;0.0278;0.0772;0.0988;0.1667;0.1883;0.2099;0.2315;0.2562;0.3241;0.334;0.3611;0.4105;0.4321;0.5;0.5216;0.5432;0.5648;0.5895;0.6574;0.6673;0.6944;0.7438;0.7654;0.8333;0.8549;0.8765;0.8981;0.9228;0.9907;1" dur="16.200000000000003s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="rotate" values="92;92;92;92;272;92;92;92;92;92;92;82.9;82.9;82.9;262.9;82.9;82.9;82.9;82.9;82.9;82.9;92.2;92.2;92.2;272.2;92.2;92.2;92.2;92.2;92.2;92.2;92.2" keyTimes="0;0.0006;0.0278;0.0772;0.0988;0.1667;0.1883;0.2099;0.2315;0.2562;0.3241;0.334;0.3611;0.4105;0.4321;0.5;0.5216;0.5432;0.5648;0.5895;0.6574;0.6673;0.6944;0.7438;0.7654;0.8333;0.8549;0.8765;0.8981;0.9228;0.9907;1" dur="16.200000000000003s" repeatCount="indefinite" />
         <g>
           <animateTransform attributeName="transform" type="scale" values="1;1;1;1;1.06;1.08;1.24;1.04;1.22;1.02;1;1;1;1;1.06;1.08;1.24;1.04;1.22;1.02;1;1;1;1;1.06;1.08;1.24;1.04;1.22;1.02;1;1" keyTimes="0;0.0006;0.0278;0.0772;0.0988;0.1667;0.1883;0.2099;0.2315;0.2562;0.3241;0.334;0.3611;0.4105;0.4321;0.5;0.5216;0.5432;0.5648;0.5895;0.6574;0.6673;0.6944;0.7438;0.7654;0.8333;0.8549;0.8765;0.8981;0.9228;0.9907;1" dur="16.200000000000003s" repeatCount="indefinite" />
           <g transform="scale(1.05)">
